@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T07:58:45.952075+00:00",
+  "updated_at": "2026-11-28T17:38:35.514691+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -403,7 +403,13 @@
     "developers@apideck.com",
     "rodrigo.gabirobertz@gmail.com",
     "rb9087988@gmail.com",
-    "hello@statementflow.win"
+    "hello@statementflow.win",
+    "sapienscampus@gmail.com",
+    "s@co-in.io",
+    "hello@denot.app",
+    "you@agency.com",
+    "you@email.com",
+    "automatic.engine@gmail.com"
   ],
   "contacted_users": [
     "bennyjo",
@@ -796,7 +802,13 @@
     "apideck-libraries",
     "gabrtzweb",
     "linford168",
-    "wangguode"
+    "wangguode",
+    "sapienscampus",
+    "dejurin",
+    "guttermoon",
+    "braidscope",
+    "dealteacherjohn",
+    "unrsports"
   ],
   "history": [
     {
@@ -3835,6 +3847,60 @@
       "company": "HardCall",
       "repo": "https://hardcall.statementflow.win",
       "sent_date": "2026-11-28T07:58:45.952051+00:00"
+    },
+    {
+      "username": "sapienscampus",
+      "email": "sapienscampus@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "sapienscampus.in",
+      "repo": "SapiensCampus/TheCampus",
+      "sent_date": "2026-11-28T17:37:12.007027+00:00"
+    },
+    {
+      "username": "dejurin",
+      "email": "s@co-in.io",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "Si-\u0251R",
+      "repo": "dejurin/Cryptocurrency-Price-Widget",
+      "sent_date": "2026-11-28T17:37:24.016535+00:00"
+    },
+    {
+      "username": "guttermoon",
+      "email": "hello@denot.app",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "repo-them.denot.app",
+      "repo": "guttermoon/repo-them-cms",
+      "sent_date": "2026-11-28T17:37:46.271217+00:00"
+    },
+    {
+      "username": "braidscope",
+      "email": "you@agency.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "braidscope.com",
+      "repo": "BraidScope/braidscope-agency-reporting",
+      "sent_date": "2026-11-28T17:38:00.620367+00:00"
+    },
+    {
+      "username": "dealteacherjohn",
+      "email": "you@email.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Dealteacher",
+      "repo": "https://dealteacher.com/fake-discounts/",
+      "sent_date": "2026-11-28T17:38:21.569839+00:00"
+    },
+    {
+      "username": "unrsports",
+      "email": "automatic.engine@gmail.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "BMXt",
+      "repo": "https://bmxt.diozy.net/",
+      "sent_date": "2026-11-28T17:38:35.514668+00:00"
     }
   ]
 }
