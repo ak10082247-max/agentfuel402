@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T17:38:35.514691+00:00",
+  "updated_at": "2026-11-28T23:45:58.712607+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -409,7 +409,12 @@
     "hello@denot.app",
     "you@agency.com",
     "you@email.com",
-    "automatic.engine@gmail.com"
+    "automatic.engine@gmail.com",
+    "katydecorah@front-end.social",
+    "iambhvsh@proton.me",
+    "floss@galtzo.com",
+    "hello@gobuildwp.com",
+    "samsiavoshian2009@gmail.com"
   ],
   "contacted_users": [
     "bennyjo",
@@ -808,7 +813,12 @@
     "guttermoon",
     "braidscope",
     "dealteacherjohn",
-    "unrsports"
+    "unrsports",
+    "library-pals",
+    "iambhvsh",
+    "rubocop-lts",
+    "gobuildwp",
+    "samsiavoshian"
   ],
   "history": [
     {
@@ -3901,6 +3911,51 @@
       "company": "BMXt",
       "repo": "https://bmxt.diozy.net/",
       "sent_date": "2026-11-28T17:38:35.514668+00:00"
+    },
+    {
+      "username": "library-pals",
+      "email": "katydecorah@front-end.social",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "katydecorah.com",
+      "repo": "library-pals/bookmark-action",
+      "sent_date": "2026-11-28T23:44:38.169678+00:00"
+    },
+    {
+      "username": "iambhvsh",
+      "email": "iambhvsh@proton.me",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "iambhvsh.in",
+      "repo": "iambhvsh/website",
+      "sent_date": "2026-11-28T23:44:52.069365+00:00"
+    },
+    {
+      "username": "rubocop-lts",
+      "email": "floss@galtzo.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "rubocop-lts.gitlab.io",
+      "repo": "rubocop-lts/rubocop-lts",
+      "sent_date": "2026-11-28T23:45:16.555903+00:00"
+    },
+    {
+      "username": "gobuildwp",
+      "email": "hello@gobuildwp.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "gobuildwp.com",
+      "repo": "gobuildwp/wordpress-mcp-ai-gobuildwp",
+      "sent_date": "2026-11-28T23:45:27.533269+00:00"
+    },
+    {
+      "username": "samsiavoshian",
+      "email": "samsiavoshian2009@gmail.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Trylanes",
+      "repo": "https://trylanes.com",
+      "sent_date": "2026-11-28T23:45:58.712584+00:00"
     }
   ]
 }
