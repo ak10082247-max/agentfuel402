@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T07:38:38.395244+00:00",
+  "updated_at": "2026-11-29T17:57:40.966074+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -420,7 +420,13 @@
     "hi@serebano.com",
     "ali.fallah.rn@gmail.com",
     "hello@calyban.com",
-    "faisal@physicsbase.ai"
+    "faisal@physicsbase.ai",
+    "evan.windproof@tutanota.de",
+    "tuki@mielenosoitukset.fi",
+    "grdzelog@gmail.com",
+    "mykola.mud@gmail.com",
+    "hello@vetal.dev",
+    "david@alvarezrosa.com"
   ],
   "contacted_users": [
     "bennyjo",
@@ -830,7 +836,13 @@
     "serebano",
     "alifallahrn",
     "calyban",
-    "whitetiger01"
+    "whitetiger01",
+    "evan-windproof",
+    "mielenosoitukset-fi",
+    "giorgigrdzelidze",
+    "mudmykola",
+    "avnkailash",
+    "dalvrosa"
   ],
   "history": [
     {
@@ -4022,6 +4034,60 @@
       "company": "Lean for Engineering",
       "repo": "https://www.physicsbase.ai/",
       "sent_date": "2026-11-29T07:38:38.395223+00:00"
+    },
+    {
+      "username": "evan-windproof",
+      "email": "evan.windproof@tutanota.de",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "mlpos.evanwindproof.top",
+      "repo": "Evan-Windproof/MLP-OS-Archive",
+      "sent_date": "2026-11-29T17:56:27.275248+00:00"
+    },
+    {
+      "username": "mielenosoitukset-fi",
+      "email": "tuki@mielenosoitukset.fi",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "mielenosoitukset.fi",
+      "repo": "mielenosoitukset-fi/mielenosoitukset_fi",
+      "sent_date": "2026-11-29T17:56:42.616425+00:00"
+    },
+    {
+      "username": "giorgigrdzelidze",
+      "email": "grdzelog@gmail.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "grdzelo.com",
+      "repo": "GiorgiGrdzelidze/laravel-shopify-sdk",
+      "sent_date": "2026-11-29T17:57:01.852310+00:00"
+    },
+    {
+      "username": "mudmykola",
+      "email": "mykola.mud@gmail.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "ex JATAPP",
+      "repo": "mudmykola/vue-my-portfolio",
+      "sent_date": "2026-11-29T17:57:15.683018+00:00"
+    },
+    {
+      "username": "avnkailash",
+      "email": "hello@vetal.dev",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Vetal",
+      "repo": "https://vetal.dev/xray",
+      "sent_date": "2026-11-29T17:57:29.258360+00:00"
+    },
+    {
+      "username": "dalvrosa",
+      "email": "david@alvarezrosa.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "David",
+      "repo": "https://david.alvarezrosa.com",
+      "sent_date": "2026-11-29T17:57:40.966052+00:00"
     }
   ]
 }
