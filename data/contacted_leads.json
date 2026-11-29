@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T23:45:58.712607+00:00",
+  "updated_at": "2026-11-29T07:38:38.395244+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -414,7 +414,13 @@
     "iambhvsh@proton.me",
     "floss@galtzo.com",
     "hello@gobuildwp.com",
-    "samsiavoshian2009@gmail.com"
+    "samsiavoshian2009@gmail.com",
+    "frashev@gmail.com",
+    "ujjwalpratapsingh624604@gmail.com",
+    "hi@serebano.com",
+    "ali.fallah.rn@gmail.com",
+    "hello@calyban.com",
+    "faisal@physicsbase.ai"
   ],
   "contacted_users": [
     "bennyjo",
@@ -818,7 +824,13 @@
     "iambhvsh",
     "rubocop-lts",
     "gobuildwp",
-    "samsiavoshian"
+    "samsiavoshian",
+    "frashev",
+    "ujjwalpratap001",
+    "serebano",
+    "alifallahrn",
+    "calyban",
+    "whitetiger01"
   ],
   "history": [
     {
@@ -3956,6 +3968,60 @@
       "company": "Trylanes",
       "repo": "https://trylanes.com",
       "sent_date": "2026-11-28T23:45:58.712584+00:00"
+    },
+    {
+      "username": "frashev",
+      "email": "frashev@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "digest-site",
+      "repo": "frashev/digest-site",
+      "sent_date": "2026-11-29T07:37:25.641047+00:00"
+    },
+    {
+      "username": "ujjwalpratap001",
+      "email": "ujjwalpratapsingh624604@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "Gla University",
+      "repo": "Ujjwalpratap001/typingpanda",
+      "sent_date": "2026-11-29T07:37:36.280772+00:00"
+    },
+    {
+      "username": "serebano",
+      "email": "hi@serebano.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "BusyBrothers",
+      "repo": "serebano/busymate-ai-connector-shopify",
+      "sent_date": "2026-11-29T07:37:57.028271+00:00"
+    },
+    {
+      "username": "alifallahrn",
+      "email": "ali.fallah.rn@gmail.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "dornaapp.ir",
+      "repo": "alifallahrn/wp-dorna",
+      "sent_date": "2026-11-29T07:38:08.372990+00:00"
+    },
+    {
+      "username": "calyban",
+      "email": "hello@calyban.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Calyban",
+      "repo": "https://calyban.com/",
+      "sent_date": "2026-11-29T07:38:24.938901+00:00"
+    },
+    {
+      "username": "whitetiger01",
+      "email": "faisal@physicsbase.ai",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Lean for Engineering",
+      "repo": "https://www.physicsbase.ai/",
+      "sent_date": "2026-11-29T07:38:38.395223+00:00"
     }
   ]
 }
