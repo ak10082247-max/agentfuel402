@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T17:57:40.966074+00:00",
+  "updated_at": "2026-11-30T00:25:22.741326+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -426,7 +426,13 @@
     "grdzelog@gmail.com",
     "mykola.mud@gmail.com",
     "hello@vetal.dev",
-    "david@alvarezrosa.com"
+    "david@alvarezrosa.com",
+    "contact@vergecurrency.com",
+    "rahilwijeyesekera@uvic.ca",
+    "leo.cxy88@gmail.com",
+    "ime@domena.hr",
+    "lettersmashadmin@gmail.com",
+    "awake.careful.ant@gmail.com"
   ],
   "contacted_users": [
     "bennyjo",
@@ -842,7 +848,13 @@
     "giorgigrdzelidze",
     "mudmykola",
     "avnkailash",
-    "dalvrosa"
+    "dalvrosa",
+    "vergecurrency",
+    "rahilyw",
+    "leocxy",
+    "bren-wp",
+    "stevenalowe",
+    "alphab_io"
   ],
   "history": [
     {
@@ -4088,6 +4100,60 @@
       "company": "David",
       "repo": "https://david.alvarezrosa.com",
       "sent_date": "2026-11-29T17:57:40.966052+00:00"
+    },
+    {
+      "username": "vergecurrency",
+      "email": "contact@vergecurrency.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "vergecurrency.com",
+      "repo": "vergecurrency/vergecurrency.com",
+      "sent_date": "2026-11-30T00:24:05.065532+00:00"
+    },
+    {
+      "username": "rahilyw",
+      "email": "rahilwijeyesekera@uvic.ca",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "None",
+      "repo": "Rahilyw/csc466-push-vs-pull",
+      "sent_date": "2026-11-30T00:24:15.654175+00:00"
+    },
+    {
+      "username": "leocxy",
+      "email": "leo.cxy88@gmail.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "Pocket Square",
+      "repo": "leocxy/flask-shopify-utils",
+      "sent_date": "2026-11-30T00:24:33.454627+00:00"
+    },
+    {
+      "username": "bren-wp",
+      "email": "ime@domena.hr",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "Brendigo LTD.",
+      "repo": "bren-wp/BAZNA",
+      "sent_date": "2026-11-30T00:24:49.917870+00:00"
+    },
+    {
+      "username": "stevenalowe",
+      "email": "lettersmashadmin@gmail.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Lettersmash Word Game",
+      "repo": "https://lettersmash.app",
+      "sent_date": "2026-11-30T00:25:11.405287+00:00"
+    },
+    {
+      "username": "alphab_io",
+      "email": "awake.careful.ant@gmail.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Lilotab",
+      "repo": "https://chromewebstore.google.com/detail/lilotab/jhdobndbhplpfcaaebplenpkdakdcamb",
+      "sent_date": "2026-11-30T00:25:22.741303+00:00"
     }
   ]
 }
