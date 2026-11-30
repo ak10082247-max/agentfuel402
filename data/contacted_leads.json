@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T00:25:22.741326+00:00",
+  "updated_at": "2026-11-30T13:54:50.622867+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -432,7 +432,13 @@
     "leo.cxy88@gmail.com",
     "ime@domena.hr",
     "lettersmashadmin@gmail.com",
-    "awake.careful.ant@gmail.com"
+    "awake.careful.ant@gmail.com",
+    "melicalyraza5@gmail.com",
+    "namit507@gmail.com",
+    "hello@flisk.sh",
+    "contact@getalma.eu",
+    "quizblockapp@gmail.com",
+    "hello@newsstand.email"
   ],
   "contacted_users": [
     "bennyjo",
@@ -854,7 +860,13 @@
     "leocxy",
     "bren-wp",
     "stevenalowe",
-    "alphab_io"
+    "alphab_io",
+    "malikaliiraza",
+    "namo507",
+    "flisk-sh",
+    "alma",
+    "victordjo",
+    "sourc3"
   ],
   "history": [
     {
@@ -4154,6 +4166,60 @@
       "company": "Lilotab",
       "repo": "https://chromewebstore.google.com/detail/lilotab/jhdobndbhplpfcaaebplenpkdakdcamb",
       "sent_date": "2026-11-30T00:25:22.741303+00:00"
+    },
+    {
+      "username": "malikaliiraza",
+      "email": "melicalyraza5@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "Riphah International University",
+      "repo": "malikaliiraza/malikaliiraza",
+      "sent_date": "2026-11-30T13:53:25.537522+00:00"
+    },
+    {
+      "username": "namo507",
+      "email": "namit507@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "namo507.github.io",
+      "repo": "namo507/namo507.github.io",
+      "sent_date": "2026-11-30T13:53:35.906965+00:00"
+    },
+    {
+      "username": "flisk-sh",
+      "email": "hello@flisk.sh",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "flisk.si",
+      "repo": "flisk-sh/vercel-store",
+      "sent_date": "2026-11-30T13:54:07.172009+00:00"
+    },
+    {
+      "username": "alma",
+      "email": "contact@getalma.eu",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "almapay.com",
+      "repo": "alma/alma-woocommerce-gateway",
+      "sent_date": "2026-11-30T13:54:18.162142+00:00"
+    },
+    {
+      "username": "victordjo",
+      "email": "quizblockapp@gmail.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "QuizBlock",
+      "repo": "https://victordjolo.github.io/quizblock-site/",
+      "sent_date": "2026-11-30T13:54:37.484570+00:00"
+    },
+    {
+      "username": "sourc3",
+      "email": "hello@newsstand.email",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Newsstand",
+      "repo": "https://newsstand.email",
+      "sent_date": "2026-11-30T13:54:50.622841+00:00"
     }
   ]
 }
