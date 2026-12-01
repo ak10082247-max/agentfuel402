@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T13:54:50.622867+00:00",
+  "updated_at": "2026-12-01T05:53:15.259753+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -438,7 +438,13 @@
     "hello@flisk.sh",
     "contact@getalma.eu",
     "quizblockapp@gmail.com",
-    "hello@newsstand.email"
+    "hello@newsstand.email",
+    "jeffbuyunhe@hotmail.com",
+    "riteshhkumar6@gmail.com",
+    "hello@highflyerglobal.com",
+    "hello@non-standardworld.co.jp",
+    "privacy@remotedevwork.com",
+    "contact@bakodo.jp"
   ],
   "contacted_users": [
     "bennyjo",
@@ -866,7 +872,13 @@
     "flisk-sh",
     "alma",
     "victordjo",
-    "sourc3"
+    "sourc3",
+    "jeffbuyunhe",
+    "ritesh1213333",
+    "one-highflyer",
+    "non-standardworld",
+    "dylanautydev",
+    "wasmgame845"
   ],
   "history": [
     {
@@ -4220,6 +4232,60 @@
       "company": "Newsstand",
       "repo": "https://newsstand.email",
       "sent_date": "2026-11-30T13:54:50.622841+00:00"
+    },
+    {
+      "username": "jeffbuyunhe",
+      "email": "jeffbuyunhe@hotmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "jeffhe.me",
+      "repo": "jeffbuyunhe/personal-website",
+      "sent_date": "2026-12-01T05:51:57.808866+00:00"
+    },
+    {
+      "username": "ritesh1213333",
+      "email": "riteshhkumar6@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "Skillsvarz Gravity Coding Pvt Ltd",
+      "repo": "Ritesh1213333/Global_Portfolio",
+      "sent_date": "2026-12-01T05:52:11.049104+00:00"
+    },
+    {
+      "username": "one-highflyer",
+      "email": "hello@highflyerglobal.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "highflyerglobal.com",
+      "repo": "one-highflyer/nexwave_shopify_connector",
+      "sent_date": "2026-12-01T05:52:32.692414+00:00"
+    },
+    {
+      "username": "non-standardworld",
+      "email": "hello@non-standardworld.co.jp",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "non-standardworld.co.jp",
+      "repo": "non-standardworld/hello-shopify-themes",
+      "sent_date": "2026-12-01T05:52:43.784146+00:00"
+    },
+    {
+      "username": "dylanautydev",
+      "email": "privacy@remotedevwork.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Remotedevwork",
+      "repo": "https://remotedevwork.com",
+      "sent_date": "2026-12-01T05:53:03.792226+00:00"
+    },
+    {
+      "username": "wasmgame845",
+      "email": "contact@bakodo.jp",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Bakodo.jp",
+      "repo": "https://bakodo.jp/",
+      "sent_date": "2026-12-01T05:53:15.259722+00:00"
     }
   ]
 }
