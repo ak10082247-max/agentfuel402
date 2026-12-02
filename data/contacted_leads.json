@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T05:53:15.259753+00:00",
+  "updated_at": "2026-12-02T02:51:04.057301+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -444,7 +444,13 @@
     "hello@highflyerglobal.com",
     "hello@non-standardworld.co.jp",
     "privacy@remotedevwork.com",
-    "contact@bakodo.jp"
+    "contact@bakodo.jp",
+    "sec@bts-crew.com",
+    "pedrinho.mt@gmail.com",
+    "hello@hay.chat",
+    "hello@aingadatalabs.com",
+    "pauly.devy@kaveronix.com",
+    "hello@wafflenote.com"
   ],
   "contacted_users": [
     "bennyjo",
@@ -878,7 +884,13 @@
     "one-highflyer",
     "non-standardworld",
     "dylanautydev",
-    "wasmgame845"
+    "wasmgame845",
+    "backstage-technical-services",
+    "pedrinhomt-cmd",
+    "hay-chat",
+    "aingadatalabs",
+    "hboon",
+    "vladsamonin"
   ],
   "history": [
     {
@@ -4286,6 +4298,60 @@
       "company": "Bakodo.jp",
       "repo": "https://bakodo.jp/",
       "sent_date": "2026-12-01T05:53:15.259722+00:00"
+    },
+    {
+      "username": "backstage-technical-services",
+      "email": "sec@bts-crew.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "bts-crew.com",
+      "repo": "backstage-technical-services/website",
+      "sent_date": "2026-12-02T02:49:47.857776+00:00"
+    },
+    {
+      "username": "pedrinhomt-cmd",
+      "email": "pedrinho.mt@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "pedrinhomt-cmd.github.io",
+      "repo": "pedrinhomt-cmd/stits-blocker",
+      "sent_date": "2026-12-02T02:49:58.780269+00:00"
+    },
+    {
+      "username": "hay-chat",
+      "email": "hello@hay.chat",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "hay.chat",
+      "repo": "hay-chat/hay-core",
+      "sent_date": "2026-12-02T02:50:17.157705+00:00"
+    },
+    {
+      "username": "aingadatalabs",
+      "email": "hello@aingadatalabs.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "aingadatalabs.com",
+      "repo": "aingadatalabs/Shopify-Intelligence-Pipeline",
+      "sent_date": "2026-12-02T02:50:31.326338+00:00"
+    },
+    {
+      "username": "hboon",
+      "email": "pauly.devy@kaveronix.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Get HN Jobs",
+      "repo": "https://gethnjobs.com/",
+      "sent_date": "2026-12-02T02:50:50.958789+00:00"
+    },
+    {
+      "username": "vladsamonin",
+      "email": "hello@wafflenote.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Wafflenote",
+      "repo": "https://www.wafflenote.com/",
+      "sent_date": "2026-12-02T02:51:04.057290+00:00"
     }
   ]
 }
