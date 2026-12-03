@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T02:51:04.057301+00:00",
+  "updated_at": "2026-12-03T02:32:18.238752+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -450,7 +450,12 @@
     "hello@hay.chat",
     "hello@aingadatalabs.com",
     "pauly.devy@kaveronix.com",
-    "hello@wafflenote.com"
+    "hello@wafflenote.com",
+    "3211caoq@gmail.com",
+    "matthewcoto@proton.me",
+    "hendisantika@yahoo.co.id",
+    "blancofrancisco34@gmail.com",
+    "hello@rivetcards.com"
   ],
   "contacted_users": [
     "bennyjo",
@@ -890,7 +895,12 @@
     "hay-chat",
     "aingadatalabs",
     "hboon",
-    "vladsamonin"
+    "vladsamonin",
+    "boom-caoq",
+    "nostalgintosh",
+    "hendisantika",
+    "franciscoblancojn",
+    "manho_dl"
   ],
   "history": [
     {
@@ -4352,6 +4362,51 @@
       "company": "Wafflenote",
       "repo": "https://www.wafflenote.com/",
       "sent_date": "2026-12-02T02:51:04.057290+00:00"
+    },
+    {
+      "username": "boom-caoq",
+      "email": "3211caoq@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "coinpred.com",
+      "repo": "Boom-Caoq/crypto-widgets",
+      "sent_date": "2026-12-03T02:31:11.817905+00:00"
+    },
+    {
+      "username": "nostalgintosh",
+      "email": "matthewcoto@proton.me",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "AppsByClaude",
+      "repo": "Nostalgintosh/AppsByClaude",
+      "sent_date": "2026-12-03T02:31:24.989034+00:00"
+    },
+    {
+      "username": "hendisantika",
+      "email": "hendisantika@yahoo.co.id",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "JVMDeveloperID @KotlinID @IDDevOps",
+      "repo": "hendisantika/spring-boot-shopify-demo",
+      "sent_date": "2026-12-03T02:31:41.653968+00:00"
+    },
+    {
+      "username": "franciscoblancojn",
+      "email": "blancofrancisco34@gmail.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "franciscoblanco.vercel.app",
+      "repo": "franciscoblancojn/homecenter-sync",
+      "sent_date": "2026-12-03T02:31:52.358932+00:00"
+    },
+    {
+      "username": "manho_dl",
+      "email": "hello@rivetcards.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "RivetCards",
+      "repo": "https://rivetcards.com/",
+      "sent_date": "2026-12-03T02:32:18.238730+00:00"
     }
   ]
 }
