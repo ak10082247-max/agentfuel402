@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T02:32:18.238752+00:00",
+  "updated_at": "2026-12-04T04:29:05.988033+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -455,7 +455,13 @@
     "matthewcoto@proton.me",
     "hendisantika@yahoo.co.id",
     "blancofrancisco34@gmail.com",
-    "hello@rivetcards.com"
+    "hello@rivetcards.com",
+    "henry.s.zimmerman@gmail.com",
+    "hi@qingqi.dev",
+    "hello@limetry.org",
+    "hello@kintlora.com",
+    "hello@hopleads.com",
+    "contact@middlewordhub.com"
   ],
   "contacted_users": [
     "bennyjo",
@@ -900,7 +906,13 @@
     "nostalgintosh",
     "hendisantika",
     "franciscoblancojn",
-    "manho_dl"
+    "manho_dl",
+    "henryzimme",
+    "qingqishi",
+    "limetry",
+    "kintlora",
+    "freellmapi_link",
+    "wxl3631"
   ],
   "history": [
     {
@@ -4407,6 +4419,60 @@
       "company": "RivetCards",
       "repo": "https://rivetcards.com/",
       "sent_date": "2026-12-03T02:32:18.238730+00:00"
+    },
+    {
+      "username": "henryzimme",
+      "email": "henry.s.zimmerman@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "henryzimmerman.net",
+      "repo": "HenryZimme/henryzimme.github.io",
+      "sent_date": "2026-12-04T04:27:39.971712+00:00"
+    },
+    {
+      "username": "qingqishi",
+      "email": "hi@qingqi.dev",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "Citadel",
+      "repo": "QingqiShi/shiqingqi.com",
+      "sent_date": "2026-12-04T04:27:52.714819+00:00"
+    },
+    {
+      "username": "limetry",
+      "email": "hello@limetry.org",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "Limetry",
+      "repo": "limetry/limetry",
+      "sent_date": "2026-12-04T04:28:23.342529+00:00"
+    },
+    {
+      "username": "kintlora",
+      "email": "hello@kintlora.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "kintlora.com",
+      "repo": "kintlora/kintlora-for-woocommerce",
+      "sent_date": "2026-12-04T04:28:38.541699+00:00"
+    },
+    {
+      "username": "freellmapi_link",
+      "email": "hello@hopleads.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "HopLeads",
+      "repo": "https://hopleads.com/",
+      "sent_date": "2026-12-04T04:28:51.608941+00:00"
+    },
+    {
+      "username": "wxl3631",
+      "email": "contact@middlewordhub.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Middle Word Hub",
+      "repo": "https://middlewordhub.com/",
+      "sent_date": "2026-12-04T04:29:05.987974+00:00"
     }
   ]
 }
