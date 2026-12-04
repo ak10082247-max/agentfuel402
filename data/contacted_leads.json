@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T14:59:07.645744+00:00",
+  "updated_at": "2026-12-04T22:34:41.351507+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -467,7 +467,13 @@
     "liuq88450@gmail.com",
     "gerson.simao.92@gmail.com",
     "editor@martechpricing.com",
-    "ciao@cardmark.net"
+    "ciao@cardmark.net",
+    "ryan.hankins@hpe.com",
+    "axellum@hotmail.com",
+    "dev.imadeddine@gmail.com",
+    "contact@ollie.shop",
+    "hello@tunefuse.app",
+    "hello@losslesslocker.com"
   ],
   "contacted_users": [
     "bennyjo",
@@ -924,7 +930,13 @@
     "liuq88450-del",
     "jeffersongoncalves",
     "applesstt",
-    "daniloor"
+    "daniloor",
+    "ryanhankins",
+    "axellum",
+    "imadeddinedz",
+    "ollie-shop",
+    "danard",
+    "bobbydotdesign"
   ],
   "history": [
     {
@@ -4539,6 +4551,60 @@
       "company": "Cardmark",
       "repo": "https://cardmark.net/",
       "sent_date": "2026-12-04T14:59:07.645717+00:00"
+    },
+    {
+      "username": "ryanhankins",
+      "email": "ryan.hankins@hpe.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "HPE",
+      "repo": "ryanhankins/DocketHall",
+      "sent_date": "2026-12-04T22:33:38.512575+00:00"
+    },
+    {
+      "username": "axellum",
+      "email": "axellum@hotmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "St Vincent de Tyrosse",
+      "repo": "Axellum/vigie-api",
+      "sent_date": "2026-12-04T22:33:48.871904+00:00"
+    },
+    {
+      "username": "imadeddinedz",
+      "email": "dev.imadeddine@gmail.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "imadeddinedz.github.io",
+      "repo": "imadeddinedz/shopify-bloat-audit",
+      "sent_date": "2026-12-04T22:34:06.869145+00:00"
+    },
+    {
+      "username": "ollie-shop",
+      "email": "contact@ollie.shop",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "ollie.shop",
+      "repo": "ollie-shop/discovery",
+      "sent_date": "2026-12-04T22:34:17.610770+00:00"
+    },
+    {
+      "username": "danard",
+      "email": "hello@tunefuse.app",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Tunefuse",
+      "repo": "https://tunefuse.app/",
+      "sent_date": "2026-12-04T22:34:30.466193+00:00"
+    },
+    {
+      "username": "bobbydotdesign",
+      "email": "hello@losslesslocker.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Losslesslocker",
+      "repo": "https://losslesslocker.com/",
+      "sent_date": "2026-12-04T22:34:41.351484+00:00"
     }
   ]
 }
