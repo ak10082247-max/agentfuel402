@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T04:29:05.988033+00:00",
+  "updated_at": "2026-12-04T14:59:07.645744+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -461,7 +461,13 @@
     "hello@limetry.org",
     "hello@kintlora.com",
     "hello@hopleads.com",
-    "contact@middlewordhub.com"
+    "contact@middlewordhub.com",
+    "knkensen@gmail.com",
+    "omarmrashad92@gmail.com",
+    "liuq88450@gmail.com",
+    "gerson.simao.92@gmail.com",
+    "editor@martechpricing.com",
+    "ciao@cardmark.net"
   ],
   "contacted_users": [
     "bennyjo",
@@ -912,7 +918,13 @@
     "limetry",
     "kintlora",
     "freellmapi_link",
-    "wxl3631"
+    "wxl3631",
+    "knkensen",
+    "omar-rashadooz",
+    "liuq88450-del",
+    "jeffersongoncalves",
+    "applesstt",
+    "daniloor"
   ],
   "history": [
     {
@@ -4473,6 +4485,60 @@
       "company": "Middle Word Hub",
       "repo": "https://middlewordhub.com/",
       "sent_date": "2026-12-04T04:29:05.987974+00:00"
+    },
+    {
+      "username": "knkensen",
+      "email": "knkensen@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "stickers-for-tiktokpc",
+      "repo": "knkensen/stickers-for-tiktokpc",
+      "sent_date": "2026-12-04T14:57:50.359176+00:00"
+    },
+    {
+      "username": "omar-rashadooz",
+      "email": "omarmrashad92@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "RASHADOOZ STUDIO",
+      "repo": "omar-rashadooz/rashadooz-zone.com",
+      "sent_date": "2026-12-04T14:58:02.800998+00:00"
+    },
+    {
+      "username": "liuq88450-del",
+      "email": "liuq88450@gmail.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "apppricedb.com",
+      "repo": "liuq88450-del/apppricedb",
+      "sent_date": "2026-12-04T14:58:20.692863+00:00"
+    },
+    {
+      "username": "jeffersongoncalves",
+      "email": "gerson.simao.92@gmail.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "jeffersongoncalves.dev.br",
+      "repo": "jeffersongoncalves/laravel-rust-shopify",
+      "sent_date": "2026-12-04T14:58:34.607778+00:00"
+    },
+    {
+      "username": "applesstt",
+      "email": "editor@martechpricing.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Martechpricing",
+      "repo": "https://martechpricing.com/tools/email-tco-calculator/",
+      "sent_date": "2026-12-04T14:58:57.312987+00:00"
+    },
+    {
+      "username": "daniloor",
+      "email": "ciao@cardmark.net",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Cardmark",
+      "repo": "https://cardmark.net/",
+      "sent_date": "2026-12-04T14:59:07.645717+00:00"
     }
   ]
 }
