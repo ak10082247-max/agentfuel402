@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T07:58:14.723694+00:00",
+  "updated_at": "2026-12-05T18:07:15.916375+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -479,7 +479,13 @@
     "pixmori@cosyment.com",
     "tacps126@gmail.com",
     "hello@bpmfindertool.com",
-    "hello@weft.zip"
+    "hello@weft.zip",
+    "matasskirkevicius@gmail.com",
+    "codynicholson96@gmail.com",
+    "bethel.c.mark@gmail.com",
+    "hello@filamentcraft.dev",
+    "hello@burncdonline.com",
+    "contact@siteisok.com"
   ],
   "contacted_users": [
     "bennyjo",
@@ -948,7 +954,13 @@
     "pixmori",
     "tacps126",
     "kevinzrzgg",
-    "fotoflo"
+    "fotoflo",
+    "krutas",
+    "codynicholson",
+    "bethel-mark",
+    "filamentcraft",
+    "neotan12",
+    "yasenp"
   ],
   "history": [
     {
@@ -4671,6 +4683,60 @@
       "company": "Weft",
       "repo": "https://weft.zip",
       "sent_date": "2026-12-05T07:58:14.723672+00:00"
+    },
+    {
+      "username": "krutas",
+      "email": "matasskirkevicius@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "zele-floristika-website",
+      "repo": "Krutas/zele-floristika-website",
+      "sent_date": "2026-12-05T18:06:12.522006+00:00"
+    },
+    {
+      "username": "codynicholson",
+      "email": "codynicholson96@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "codynicholson.github.io",
+      "repo": "CodyNicholson/CodyNicholson.github.io",
+      "sent_date": "2026-12-05T18:06:22.535580+00:00"
+    },
+    {
+      "username": "bethel-mark",
+      "email": "bethel.c.mark@gmail.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "ecom-listing-pro",
+      "repo": "bethel-mark/ecom-listing-pro",
+      "sent_date": "2026-12-05T18:06:37.776627+00:00"
+    },
+    {
+      "username": "filamentcraft",
+      "email": "hello@filamentcraft.dev",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "filamentcraft.dev",
+      "repo": "filamentcraft/filamentcraft",
+      "sent_date": "2026-12-05T18:06:49.473665+00:00"
+    },
+    {
+      "username": "neotan12",
+      "email": "hello@burncdonline.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Burncdonline",
+      "repo": "https://burncdonline.com/",
+      "sent_date": "2026-12-05T18:07:03.660179+00:00"
+    },
+    {
+      "username": "yasenp",
+      "email": "contact@siteisok.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Site is OK?",
+      "repo": "https://siteisok.com/",
+      "sent_date": "2026-12-05T18:07:15.916358+00:00"
     }
   ]
 }
