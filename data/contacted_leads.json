@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T22:34:41.351507+00:00",
+  "updated_at": "2026-12-05T07:58:14.723694+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -473,7 +473,13 @@
     "dev.imadeddine@gmail.com",
     "contact@ollie.shop",
     "hello@tunefuse.app",
-    "hello@losslesslocker.com"
+    "hello@losslesslocker.com",
+    "smlgourab@gmail.com",
+    "saras@clin.au.dk",
+    "pixmori@cosyment.com",
+    "tacps126@gmail.com",
+    "hello@bpmfindertool.com",
+    "hello@weft.zip"
   ],
   "contacted_users": [
     "bennyjo",
@@ -936,7 +942,13 @@
     "imadeddinedz",
     "ollie-shop",
     "danard",
-    "bobbydotdesign"
+    "bobbydotdesign",
+    "andyswork",
+    "register-guide",
+    "pixmori",
+    "tacps126",
+    "kevinzrzgg",
+    "fotoflo"
   ],
   "history": [
     {
@@ -4605,6 +4617,60 @@
       "company": "Losslesslocker",
       "repo": "https://losslesslocker.com/",
       "sent_date": "2026-12-04T22:34:41.351484+00:00"
+    },
+    {
+      "username": "andyswork",
+      "email": "smlgourab@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "Intel India",
+      "repo": "AndysWork/cafe-website",
+      "sent_date": "2026-12-05T07:56:59.658013+00:00"
+    },
+    {
+      "username": "register-guide",
+      "email": "saras@clin.au.dk",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "registerguide.org",
+      "repo": "register-guide/registers-guide",
+      "sent_date": "2026-12-05T07:57:09.640489+00:00"
+    },
+    {
+      "username": "pixmori",
+      "email": "pixmori@cosyment.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "pixmori.github.io",
+      "repo": "Pixmori/Modelify-Studio",
+      "sent_date": "2026-12-05T07:57:31.989056+00:00"
+    },
+    {
+      "username": "tacps126",
+      "email": "tacps126@gmail.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "apify.com",
+      "repo": "tacps126/webdata-tools-mcp",
+      "sent_date": "2026-12-05T07:57:42.421051+00:00"
+    },
+    {
+      "username": "kevinzrzgg",
+      "email": "hello@bpmfindertool.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "BPM Finder",
+      "repo": "https://bpmfindertool.com/",
+      "sent_date": "2026-12-05T07:58:02.342736+00:00"
+    },
+    {
+      "username": "fotoflo",
+      "email": "hello@weft.zip",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Weft",
+      "repo": "https://weft.zip",
+      "sent_date": "2026-12-05T07:58:14.723672+00:00"
     }
   ]
 }
