@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T07:43:57.629545+00:00",
+  "updated_at": "2026-12-06T17:58:33.131829+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -496,7 +496,13 @@
     "contact@shvgroups.com",
     "hello@umerkhan.eu",
     "khansaab0331@gmail.com",
-    "catchgist@googlegroups.com"
+    "catchgist@googlegroups.com",
+    "nitrobrain.dev@gmail.com",
+    "hello@zerodot.io",
+    "liyanagesupun10@gmail.com",
+    "hello@wppoland.com",
+    "contact@opsh.dev",
+    "contact@unboundedfigures.com"
   ],
   "contacted_users": [
     "bennyjo",
@@ -982,7 +988,13 @@
     "shv-tech",
     "umerkhan95",
     "anas-khan0331",
-    "jessicazhouzhou"
+    "jessicazhouzhou",
+    "nitroui",
+    "zerodot-io",
+    "supunliyanage88",
+    "wppoland",
+    "6br35",
+    "tsamuels"
   ],
   "history": [
     {
@@ -4858,6 +4870,60 @@
       "company": "Catch Gist",
       "repo": "https://catchgist.com/",
       "sent_date": "2026-12-06T07:43:57.629517+00:00"
+    },
+    {
+      "username": "nitroui",
+      "email": "nitrobrain.dev@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "nitrobrain-ui.vercel.app",
+      "repo": "NitroUI/website",
+      "sent_date": "2026-12-06T17:57:10.203131+00:00"
+    },
+    {
+      "username": "zerodot-io",
+      "email": "hello@zerodot.io",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "zerodot.io",
+      "repo": "zerodot-io/website",
+      "sent_date": "2026-12-06T17:57:22.149016+00:00"
+    },
+    {
+      "username": "supunliyanage88",
+      "email": "liyanagesupun10@gmail.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "shopify-connector-eta.vercel.app",
+      "repo": "SupunLiyanage88/Shopify-Odoo-Sync",
+      "sent_date": "2026-12-06T17:57:51.066532+00:00"
+    },
+    {
+      "username": "wppoland",
+      "email": "hello@wppoland.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "WPPoland",
+      "repo": "wppoland/woocommerce-mcp",
+      "sent_date": "2026-12-06T17:58:05.618157+00:00"
+    },
+    {
+      "username": "6br35",
+      "email": "contact@opsh.dev",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Opsh",
+      "repo": "https://opsh.dev/",
+      "sent_date": "2026-12-06T17:58:19.517441+00:00"
+    },
+    {
+      "username": "tsamuels",
+      "email": "contact@unboundedfigures.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "UnboundedFigures",
+      "repo": "https://unboundedfigures.com/",
+      "sent_date": "2026-12-06T17:58:33.131809+00:00"
     }
   ]
 }
