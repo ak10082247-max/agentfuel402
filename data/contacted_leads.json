@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T00:12:42.128172+00:00",
+  "updated_at": "2026-12-06T07:43:57.629545+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -491,7 +491,12 @@
     "sohaibyounas077@gmail.com",
     "github@rafaelurben.ch",
     "ideepakchauhann9@gmail.com",
-    "hungryfilmcreator@gmail.com"
+    "hungryfilmcreator@gmail.com",
+    "me@adamcaudill.com",
+    "contact@shvgroups.com",
+    "hello@umerkhan.eu",
+    "khansaab0331@gmail.com",
+    "catchgist@googlegroups.com"
   ],
   "contacted_users": [
     "bennyjo",
@@ -972,7 +977,12 @@
     "sohaibyounas076",
     "rafaelurben",
     "hr48_deepak",
-    "menny_parmar"
+    "menny_parmar",
+    "adcaudill",
+    "shv-tech",
+    "umerkhan95",
+    "anas-khan0331",
+    "jessicazhouzhou"
   ],
   "history": [
     {
@@ -4803,6 +4813,51 @@
       "company": "Milliondollarmonalisa",
       "repo": "https://www.milliondollarmonalisa.com",
       "sent_date": "2026-12-06T00:12:42.128145+00:00"
+    },
+    {
+      "username": "adcaudill",
+      "email": "me@adamcaudill.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "yawast.adamcaudill.com",
+      "repo": "adcaudill/xenon",
+      "sent_date": "2026-12-06T07:42:58.383044+00:00"
+    },
+    {
+      "username": "shv-tech",
+      "email": "contact@shvgroups.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "SHV Groups",
+      "repo": "Shv-tech/catastrophe",
+      "sent_date": "2026-12-06T07:43:13.891771+00:00"
+    },
+    {
+      "username": "umerkhan95",
+      "email": "hello@umerkhan.eu",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "Accenture ASG",
+      "repo": "umerkhan95/shopextract",
+      "sent_date": "2026-12-06T07:43:28.350887+00:00"
+    },
+    {
+      "username": "anas-khan0331",
+      "email": "khansaab0331@gmail.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "Ecomminds",
+      "repo": "Anas-khan0331/shopify-app",
+      "sent_date": "2026-12-06T07:43:42.843983+00:00"
+    },
+    {
+      "username": "jessicazhouzhou",
+      "email": "catchgist@googlegroups.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Catch Gist",
+      "repo": "https://catchgist.com/",
+      "sent_date": "2026-12-06T07:43:57.629517+00:00"
     }
   ]
 }
