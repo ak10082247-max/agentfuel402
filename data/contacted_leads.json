@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T17:58:33.131829+00:00",
+  "updated_at": "2026-12-07T00:21:32.630807+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -502,7 +502,13 @@
     "liyanagesupun10@gmail.com",
     "hello@wppoland.com",
     "contact@opsh.dev",
-    "contact@unboundedfigures.com"
+    "contact@unboundedfigures.com",
+    "jerichostewardshipgroup@gmail.com",
+    "ashermartin@gmail.com",
+    "contact@the-meridian.ai",
+    "contacts@gembapay.com",
+    "israelfirew7@gmail.com",
+    "stas@deglitch.com"
   ],
   "contacted_users": [
     "bennyjo",
@@ -994,7 +1000,13 @@
     "supunliyanage88",
     "wppoland",
     "6br35",
-    "tsamuels"
+    "tsamuels",
+    "jericho-stewardship-group",
+    "htmlfarmer",
+    "the-meridian-ai",
+    "ivanovslavy",
+    "isrualpha",
+    "stass"
   ],
   "history": [
     {
@@ -4924,6 +4936,60 @@
       "company": "UnboundedFigures",
       "repo": "https://unboundedfigures.com/",
       "sent_date": "2026-12-06T17:58:33.131809+00:00"
+    },
+    {
+      "username": "jericho-stewardship-group",
+      "email": "jerichostewardshipgroup@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "jericho-stewardship-group.github.io",
+      "repo": "jericho-stewardship-group/jericho-stewardship-group.github.io",
+      "sent_date": "2026-12-07T00:20:13.477036+00:00"
+    },
+    {
+      "username": "htmlfarmer",
+      "email": "ashermartin@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "YOU",
+      "repo": "htmlfarmer/hivv",
+      "sent_date": "2026-12-07T00:20:27.848116+00:00"
+    },
+    {
+      "username": "the-meridian-ai",
+      "email": "contact@the-meridian.ai",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "the-meridian.ai",
+      "repo": "the-meridian-ai/shopify-app-template",
+      "sent_date": "2026-12-07T00:20:49.319834+00:00"
+    },
+    {
+      "username": "ivanovslavy",
+      "email": "contacts@gembapay.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "GEMBA IT",
+      "repo": "ivanovslavy/gembapay",
+      "sent_date": "2026-12-07T00:21:03.880692+00:00"
+    },
+    {
+      "username": "isrualpha",
+      "email": "israelfirew7@gmail.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Useland",
+      "repo": "https://useland.space",
+      "sent_date": "2026-12-07T00:21:22.614666+00:00"
+    },
+    {
+      "username": "stass",
+      "email": "stas@deglitch.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Stass",
+      "repo": "https://stass.github.io/webcadr/",
+      "sent_date": "2026-12-07T00:21:32.630783+00:00"
     }
   ]
 }
