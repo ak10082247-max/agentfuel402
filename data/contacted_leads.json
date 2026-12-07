@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T00:21:32.630807+00:00",
+  "updated_at": "2026-12-07T13:41:43.932374+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -508,7 +508,13 @@
     "contact@the-meridian.ai",
     "contacts@gembapay.com",
     "israelfirew7@gmail.com",
-    "stas@deglitch.com"
+    "stas@deglitch.com",
+    "viktoria.schweiberger@helmholtz-munich.de",
+    "kushwahraj9520635501@gmail.com",
+    "smsiam987@gmail.com",
+    "runexes@me.com",
+    "ivanparfenchuk@gmail.com",
+    "contact@plumes.dev"
   ],
   "contacted_users": [
     "bennyjo",
@@ -1006,7 +1012,13 @@
     "the-meridian-ai",
     "ivanovslavy",
     "isrualpha",
-    "stass"
+    "stass",
+    "explainableml",
+    "rajkushwah844",
+    "siam114",
+    "runexes",
+    "gazebushka",
+    "jules_esn"
   ],
   "history": [
     {
@@ -4990,6 +5002,60 @@
       "company": "Stass",
       "repo": "https://stass.github.io/webcadr/",
       "sent_date": "2026-12-07T00:21:32.630783+00:00"
+    },
+    {
+      "username": "explainableml",
+      "email": "viktoria.schweiberger@helmholtz-munich.de",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "eml-munich.de",
+      "repo": "ExplainableML/eml_website",
+      "sent_date": "2026-12-07T13:40:28.462489+00:00"
+    },
+    {
+      "username": "rajkushwah844",
+      "email": "kushwahraj9520635501@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "rajkushwah844.github.io",
+      "repo": "RajKushwah844/short-eran-",
+      "sent_date": "2026-12-07T13:40:41.130702+00:00"
+    },
+    {
+      "username": "siam114",
+      "email": "smsiam987@gmail.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "ilmifyTech Agency",
+      "repo": "siam114/siam-portfolio",
+      "sent_date": "2026-12-07T13:40:59.633058+00:00"
+    },
+    {
+      "username": "runexes",
+      "email": "runexes@me.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "alex.sliusarev.com",
+      "repo": "runexes/actor-shopify-scraper",
+      "sent_date": "2026-12-07T13:41:11.567875+00:00"
+    },
+    {
+      "username": "gazebushka",
+      "email": "ivanparfenchuk@gmail.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "HoMM3 Arena",
+      "repo": "https://homm3arena.com/report",
+      "sent_date": "2026-12-07T13:41:30.063020+00:00"
+    },
+    {
+      "username": "jules_esn",
+      "email": "contact@plumes.dev",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Plumes",
+      "repo": "https://plumes.dev/",
+      "sent_date": "2026-12-07T13:41:43.932352+00:00"
     }
   ]
 }
