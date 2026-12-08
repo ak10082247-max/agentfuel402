@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T04:28:32.950096+00:00",
+  "updated_at": "2026-12-08T18:41:23.948207+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -519,7 +519,13 @@
     "kwcoms69@gmail.com",
     "github@trusteed.xyz",
     "money-maker7826@agentmail.to",
-    "mehulmakwana172@gmail.com"
+    "mehulmakwana172@gmail.com",
+    "contact@luisbh.com",
+    "leoyunfeisong@gmail.com",
+    "lucas@lucasdickey.com",
+    "ratuljh@gmail.com",
+    "hello@pqshift.dev",
+    "contact@atlaspve.com"
   ],
   "contacted_users": [
     "bennyjo",
@@ -1028,7 +1034,13 @@
     "kw-coms",
     "trusteedxyz",
     "sysadmintoolbox",
-    "iammehul"
+    "iammehul",
+    "luisbh-dev",
+    "leveo",
+    "lucasdickey",
+    "ratulhasan",
+    "issaaf",
+    "gokselu"
   ],
   "history": [
     {
@@ -5111,6 +5123,60 @@
       "company": "Play",
       "repo": "https://play.google.com/store/apps/details?id=com.app.kiaranastore&hl=en_US",
       "sent_date": "2026-12-08T04:28:32.950074+00:00"
+    },
+    {
+      "username": "luisbh-dev",
+      "email": "contact@luisbh.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "luisbh.com",
+      "repo": "Luisbh-dev/seo-and-tech-extension",
+      "sent_date": "2026-12-08T18:40:07.273239+00:00"
+    },
+    {
+      "username": "leveo",
+      "email": "leoyunfeisong@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "church4christ.org",
+      "repo": "leveo/church4christ",
+      "sent_date": "2026-12-08T18:40:21.264234+00:00"
+    },
+    {
+      "username": "lucasdickey",
+      "email": "lucas@lucasdickey.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "a-ok-shop.vercel.app",
+      "repo": "lucasdickey/a-ok-shop",
+      "sent_date": "2026-12-08T18:40:44.960203+00:00"
+    },
+    {
+      "username": "ratulhasan",
+      "email": "ratuljh@gmail.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "weDevsOfficial",
+      "repo": "RatulHasan/shopify-changelog-notifier",
+      "sent_date": "2026-12-08T18:40:55.426071+00:00"
+    },
+    {
+      "username": "issaaf",
+      "email": "hello@pqshift.dev",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Pqshift",
+      "repo": "https://pqshift.dev/scan",
+      "sent_date": "2026-12-08T18:41:10.559258+00:00"
+    },
+    {
+      "username": "gokselu",
+      "email": "contact@atlaspve.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Atlaspve",
+      "repo": "https://atlaspve.com/",
+      "sent_date": "2026-12-08T18:41:23.948184+00:00"
     }
   ]
 }
