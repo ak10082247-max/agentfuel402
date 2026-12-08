@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T13:41:43.932374+00:00",
+  "updated_at": "2026-12-08T04:28:32.950096+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -514,7 +514,12 @@
     "smsiam987@gmail.com",
     "runexes@me.com",
     "ivanparfenchuk@gmail.com",
-    "contact@plumes.dev"
+    "contact@plumes.dev",
+    "smartlegionlab@gmail.com",
+    "kwcoms69@gmail.com",
+    "github@trusteed.xyz",
+    "money-maker7826@agentmail.to",
+    "mehulmakwana172@gmail.com"
   ],
   "contacted_users": [
     "bennyjo",
@@ -1018,7 +1023,12 @@
     "siam114",
     "runexes",
     "gazebushka",
-    "jules_esn"
+    "jules_esn",
+    "smartlegionlab",
+    "kw-coms",
+    "trusteedxyz",
+    "sysadmintoolbox",
+    "iammehul"
   ],
   "history": [
     {
@@ -5056,6 +5066,51 @@
       "company": "Plumes",
       "repo": "https://plumes.dev/",
       "sent_date": "2026-12-07T13:41:43.932352+00:00"
+    },
+    {
+      "username": "smartlegionlab",
+      "email": "smartlegionlab@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "Smart Legion Lab",
+      "repo": "smartlegionlab/smartlegionlab-com",
+      "sent_date": "2026-12-08T04:27:15.144330+00:00"
+    },
+    {
+      "username": "kw-coms",
+      "email": "kwcoms69@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "coms.kw.ac.kr",
+      "repo": "kw-coms/coms-website",
+      "sent_date": "2026-12-08T04:27:25.444239+00:00"
+    },
+    {
+      "username": "trusteedxyz",
+      "email": "github@trusteed.xyz",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "Trusteed",
+      "repo": "Trusteedxyz/agentic-commerce-woocommerce",
+      "sent_date": "2026-12-08T04:28:04.254227+00:00"
+    },
+    {
+      "username": "sysadmintoolbox",
+      "email": "money-maker7826@agentmail.to",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Ledgerdove",
+      "repo": "https://ledgerdove.pages.dev/",
+      "sent_date": "2026-12-08T04:28:20.522116+00:00"
+    },
+    {
+      "username": "iammehul",
+      "email": "mehulmakwana172@gmail.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Play",
+      "repo": "https://play.google.com/store/apps/details?id=com.app.kiaranastore&hl=en_US",
+      "sent_date": "2026-12-08T04:28:32.950074+00:00"
     }
   ]
 }
