@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T05:54:58.001569+00:00",
+  "updated_at": "2026-12-09T21:15:21.589066+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -531,7 +531,13 @@
     "akallam04@gmail.com",
     "inc@2inc.org",
     "contact@icelab.sh",
-    "officeapps@vyoma.digital"
+    "officeapps@vyoma.digital",
+    "sosotsertsvadze2@gmail.com",
+    "contact@rust-edu.org",
+    "carteaga@homea.mx",
+    "hello@codedletter.com",
+    "partners@mybillsense.com",
+    "hello@poster.fyi"
   ],
   "contacted_users": [
     "bennyjo",
@@ -1052,7 +1058,13 @@
     "akallam04",
     "inc2734",
     "thatdumbgirl",
-    "prashantrais"
+    "prashantrais",
+    "generalsimus",
+    "rust-edu",
+    "homeaamx",
+    "coded-letter",
+    "speakvora",
+    "alphagen"
   ],
   "history": [
     {
@@ -5243,6 +5255,60 @@
       "company": "Slm",
       "repo": "https://slm.vyoma.digital/",
       "sent_date": "2026-12-09T05:54:58.001544+00:00"
+    },
+    {
+      "username": "generalsimus",
+      "email": "sosotsertsvadze2@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "generalsimus.github.io",
+      "repo": "Generalsimus/KIX",
+      "sent_date": "2026-12-09T21:13:57.486495+00:00"
+    },
+    {
+      "username": "rust-edu",
+      "email": "contact@rust-edu.org",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "rust-edu.org",
+      "repo": "rust-edu/rust-edu.github.io",
+      "sent_date": "2026-12-09T21:14:09.451314+00:00"
+    },
+    {
+      "username": "homeaamx",
+      "email": "carteaga@homea.mx",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "homeawebsite.vercel.app",
+      "repo": "Homeaamx/homea.mx",
+      "sent_date": "2026-12-09T21:14:42.965360+00:00"
+    },
+    {
+      "username": "coded-letter",
+      "email": "hello@codedletter.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "superfunky.pro",
+      "repo": "coded-letter/superfunky-storefront",
+      "sent_date": "2026-12-09T21:14:55.380745+00:00"
+    },
+    {
+      "username": "speakvora",
+      "email": "partners@mybillsense.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "MyBillSense",
+      "repo": "https://mybillsense.com",
+      "sent_date": "2026-12-09T21:15:08.973120+00:00"
+    },
+    {
+      "username": "alphagen",
+      "email": "hello@poster.fyi",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Poster",
+      "repo": "https://poster.fyi/",
+      "sent_date": "2026-12-09T21:15:21.589045+00:00"
     }
   ]
 }
