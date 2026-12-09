@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T18:41:23.948207+00:00",
+  "updated_at": "2026-12-09T05:54:58.001569+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -525,7 +525,13 @@
     "lucas@lucasdickey.com",
     "ratuljh@gmail.com",
     "hello@pqshift.dev",
-    "contact@atlaspve.com"
+    "contact@atlaspve.com",
+    "david@runtimeadmin.com",
+    "angch@tertiaryinfotech.com",
+    "akallam04@gmail.com",
+    "inc@2inc.org",
+    "contact@icelab.sh",
+    "officeapps@vyoma.digital"
   ],
   "contacted_users": [
     "bennyjo",
@@ -1040,7 +1046,13 @@
     "lucasdickey",
     "ratulhasan",
     "issaaf",
-    "gokselu"
+    "gokselu",
+    "runtimeadmin",
+    "alfredang",
+    "akallam04",
+    "inc2734",
+    "thatdumbgirl",
+    "prashantrais"
   ],
   "history": [
     {
@@ -5177,6 +5189,60 @@
       "company": "Atlaspve",
       "repo": "https://atlaspve.com/",
       "sent_date": "2026-12-08T18:41:23.948184+00:00"
+    },
+    {
+      "username": "runtimeadmin",
+      "email": "david@runtimeadmin.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "runtimeadmin.com",
+      "repo": "RunTimeAdmin/tellsweep",
+      "sent_date": "2026-12-09T05:53:33.490381+00:00"
+    },
+    {
+      "username": "alfredang",
+      "email": "angch@tertiaryinfotech.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "Tertiary Infotech Academy Pte Ltd",
+      "repo": "alfredang/ai-pei",
+      "sent_date": "2026-12-09T05:53:43.819450+00:00"
+    },
+    {
+      "username": "akallam04",
+      "email": "akallam04@gmail.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "shopify-support-agent.vercel.app",
+      "repo": "akallam04/shopify-support-agent",
+      "sent_date": "2026-12-09T05:54:14.122401+00:00"
+    },
+    {
+      "username": "inc2734",
+      "email": "inc@2inc.org",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "Monkey Wrench",
+      "repo": "inc2734/unitone-woocommerce-integrator",
+      "sent_date": "2026-12-09T05:54:30.265073+00:00"
+    },
+    {
+      "username": "thatdumbgirl",
+      "email": "contact@icelab.sh",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Icelab",
+      "repo": "https://icelab.sh",
+      "sent_date": "2026-12-09T05:54:47.924113+00:00"
+    },
+    {
+      "username": "prashantrais",
+      "email": "officeapps@vyoma.digital",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Slm",
+      "repo": "https://slm.vyoma.digital/",
+      "sent_date": "2026-12-09T05:54:58.001544+00:00"
     }
   ]
 }
