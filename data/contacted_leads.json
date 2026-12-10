@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T21:15:21.589066+00:00",
+  "updated_at": "2026-12-10T09:46:53.860799+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -537,7 +537,13 @@
     "carteaga@homea.mx",
     "hello@codedletter.com",
     "partners@mybillsense.com",
-    "hello@poster.fyi"
+    "hello@poster.fyi",
+    "mmdparsadev@gmail.com",
+    "templateapp67@gmail.com",
+    "nguyen2202794@gmail.com",
+    "hello@scraperfinder.com",
+    "hello@driveclue.com",
+    "hello@embarko.ai"
   ],
   "contacted_users": [
     "bennyjo",
@@ -1064,7 +1070,13 @@
     "homeaamx",
     "coded-letter",
     "speakvora",
-    "alphagen"
+    "alphagen",
+    "mmdparsa-dev",
+    "templateapp67-oss",
+    "nguyen1976",
+    "bolvein-firex",
+    "ramyanber94",
+    "ankit100"
   ],
   "history": [
     {
@@ -5309,6 +5321,60 @@
       "company": "Poster",
       "repo": "https://poster.fyi/",
       "sent_date": "2026-12-09T21:15:21.589045+00:00"
+    },
+    {
+      "username": "mmdparsa-dev",
+      "email": "mmdparsadev@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "cheghadapp.ir",
+      "repo": "mmdparsa-dev/Cheghad-Website",
+      "sent_date": "2026-12-10T09:45:41.201389+00:00"
+    },
+    {
+      "username": "templateapp67-oss",
+      "email": "templateapp67@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "studioflow-ashen-pi.vercel.app",
+      "repo": "templateapp67-oss/studioflow",
+      "sent_date": "2026-12-10T09:45:53.608386+00:00"
+    },
+    {
+      "username": "nguyen1976",
+      "email": "nguyen2202794@gmail.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "Tr\u01b0\u1eddng \u0111\u1ea1i h\u1ecdc Phenikaa",
+      "repo": "Nguyen1976/intern-vify",
+      "sent_date": "2026-12-10T09:46:11.588486+00:00"
+    },
+    {
+      "username": "bolvein-firex",
+      "email": "hello@scraperfinder.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "scraperfinder.com",
+      "repo": "bolvein-firex/scraping-n8n-workflows",
+      "sent_date": "2026-12-10T09:46:25.330845+00:00"
+    },
+    {
+      "username": "ramyanber94",
+      "email": "hello@driveclue.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Driveclue",
+      "repo": "https://driveclue.com",
+      "sent_date": "2026-12-10T09:46:41.874225+00:00"
+    },
+    {
+      "username": "ankit100",
+      "email": "hello@embarko.ai",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Embarko",
+      "repo": "https://embarko.ai",
+      "sent_date": "2026-12-10T09:46:53.860765+00:00"
     }
   ]
 }
