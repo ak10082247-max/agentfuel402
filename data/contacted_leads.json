@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T05:57:30.892141+00:00",
+  "updated_at": "2026-12-11T23:41:16.481570+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -549,7 +549,13 @@
     "muhammadaqib5475@gmail.com",
     "oyesamuel706@gmail.com",
     "contact@ninthcellstudio.com",
-    "service@airap.io"
+    "service@airap.io",
+    "vp@adaengine.org",
+    "tomkimberlin@gmail.com",
+    "mati35285@gmail.com",
+    "muqeet.pugc@gmail.com",
+    "simdi@withfudge.com",
+    "hello@snipmill.com"
   ],
   "contacted_users": [
     "bennyjo",
@@ -1088,7 +1094,13 @@
     "mrpythonist",
     "samueloluwabunmioye",
     "ninthcell",
-    "airap"
+    "airap",
+    "adaengine",
+    "tomkimberlin",
+    "mati54866",
+    "abdul-muqeet2k",
+    "sim04ful",
+    "fruitbasketlabs"
   ],
   "history": [
     {
@@ -5441,6 +5453,60 @@
       "company": "Airap",
       "repo": "https://airap.io",
       "sent_date": "2026-12-11T05:57:30.892120+00:00"
+    },
+    {
+      "username": "adaengine",
+      "email": "vp@adaengine.org",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "adaengine.org",
+      "repo": "AdaEngine/ada-website",
+      "sent_date": "2026-12-11T23:39:55.676722+00:00"
+    },
+    {
+      "username": "tomkimberlin",
+      "email": "tomkimberlin@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "tomkimberlin.com",
+      "repo": "tomkimberlin/1kb-website",
+      "sent_date": "2026-12-11T23:40:09.874272+00:00"
+    },
+    {
+      "username": "mati54866",
+      "email": "mati35285@gmail.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "demo-store",
+      "repo": "Mati54866/demo-store",
+      "sent_date": "2026-12-11T23:40:26.924712+00:00"
+    },
+    {
+      "username": "abdul-muqeet2k",
+      "email": "muqeet.pugc@gmail.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "EcomFlows Limited",
+      "repo": "abdul-muqeet2k/abdul-muqeet2k",
+      "sent_date": "2026-12-11T23:40:42.626166+00:00"
+    },
+    {
+      "username": "sim04ful",
+      "email": "simdi@withfudge.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Fudge Researcher",
+      "repo": "https://withfudge.com/",
+      "sent_date": "2026-12-11T23:41:02.174894+00:00"
+    },
+    {
+      "username": "fruitbasketlabs",
+      "email": "hello@snipmill.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Snipmill",
+      "repo": "https://snipmill.com/",
+      "sent_date": "2026-12-11T23:41:16.481547+00:00"
     }
   ]
 }
