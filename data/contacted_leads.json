@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T09:46:53.860799+00:00",
+  "updated_at": "2026-12-11T05:57:30.892141+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -543,7 +543,13 @@
     "nguyen2202794@gmail.com",
     "hello@scraperfinder.com",
     "hello@driveclue.com",
-    "hello@embarko.ai"
+    "hello@embarko.ai",
+    "sarkshgrowmore@gmail.com",
+    "ogata_kohara@outlook.com",
+    "muhammadaqib5475@gmail.com",
+    "oyesamuel706@gmail.com",
+    "contact@ninthcellstudio.com",
+    "service@airap.io"
   ],
   "contacted_users": [
     "bennyjo",
@@ -1076,7 +1082,13 @@
     "nguyen1976",
     "bolvein-firex",
     "ramyanber94",
-    "ankit100"
+    "ankit100",
+    "amoghchowdary",
+    "koharachan",
+    "mrpythonist",
+    "samueloluwabunmioye",
+    "ninthcell",
+    "airap"
   ],
   "history": [
     {
@@ -5375,6 +5387,60 @@
       "company": "Embarko",
       "repo": "https://embarko.ai",
       "sent_date": "2026-12-10T09:46:53.860765+00:00"
+    },
+    {
+      "username": "amoghchowdary",
+      "email": "sarkshgrowmore@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "SARKSH",
+      "repo": "Amoghchowdary/Inrishi_Website",
+      "sent_date": "2026-12-11T05:56:25.909367+00:00"
+    },
+    {
+      "username": "koharachan",
+      "email": "ogata_kohara@outlook.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "blog.rainchan.com",
+      "repo": "koharachan/MeowheadOfficial",
+      "sent_date": "2026-12-11T05:56:38.807284+00:00"
+    },
+    {
+      "username": "mrpythonist",
+      "email": "muhammadaqib5475@gmail.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "turbodebt",
+      "repo": "mrpythonist/sellerpilot-ai",
+      "sent_date": "2026-12-11T05:56:53.403991+00:00"
+    },
+    {
+      "username": "samueloluwabunmioye",
+      "email": "oyesamuel706@gmail.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "Freelancer",
+      "repo": "SamuelOluwabunmiOye/shopify-speed-optimization-checklist",
+      "sent_date": "2026-12-11T05:57:05.821445+00:00"
+    },
+    {
+      "username": "ninthcell",
+      "email": "contact@ninthcellstudio.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Gleanash",
+      "repo": "https://gleanash.ninthcellstudio.com/",
+      "sent_date": "2026-12-11T05:57:20.339912+00:00"
+    },
+    {
+      "username": "airap",
+      "email": "service@airap.io",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Airap",
+      "repo": "https://airap.io",
+      "sent_date": "2026-12-11T05:57:30.892120+00:00"
     }
   ]
 }
