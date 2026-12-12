@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T23:41:16.481570+00:00",
+  "updated_at": "2026-12-12T14:54:30.090851+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -555,7 +555,13 @@
     "mati35285@gmail.com",
     "muqeet.pugc@gmail.com",
     "simdi@withfudge.com",
-    "hello@snipmill.com"
+    "hello@snipmill.com",
+    "hello@francescoronel.com",
+    "hivetimes.co.za@gmail.com",
+    "sam@makingpixels.com",
+    "hello@craftastore.com",
+    "tormund@beneficial.no",
+    "team@subjourney.com"
   ],
   "contacted_users": [
     "bennyjo",
@@ -1100,7 +1106,13 @@
     "mati54866",
     "abdul-muqeet2k",
     "sim04ful",
-    "fruitbasketlabs"
+    "fruitbasketlabs",
+    "francescoronel",
+    "aadildhorat-cloud",
+    "ecomcanvas",
+    "craftastore",
+    "bnfcl",
+    "tmxl"
   ],
   "history": [
     {
@@ -5507,6 +5519,60 @@
       "company": "Snipmill",
       "repo": "https://snipmill.com/",
       "sent_date": "2026-12-11T23:41:16.481547+00:00"
+    },
+    {
+      "username": "francescoronel",
+      "email": "hello@francescoronel.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "SlackHQ @Latina-Dev",
+      "repo": "FrancesCoronel/francescoronel.com",
+      "sent_date": "2026-12-12T14:53:17.954077+00:00"
+    },
+    {
+      "username": "aadildhorat-cloud",
+      "email": "hivetimes.co.za@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "hivetimes.co.za",
+      "repo": "aadildhorat-cloud/Hive-TImes",
+      "sent_date": "2026-12-12T14:53:31.609230+00:00"
+    },
+    {
+      "username": "ecomcanvas",
+      "email": "sam@makingpixels.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "ecomcanvas.com",
+      "repo": "ecomcanvas/ecomcanvas",
+      "sent_date": "2026-12-12T14:53:47.916461+00:00"
+    },
+    {
+      "username": "craftastore",
+      "email": "hello@craftastore.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "craftastore.com",
+      "repo": "craftastore/collector-kuji-commerce-architecture",
+      "sent_date": "2026-12-12T14:53:59.502910+00:00"
+    },
+    {
+      "username": "bnfcl",
+      "email": "tormund@beneficial.no",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Modelbias",
+      "repo": "https://www.modelbias.ai/pelican-on-a-bicycle-test",
+      "sent_date": "2026-12-12T14:54:17.117963+00:00"
+    },
+    {
+      "username": "tmxl",
+      "email": "team@subjourney.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Subjourney",
+      "repo": "https://www.subjourney.com/",
+      "sent_date": "2026-12-12T14:54:30.090792+00:00"
     }
   ]
 }
