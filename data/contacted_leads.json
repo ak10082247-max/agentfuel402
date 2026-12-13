@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T06:00:18.418330+00:00",
+  "updated_at": "2026-12-13T21:50:35.007734+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -565,7 +565,13 @@
     "opaidaboda@gmail.com",
     "neilsonsmarry@gmail.com",
     "studio@rewarx.com",
-    "hello@electricmaybe.com"
+    "hello@electricmaybe.com",
+    "f@avasconcelos.com",
+    "sfrady20@gmail.com",
+    "matt@northwave.ai",
+    "hello@openlinker.io",
+    "galateknoloji@gmail.com",
+    "tyler@coolsoftware.dev"
   ],
   "contacted_users": [
     "bennyjo",
@@ -1120,7 +1126,13 @@
     "g-z-arena",
     "loophalt",
     "rewarxstudio",
-    "electricmaybe"
+    "electricmaybe",
+    "favasconcelos",
+    "sfrady20",
+    "topmass",
+    "openlinker-project",
+    "bmars98",
+    "djcoolsoftware"
   ],
   "history": [
     {
@@ -5617,6 +5629,60 @@
       "company": "climaybe",
       "repo": "electricmaybe/climaybe",
       "sent_date": "2026-12-13T06:00:18.418308+00:00"
+    },
+    {
+      "username": "favasconcelos",
+      "email": "f@avasconcelos.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "adidas",
+      "repo": "favasconcelos/favasconcelos.github.io",
+      "sent_date": "2026-12-13T21:49:17.050866+00:00"
+    },
+    {
+      "username": "sfrady20",
+      "email": "sfrady20@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "stevenfrady.com",
+      "repo": "sFrady20/sf",
+      "sent_date": "2026-12-13T21:49:30.818320+00:00"
+    },
+    {
+      "username": "topmass",
+      "email": "matt@northwave.ai",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "northwave.ai",
+      "repo": "topmass/openquick",
+      "sent_date": "2026-12-13T21:49:50.401724+00:00"
+    },
+    {
+      "username": "openlinker-project",
+      "email": "hello@openlinker.io",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "openlinker.io",
+      "repo": "openlinker-project/openlinker",
+      "sent_date": "2026-12-13T21:50:05.709358+00:00"
+    },
+    {
+      "username": "bmars98",
+      "email": "galateknoloji@gmail.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Hidden Safe",
+      "repo": "https://apps.apple.com/us/app/private-vault-hidden-safe/id6842833018",
+      "sent_date": "2026-12-13T21:50:21.882579+00:00"
+    },
+    {
+      "username": "djcoolsoftware",
+      "email": "tyler@coolsoftware.dev",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "ShipSite",
+      "repo": "https://shipsite.sh/",
+      "sent_date": "2026-12-13T21:50:35.007705+00:00"
     }
   ]
 }
