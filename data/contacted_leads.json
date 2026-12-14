@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T21:50:35.007734+00:00",
+  "updated_at": "2026-12-14T14:24:00.096449+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -571,7 +571,13 @@
     "matt@northwave.ai",
     "hello@openlinker.io",
     "galateknoloji@gmail.com",
-    "tyler@coolsoftware.dev"
+    "tyler@coolsoftware.dev",
+    "openphysics.support@gmail.com",
+    "contact@shellui.com",
+    "hello@scalyax.ai",
+    "mvweb.ru@gmail.com",
+    "hello@writereplay.com",
+    "hello@cabincrm.app"
   ],
   "contacted_users": [
     "bennyjo",
@@ -1132,7 +1138,13 @@
     "topmass",
     "openlinker-project",
     "bmars98",
-    "djcoolsoftware"
+    "djcoolsoftware",
+    "openrsi-foundation",
+    "shellui",
+    "scalyax-ai",
+    "vimv9",
+    "wsieroci",
+    "melvingeorge_"
   ],
   "history": [
     {
@@ -5683,6 +5695,60 @@
       "company": "ShipSite",
       "repo": "https://shipsite.sh/",
       "sent_date": "2026-12-13T21:50:35.007705+00:00"
+    },
+    {
+      "username": "openrsi-foundation",
+      "email": "openphysics.support@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "openrsi.foundation",
+      "repo": "OpenRSI-Foundation/openrsi-physics",
+      "sent_date": "2026-12-14T14:22:20.452691+00:00"
+    },
+    {
+      "username": "shellui",
+      "email": "contact@shellui.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "shellui.com",
+      "repo": "shellui/website",
+      "sent_date": "2026-12-14T14:22:30.735709+00:00"
+    },
+    {
+      "username": "scalyax-ai",
+      "email": "hello@scalyax.ai",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "scalyax.ai",
+      "repo": "scalyax-ai/ai-for-ecommerce",
+      "sent_date": "2026-12-14T14:23:17.507747+00:00"
+    },
+    {
+      "username": "vimv9",
+      "email": "mvweb.ru@gmail.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "MVweb.ru",
+      "repo": "ViMV9/mvweb-updates",
+      "sent_date": "2026-12-14T14:23:32.089085+00:00"
+    },
+    {
+      "username": "wsieroci",
+      "email": "hello@writereplay.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "WriteReplay",
+      "repo": "https://www.writereplay.com/",
+      "sent_date": "2026-12-14T14:23:47.476460+00:00"
+    },
+    {
+      "username": "melvingeorge_",
+      "email": "hello@cabincrm.app",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Cabincrm",
+      "repo": "https://cabincrm.app/",
+      "sent_date": "2026-12-14T14:24:00.096425+00:00"
     }
   ]
 }
