@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T14:24:00.096449+00:00",
+  "updated_at": "2026-12-15T12:04:47.105686+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -577,7 +577,13 @@
     "hello@scalyax.ai",
     "mvweb.ru@gmail.com",
     "hello@writereplay.com",
-    "hello@cabincrm.app"
+    "hello@cabincrm.app",
+    "tmtroshko@gmail.com",
+    "khaleddaader229@gmail.com",
+    "hello@cometweb.io",
+    "team@replai.now",
+    "hello@unkrillion.cc",
+    "contact@zhiyuanv.com"
   ],
   "contacted_users": [
     "bennyjo",
@@ -1144,7 +1150,13 @@
     "scalyax-ai",
     "vimv9",
     "wsieroci",
-    "melvingeorge_"
+    "melvingeorge_",
+    "tak0dan",
+    "khaleddaader229-pixel",
+    "cometweb-io",
+    "replai-now",
+    "cnblion",
+    "zhiyuanvision"
   ],
   "history": [
     {
@@ -5749,6 +5761,60 @@
       "company": "Cabincrm",
       "repo": "https://cabincrm.app/",
       "sent_date": "2026-12-14T14:24:00.096425+00:00"
+    },
+    {
+      "username": "tak0dan",
+      "email": "tmtroshko@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "sunshineos-site",
+      "repo": "tak0dan/sunshineos-site",
+      "sent_date": "2026-12-15T12:03:32.198717+00:00"
+    },
+    {
+      "username": "khaleddaader229-pixel",
+      "email": "khaleddaader229@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "dr-khalid-youssef-website-",
+      "repo": "khaleddaader229-pixel/dr-khalid-youssef-website-",
+      "sent_date": "2026-12-15T12:03:42.442080+00:00"
+    },
+    {
+      "username": "cometweb-io",
+      "email": "hello@cometweb.io",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "carbon-badge.cometweb.io",
+      "repo": "CometWeb-io/Carbon-Badge",
+      "sent_date": "2026-12-15T12:04:03.080706+00:00"
+    },
+    {
+      "username": "replai-now",
+      "email": "team@replai.now",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "replai.now",
+      "repo": "ReplAi-Now/shopify-skills",
+      "sent_date": "2026-12-15T12:04:14.421544+00:00"
+    },
+    {
+      "username": "cnblion",
+      "email": "hello@unkrillion.cc",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Unkrillion",
+      "repo": "https://unkrillion.cc/",
+      "sent_date": "2026-12-15T12:04:33.184742+00:00"
+    },
+    {
+      "username": "zhiyuanvision",
+      "email": "contact@zhiyuanv.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "NoteRecall",
+      "repo": "https://www.zhiyuanv.com/en/noterecall.html",
+      "sent_date": "2026-12-15T12:04:47.105662+00:00"
     }
   ]
 }
