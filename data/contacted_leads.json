@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T12:04:47.105686+00:00",
+  "updated_at": "2026-12-16T05:59:53.638424+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -583,7 +583,9 @@
     "hello@cometweb.io",
     "team@replai.now",
     "hello@unkrillion.cc",
-    "contact@zhiyuanv.com"
+    "contact@zhiyuanv.com",
+    "contact@shumoku.dev",
+    "contact@notinferred.com"
   ],
   "contacted_users": [
     "bennyjo",
@@ -1156,7 +1158,9 @@
     "cometweb-io",
     "replai-now",
     "cnblion",
-    "zhiyuanvision"
+    "zhiyuanvision",
+    "shumoku-dev",
+    "notinferred"
   ],
   "history": [
     {
@@ -5815,6 +5819,24 @@
       "company": "NoteRecall",
       "repo": "https://www.zhiyuanv.com/en/noterecall.html",
       "sent_date": "2026-12-15T12:04:47.105662+00:00"
+    },
+    {
+      "username": "shumoku-dev",
+      "email": "contact@shumoku.dev",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "shumoku.dev",
+      "repo": "shumoku-dev/shumoku-website",
+      "sent_date": "2026-12-16T05:59:38.659445+00:00"
+    },
+    {
+      "username": "notinferred",
+      "email": "contact@notinferred.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "notinferred.com",
+      "repo": "notinferred/keypaste-icons",
+      "sent_date": "2026-12-16T05:59:53.638400+00:00"
     }
   ]
 }
