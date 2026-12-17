@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T17:22:45.305172+00:00",
+  "updated_at": "2026-12-17T00:15:12.049350+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -591,7 +591,13 @@
     "thorsten.fuchs@panta-rhei.site",
     "jan@firma.pl",
     "hello@audiophile.fm",
-    "hello@drosophila.io"
+    "hello@drosophila.io",
+    "firstclassgamer0301@gmail.com",
+    "ana.sa.oliveira7@gmail.com",
+    "demo@notifuse.com",
+    "dineshinau@gmail.com",
+    "contact@aippt.org",
+    "pmandelstein@gmail.com"
   ],
   "contacted_users": [
     "bennyjo",
@@ -1172,7 +1178,13 @@
     "thorfuchs",
     "twojoms",
     "bojanvidanovic",
-    "malecnsfly"
+    "malecnsfly",
+    "liquid-create-lab",
+    "a104437ana",
+    "notifuse",
+    "dineshinau",
+    "jimmyaippt",
+    "pmandelstein"
   ],
   "history": [
     {
@@ -5903,6 +5915,60 @@
       "company": "Drosophila",
       "repo": "https://drosophila.io/",
       "sent_date": "2026-12-16T17:22:45.305145+00:00"
+    },
+    {
+      "username": "liquid-create-lab",
+      "email": "firstclassgamer0301@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "Liquid-AI",
+      "repo": "Liquid-Create-Lab/Liquid-AI",
+      "sent_date": "2026-12-17T00:13:54.166986+00:00"
+    },
+    {
+      "username": "a104437ana",
+      "email": "ana.sa.oliveira7@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "University of Minho",
+      "repo": "a104437ana/a104437ana.github.io",
+      "sent_date": "2026-12-17T00:14:05.260120+00:00"
+    },
+    {
+      "username": "notifuse",
+      "email": "demo@notifuse.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "notifuse.com",
+      "repo": "Notifuse/liquidgo",
+      "sent_date": "2026-12-17T00:14:30.760251+00:00"
+    },
+    {
+      "username": "dineshinau",
+      "email": "dineshinau@gmail.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "WP By Dinesh",
+      "repo": "dineshinau/bulk-cogs-editor-for-woocommerce",
+      "sent_date": "2026-12-17T00:14:44.489958+00:00"
+    },
+    {
+      "username": "jimmyaippt",
+      "email": "contact@aippt.org",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Browser-only PPTX compressor",
+      "repo": "https://aippt.org/compress-ppt",
+      "sent_date": "2026-12-17T00:15:00.825538+00:00"
+    },
+    {
+      "username": "pmandelstein",
+      "email": "pmandelstein@gmail.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Wisdomtable",
+      "repo": "https://wisdomtable.ai/",
+      "sent_date": "2026-12-17T00:15:12.049328+00:00"
     }
   ]
 }
