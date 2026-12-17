@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T06:02:39.794640+00:00",
+  "updated_at": "2026-12-17T13:19:57.515258+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -600,7 +600,12 @@
     "pmandelstein@gmail.com",
     "joeltanec@gmail.com",
     "michael@avataragency.ai",
-    "hello@lazy-ants.de"
+    "hello@lazy-ants.de",
+    "vazao.andre@gmail.com",
+    "parasbhambhani07@gmail.com",
+    "contact@addingwell.com",
+    "contact@jenz.ai",
+    "hello@netprojects.com"
   ],
   "contacted_users": [
     "bennyjo",
@@ -1190,7 +1195,12 @@
     "pmandelstein",
     "joelfatnugget",
     "mickey11xre",
-    "lazy-ants"
+    "lazy-ants",
+    "andrevazao",
+    "parasbhambhani0711",
+    "addingwell",
+    "jenz-ai",
+    "alexmichalas"
   ],
   "history": [
     {
@@ -6002,6 +6012,51 @@
       "company": "lazy-ants.de",
       "repo": "lazy-ants/agent-ready-store",
       "sent_date": "2026-12-17T06:02:39.794618+00:00"
+    },
+    {
+      "username": "andrevazao",
+      "email": "vazao.andre@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "Baribudos Studio",
+      "repo": "AndreVazao/baribudos-studio-website",
+      "sent_date": "2026-12-17T13:18:53.962425+00:00"
+    },
+    {
+      "username": "parasbhambhani0711",
+      "email": "parasbhambhani07@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "djs-helios-website.vercel.app",
+      "repo": "parasbhambhani0711/djs_helios_webiste_final",
+      "sent_date": "2026-12-17T13:19:06.010795+00:00"
+    },
+    {
+      "username": "addingwell",
+      "email": "contact@addingwell.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "addingwell.com",
+      "repo": "addingwell/gtm-container-web-shopify",
+      "sent_date": "2026-12-17T13:19:22.570813+00:00"
+    },
+    {
+      "username": "jenz-ai",
+      "email": "contact@jenz.ai",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "meetjenz.com",
+      "repo": "jenz-ai/cro-skills",
+      "sent_date": "2026-12-17T13:19:33.490750+00:00"
+    },
+    {
+      "username": "alexmichalas",
+      "email": "hello@netprojects.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Netprojects",
+      "repo": "https://netprojects.com/netgenuine-ai-detection",
+      "sent_date": "2026-12-17T13:19:57.515232+00:00"
     }
   ]
 }
