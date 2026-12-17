@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T00:15:12.049350+00:00",
+  "updated_at": "2026-12-17T06:02:39.794640+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -597,7 +597,10 @@
     "demo@notifuse.com",
     "dineshinau@gmail.com",
     "contact@aippt.org",
-    "pmandelstein@gmail.com"
+    "pmandelstein@gmail.com",
+    "joeltanec@gmail.com",
+    "michael@avataragency.ai",
+    "hello@lazy-ants.de"
   ],
   "contacted_users": [
     "bennyjo",
@@ -1184,7 +1187,10 @@
     "notifuse",
     "dineshinau",
     "jimmyaippt",
-    "pmandelstein"
+    "pmandelstein",
+    "joelfatnugget",
+    "mickey11xre",
+    "lazy-ants"
   ],
   "history": [
     {
@@ -5969,6 +5975,33 @@
       "company": "Wisdomtable",
       "repo": "https://wisdomtable.ai/",
       "sent_date": "2026-12-17T00:15:12.049328+00:00"
+    },
+    {
+      "username": "joelfatnugget",
+      "email": "joeltanec@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "BloodBankLevel",
+      "repo": "joelfatnugget/BloodBankLevel",
+      "sent_date": "2026-12-17T06:01:33.588432+00:00"
+    },
+    {
+      "username": "mickey11xre",
+      "email": "michael@avataragency.ai",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "avataragency.ai",
+      "repo": "Mickey11xre/avataragency",
+      "sent_date": "2026-12-17T06:01:47.440464+00:00"
+    },
+    {
+      "username": "lazy-ants",
+      "email": "hello@lazy-ants.de",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "lazy-ants.de",
+      "repo": "lazy-ants/agent-ready-store",
+      "sent_date": "2026-12-17T06:02:39.794618+00:00"
     }
   ]
 }
