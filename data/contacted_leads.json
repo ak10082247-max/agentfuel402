@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T13:19:57.515258+00:00",
+  "updated_at": "2026-12-17T19:48:36.138226+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -605,7 +605,13 @@
     "parasbhambhani07@gmail.com",
     "contact@addingwell.com",
     "contact@jenz.ai",
-    "hello@netprojects.com"
+    "hello@netprojects.com",
+    "hello@ravisiontech.com",
+    "hello@getkomendly.com",
+    "hi@tavarov.com",
+    "karimadel1901@gmail.com",
+    "lars.horpestad@teamveristria.com",
+    "hello@nailexcel.com"
   ],
   "contacted_users": [
     "bennyjo",
@@ -1200,7 +1206,13 @@
     "parasbhambhani0711",
     "addingwell",
     "jenz-ai",
-    "alexmichalas"
+    "alexmichalas",
+    "ravision-tech",
+    "gahroot",
+    "tavarovwallet",
+    "angelleye",
+    "stackshortlist",
+    "dubovetzky"
   ],
   "history": [
     {
@@ -6057,6 +6069,60 @@
       "company": "Netprojects",
       "repo": "https://netprojects.com/netgenuine-ai-detection",
       "sent_date": "2026-12-17T13:19:57.515232+00:00"
+    },
+    {
+      "username": "ravision-tech",
+      "email": "hello@ravisiontech.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "ravisiontech.com",
+      "repo": "Ravision-Tech/ravisiontech.com",
+      "sent_date": "2026-12-17T19:47:12.450215+00:00"
+    },
+    {
+      "username": "gahroot",
+      "email": "hello@getkomendly.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "komendly.com",
+      "repo": "Gahroot/Komendly",
+      "sent_date": "2026-12-17T19:47:26.368463+00:00"
+    },
+    {
+      "username": "tavarovwallet",
+      "email": "hi@tavarov.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "Tavarov",
+      "repo": "tavarovwallet/tavarov",
+      "sent_date": "2026-12-17T19:47:51.821816+00:00"
+    },
+    {
+      "username": "angelleye",
+      "email": "karimadel1901@gmail.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "angelleye.com",
+      "repo": "angelleye/paypal-woocommerce",
+      "sent_date": "2026-12-17T19:48:05.154809+00:00"
+    },
+    {
+      "username": "stackshortlist",
+      "email": "lars.horpestad@teamveristria.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Stacksolutions",
+      "repo": "https://stacksolutions.dev/deliverability-test",
+      "sent_date": "2026-12-17T19:48:23.821571+00:00"
+    },
+    {
+      "username": "dubovetzky",
+      "email": "hello@nailexcel.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Nailexcel",
+      "repo": "https://nailexcel.com/",
+      "sent_date": "2026-12-17T19:48:36.138206+00:00"
     }
   ]
 }
