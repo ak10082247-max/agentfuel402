@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T09:46:43.804975+00:00",
+  "updated_at": "2026-12-18T17:46:38.560161+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -623,7 +623,12 @@
     "kevinmark7498@gmail.com",
     "tahirfaiz311@gmail.com",
     "contact@aitankarena.com",
-    "paintedfatecontact@gmail.com"
+    "paintedfatecontact@gmail.com",
+    "abbasihunain257@gmail.com",
+    "contact@goappo.io",
+    "integration@payrexx.com",
+    "mail@atmostfear-entertainment.com",
+    "hello@trykansoapp.com"
   ],
   "contacted_users": [
     "bennyjo",
@@ -1236,7 +1241,12 @@
     "kevcode-absurd",
     "muhammad-tahir-faiz",
     "tomoe721",
-    "tonipotato"
+    "tonipotato",
+    "touheedabbasi",
+    "appolabs",
+    "payrexx",
+    "aegiswp",
+    "workdone0"
   ],
   "history": [
     {
@@ -6255,6 +6265,51 @@
       "company": "Paintedfate",
       "repo": "https://paintedfate.com/",
       "sent_date": "2026-12-18T09:46:43.804946+00:00"
+    },
+    {
+      "username": "touheedabbasi",
+      "email": "abbasihunain257@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "Freelance Frontend Developer",
+      "repo": "TouheedAbbasi/Azizi-Quran-Academy",
+      "sent_date": "2026-12-18T17:45:14.437226+00:00"
+    },
+    {
+      "username": "appolabs",
+      "email": "contact@goappo.io",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "goappo.io",
+      "repo": "appolabs/appo",
+      "sent_date": "2026-12-18T17:45:26.414994+00:00"
+    },
+    {
+      "username": "payrexx",
+      "email": "integration@payrexx.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "payrexx.com",
+      "repo": "payrexx/woocommerce-payrexx-gateway",
+      "sent_date": "2026-12-18T17:46:03.904252+00:00"
+    },
+    {
+      "username": "aegiswp",
+      "email": "mail@atmostfear-entertainment.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "atmostfear-entertainment.com",
+      "repo": "aegiswp/aegis",
+      "sent_date": "2026-12-18T17:46:17.874558+00:00"
+    },
+    {
+      "username": "workdone0",
+      "email": "hello@trykansoapp.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Kanso",
+      "repo": "https://www.trykansoapp.com/",
+      "sent_date": "2026-12-18T17:46:38.560142+00:00"
     }
   ]
 }
