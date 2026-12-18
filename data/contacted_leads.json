@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T17:46:38.560161+00:00",
+  "updated_at": "2026-12-18T22:08:39.740714+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -628,7 +628,13 @@
     "contact@goappo.io",
     "integration@payrexx.com",
     "mail@atmostfear-entertainment.com",
-    "hello@trykansoapp.com"
+    "hello@trykansoapp.com",
+    "john@allpurpose.ai",
+    "paul@hibbittsdesign.org",
+    "pawel@fluxlab.pl",
+    "gerardomaidana@outlook.com",
+    "hello@tryrumio.com",
+    "hello@niblings.ai"
   ],
   "contacted_users": [
     "bennyjo",
@@ -1246,7 +1252,13 @@
     "appolabs",
     "payrexx",
     "aegiswp",
-    "workdone0"
+    "workdone0",
+    "johndickerson",
+    "hibbitts-design",
+    "rodorn",
+    "charlyzeta",
+    "leoliuuu",
+    "pycoclaw"
   ],
   "history": [
     {
@@ -6310,6 +6322,60 @@
       "company": "Kanso",
       "repo": "https://www.trykansoapp.com/",
       "sent_date": "2026-12-18T17:46:38.560142+00:00"
+    },
+    {
+      "username": "johndickerson",
+      "email": "john@allpurpose.ai",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "All Purpose",
+      "repo": "JohnDickerson/website",
+      "sent_date": "2026-12-18T22:07:06.734095+00:00"
+    },
+    {
+      "username": "hibbitts-design",
+      "email": "paul@hibbittsdesign.org",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "hibbitts-design.github.io",
+      "repo": "hibbitts-design/docsify-open-publishing-starter-kit",
+      "sent_date": "2026-12-18T22:07:20.544015+00:00"
+    },
+    {
+      "username": "rodorn",
+      "email": "pawel@fluxlab.pl",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "fluxlab.pl",
+      "repo": "rodorn/fluxlab-baselinker-shopify-sync",
+      "sent_date": "2026-12-18T22:07:47.041258+00:00"
+    },
+    {
+      "username": "charlyzeta",
+      "email": "gerardomaidana@outlook.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "WooTag",
+      "repo": "CharlyZeta/WooTag",
+      "sent_date": "2026-12-18T22:07:57.625377+00:00"
+    },
+    {
+      "username": "leoliuuu",
+      "email": "hello@tryrumio.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Tryrumio",
+      "repo": "https://tryrumio.com/assets",
+      "sent_date": "2026-12-18T22:08:28.585158+00:00"
+    },
+    {
+      "username": "pycoclaw",
+      "email": "hello@niblings.ai",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Niblings",
+      "repo": "https://bloodynora.ai/",
+      "sent_date": "2026-12-18T22:08:39.740686+00:00"
     }
   ]
 }
