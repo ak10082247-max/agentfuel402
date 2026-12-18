@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T19:48:36.138226+00:00",
+  "updated_at": "2026-12-18T00:44:34.350716+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -611,7 +611,13 @@
     "hi@tavarov.com",
     "karimadel1901@gmail.com",
     "lars.horpestad@teamveristria.com",
-    "hello@nailexcel.com"
+    "hello@nailexcel.com",
+    "anthony@hephaistox.fr",
+    "zsc.guru@gmail.com",
+    "office@zinndigital.com",
+    "contact@g2rd.fr",
+    "summit@mail.grokbot.com",
+    "hello@ratmal.app"
   ],
   "contacted_users": [
     "bennyjo",
@@ -1212,7 +1218,13 @@
     "tavarovwallet",
     "angelleye",
     "stackshortlist",
-    "dubovetzky"
+    "dubovetzky",
+    "hephaistox",
+    "zhangshichuan",
+    "zinn-digital",
+    "sebg2rd",
+    "summitships",
+    "neuling"
   ],
   "history": [
     {
@@ -6123,6 +6135,60 @@
       "company": "Nailexcel",
       "repo": "https://nailexcel.com/",
       "sent_date": "2026-12-17T19:48:36.138206+00:00"
+    },
+    {
+      "username": "hephaistox",
+      "email": "anthony@hephaistox.fr",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "hephaistox.com",
+      "repo": "hephaistox/landing",
+      "sent_date": "2026-12-18T00:43:04.050658+00:00"
+    },
+    {
+      "username": "zhangshichuan",
+      "email": "zsc.guru@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "maxzhang.site",
+      "repo": "zhangshichuan/maxzhang.site",
+      "sent_date": "2026-12-18T00:43:15.903951+00:00"
+    },
+    {
+      "username": "zinn-digital",
+      "email": "office@zinndigital.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "zinndigital.com",
+      "repo": "Zinn-Digital/zinn-reseller-toolkit",
+      "sent_date": "2026-12-18T00:43:47.548226+00:00"
+    },
+    {
+      "username": "sebg2rd",
+      "email": "contact@g2rd.fr",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "G2RD",
+      "repo": "SebG2RD/g2rd-theme",
+      "sent_date": "2026-12-18T00:43:59.915279+00:00"
+    },
+    {
+      "username": "summitships",
+      "email": "summit@mail.grokbot.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Aiautomationforbeginners",
+      "repo": "https://aiautomationforbeginners.com",
+      "sent_date": "2026-12-18T00:44:19.976561+00:00"
+    },
+    {
+      "username": "neuling",
+      "email": "hello@ratmal.app",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Ratmal",
+      "repo": "https://ratmal.app",
+      "sent_date": "2026-12-18T00:44:34.350689+00:00"
     }
   ]
 }
