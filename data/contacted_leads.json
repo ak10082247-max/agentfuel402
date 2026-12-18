@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T00:44:34.350716+00:00",
+  "updated_at": "2026-12-18T09:46:43.804975+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -617,7 +617,13 @@
     "office@zinndigital.com",
     "contact@g2rd.fr",
     "summit@mail.grokbot.com",
-    "hello@ratmal.app"
+    "hello@ratmal.app",
+    "husnajuman5@gmail.com",
+    "communityoffice@medrunner.space",
+    "kevinmark7498@gmail.com",
+    "tahirfaiz311@gmail.com",
+    "contact@aitankarena.com",
+    "paintedfatecontact@gmail.com"
   ],
   "contacted_users": [
     "bennyjo",
@@ -1224,7 +1230,13 @@
     "zinn-digital",
     "sebg2rd",
     "summitships",
-    "neuling"
+    "neuling",
+    "husnajuman5",
+    "medrunner-services",
+    "kevcode-absurd",
+    "muhammad-tahir-faiz",
+    "tomoe721",
+    "tonipotato"
   ],
   "history": [
     {
@@ -6189,6 +6201,60 @@
       "company": "Ratmal",
       "repo": "https://ratmal.app",
       "sent_date": "2026-12-18T00:44:34.350689+00:00"
+    },
+    {
+      "username": "husnajuman5",
+      "email": "husnajuman5@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "husnajuman5.github.io",
+      "repo": "husnajuman5/husnajuman5.github.io",
+      "sent_date": "2026-12-18T09:45:32.557634+00:00"
+    },
+    {
+      "username": "medrunner-services",
+      "email": "communityoffice@medrunner.space",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "portal.medrunner.space",
+      "repo": "medrunner-services/Client-Portal",
+      "sent_date": "2026-12-18T09:45:44.560349+00:00"
+    },
+    {
+      "username": "kevcode-absurd",
+      "email": "kevinmark7498@gmail.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "useaiblocks.com",
+      "repo": "KevCode-Absurd/ai-blocks-ecom-os",
+      "sent_date": "2026-12-18T09:46:03.548637+00:00"
+    },
+    {
+      "username": "muhammad-tahir-faiz",
+      "email": "tahirfaiz311@gmail.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "muhammad-tahir-faiz-portfolio.vercel.app",
+      "repo": "muhammad-tahir-faiz/muhammad-tahir-faiz-Portfolio",
+      "sent_date": "2026-12-18T09:46:14.071057+00:00"
+    },
+    {
+      "username": "tomoe721",
+      "email": "contact@aitankarena.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "AI Tank Arena",
+      "repo": "https://aitankarena.com/",
+      "sent_date": "2026-12-18T09:46:30.934352+00:00"
+    },
+    {
+      "username": "tonipotato",
+      "email": "paintedfatecontact@gmail.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Paintedfate",
+      "repo": "https://paintedfate.com/",
+      "sent_date": "2026-12-18T09:46:43.804946+00:00"
     }
   ]
 }
