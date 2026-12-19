@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T12:24:59.376724+00:00",
+  "updated_at": "2026-12-19T19:10:14.707117+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -645,7 +645,13 @@
     "karekkat@lpccaen.in2p3.fr",
     "abiodauda@gmail.com",
     "you@yourcompany.com",
-    "surface@breach.blue"
+    "surface@breach.blue",
+    "artiordex@gmail.com",
+    "rtinklenberg@gmail.com",
+    "rupam.krishna999@gmail.com",
+    "contact@invoiceninja.com",
+    "hello@justlock.in",
+    "hello@bigboard.games"
   ],
   "contacted_users": [
     "bennyjo",
@@ -1280,7 +1286,13 @@
     "adarsh-karekkat",
     "sulaiman-dauda",
     "timbo4320",
-    "donebysimon"
+    "donebysimon",
+    "artiordex",
+    "ryantinklenberg",
+    "rupam2234",
+    "invoiceninja",
+    "rahilmavani",
+    "andrewstetsenko"
   ],
   "history": [
     {
@@ -6497,6 +6509,60 @@
       "company": "Breach",
       "repo": "https://breach.blue",
       "sent_date": "2026-12-19T12:24:59.376701+00:00"
+    },
+    {
+      "username": "artiordex",
+      "email": "artiordex@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "artiordex",
+      "repo": "artiordex/artiordex",
+      "sent_date": "2026-12-19T19:08:50.624342+00:00"
+    },
+    {
+      "username": "ryantinklenberg",
+      "email": "rtinklenberg@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "ryantinklenberg.github.io",
+      "repo": "ryantinklenberg/ryantinklenberg.github.io",
+      "sent_date": "2026-12-19T19:09:03.570727+00:00"
+    },
+    {
+      "username": "rupam2234",
+      "email": "rupam.krishna999@gmail.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "rupam",
+      "repo": "rupam2234/migration-master",
+      "sent_date": "2026-12-19T19:09:31.140870+00:00"
+    },
+    {
+      "username": "invoiceninja",
+      "email": "contact@invoiceninja.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "wordpress.org",
+      "repo": "invoiceninja/wordpress",
+      "sent_date": "2026-12-19T19:09:43.988397+00:00"
+    },
+    {
+      "username": "rahilmavani",
+      "email": "hello@justlock.in",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Just Lock In",
+      "repo": "https://justlock.in",
+      "sent_date": "2026-12-19T19:10:02.681616+00:00"
+    },
+    {
+      "username": "andrewstetsenko",
+      "email": "hello@bigboard.games",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Bigboard.games",
+      "repo": "https://bigboard.games/",
+      "sent_date": "2026-12-19T19:10:14.707096+00:00"
     }
   ]
 }
