@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T05:24:18.083627+00:00",
+  "updated_at": "2026-12-19T12:24:59.376724+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -640,7 +640,12 @@
     "awelist@inboxshield.ca",
     "candidosg@gmail.com",
     "xe.iaso@techaro.lol",
-    "hello@instanamez.com"
+    "hello@instanamez.com",
+    "amirsoahil10@gmail.com",
+    "karekkat@lpccaen.in2p3.fr",
+    "abiodauda@gmail.com",
+    "you@yourcompany.com",
+    "surface@breach.blue"
   ],
   "contacted_users": [
     "bennyjo",
@@ -1270,7 +1275,12 @@
     "awelist",
     "candidosales",
     "sub_net",
-    "instanamez"
+    "instanamez",
+    "amirsohail100",
+    "adarsh-karekkat",
+    "sulaiman-dauda",
+    "timbo4320",
+    "donebysimon"
   ],
   "history": [
     {
@@ -6442,6 +6452,51 @@
       "company": "InstaNamez",
       "repo": "https://instanamez.com/",
       "sent_date": "2026-12-19T05:24:18.083602+00:00"
+    },
+    {
+      "username": "amirsohail100",
+      "email": "amirsoahil10@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "quadra-studio.onrender.com",
+      "repo": "amirsohail100/Web-Template-Hub",
+      "sent_date": "2026-12-19T12:23:11.743320+00:00"
+    },
+    {
+      "username": "adarsh-karekkat",
+      "email": "karekkat@lpccaen.in2p3.fr",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "adarsh-karekkat.github.io",
+      "repo": "adarsh-karekkat/adarsh-karekkat.github.io",
+      "sent_date": "2026-12-19T12:23:23.719713+00:00"
+    },
+    {
+      "username": "sulaiman-dauda",
+      "email": "abiodauda@gmail.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "Sportsafe UK Ltd",
+      "repo": "Sulaiman-Dauda/slipstream",
+      "sent_date": "2026-12-19T12:24:08.600178+00:00"
+    },
+    {
+      "username": "timbo4320",
+      "email": "you@yourcompany.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Sanshead",
+      "repo": "https://sanshead.com/",
+      "sent_date": "2026-12-19T12:24:45.156358+00:00"
+    },
+    {
+      "username": "donebysimon",
+      "email": "surface@breach.blue",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Breach",
+      "repo": "https://breach.blue",
+      "sent_date": "2026-12-19T12:24:59.376701+00:00"
     }
   ]
 }
