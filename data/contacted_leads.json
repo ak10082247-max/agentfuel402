@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T22:08:39.740714+00:00",
+  "updated_at": "2026-12-19T05:24:18.083627+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -634,7 +634,13 @@
     "pawel@fluxlab.pl",
     "gerardomaidana@outlook.com",
     "hello@tryrumio.com",
-    "hello@niblings.ai"
+    "hello@niblings.ai",
+    "juliancheung97@gmail.com",
+    "leocpsantos94@gmail.com",
+    "awelist@inboxshield.ca",
+    "candidosg@gmail.com",
+    "xe.iaso@techaro.lol",
+    "hello@instanamez.com"
   ],
   "contacted_users": [
     "bennyjo",
@@ -1258,7 +1264,13 @@
     "rodorn",
     "charlyzeta",
     "leoliuuu",
-    "pycoclaw"
+    "pycoclaw",
+    "thebooleanjulian",
+    "leocpsantos",
+    "awelist",
+    "candidosales",
+    "sub_net",
+    "instanamez"
   ],
   "history": [
     {
@@ -6376,6 +6388,60 @@
       "company": "Niblings",
       "repo": "https://bloodynora.ai/",
       "sent_date": "2026-12-18T22:08:39.740686+00:00"
+    },
+    {
+      "username": "thebooleanjulian",
+      "email": "juliancheung97@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "Singapore",
+      "repo": "TheBooleanJulian/accurova-card",
+      "sent_date": "2026-12-19T05:22:57.104358+00:00"
+    },
+    {
+      "username": "leocpsantos",
+      "email": "leocpsantos94@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "atalho.ia.br",
+      "repo": "Leocpsantos/atalho-ia-site",
+      "sent_date": "2026-12-19T05:23:11.461739+00:00"
+    },
+    {
+      "username": "awelist",
+      "email": "awelist@inboxshield.ca",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "lnktr.net",
+      "repo": "awelist/awesome-shopify",
+      "sent_date": "2026-12-19T05:23:35.084292+00:00"
+    },
+    {
+      "username": "candidosales",
+      "email": "candidosg@gmail.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "Smile.io",
+      "repo": "candidosales/svelte-shopify-polaris-icons",
+      "sent_date": "2026-12-19T05:23:50.079910+00:00"
+    },
+    {
+      "username": "sub_net",
+      "email": "xe.iaso@techaro.lol",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Git",
+      "repo": "https://git.exil.es/chaos/chaOS-sn-mc-blackwell",
+      "sent_date": "2026-12-19T05:24:05.258535+00:00"
+    },
+    {
+      "username": "instanamez",
+      "email": "hello@instanamez.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "InstaNamez",
+      "repo": "https://instanamez.com/",
+      "sent_date": "2026-12-19T05:24:18.083602+00:00"
     }
   ]
 }
