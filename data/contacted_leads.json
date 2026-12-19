@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T19:10:14.707117+00:00",
+  "updated_at": "2026-12-19T23:56:20.659510+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -651,7 +651,13 @@
     "rupam.krishna999@gmail.com",
     "contact@invoiceninja.com",
     "hello@justlock.in",
-    "hello@bigboard.games"
+    "hello@bigboard.games",
+    "kontakt@stamm-phoenix.de",
+    "contact@lyzev.dev",
+    "ai@agenticconsciousness.com.au",
+    "bertin.kenol@omniflexfitness.com",
+    "hello@merlonwaf.com",
+    "contact@fursoy.com"
   ],
   "contacted_users": [
     "bennyjo",
@@ -1292,7 +1298,13 @@
     "rupam2234",
     "invoiceninja",
     "rahilmavani",
-    "andrewstetsenko"
+    "andrewstetsenko",
+    "stamm-phoenix",
+    "lyzev",
+    "hallyaus",
+    "omniflexfitness",
+    "senti_sentient",
+    "fursoy"
   ],
   "history": [
     {
@@ -6563,6 +6575,60 @@
       "company": "Bigboard.games",
       "repo": "https://bigboard.games/",
       "sent_date": "2026-12-19T19:10:14.707096+00:00"
+    },
+    {
+      "username": "stamm-phoenix",
+      "email": "kontakt@stamm-phoenix.de",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "stamm-phoenix.de",
+      "repo": "stamm-phoenix/website-astro",
+      "sent_date": "2026-12-19T23:55:01.522340+00:00"
+    },
+    {
+      "username": "lyzev",
+      "email": "contact@lyzev.dev",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "SchizoidDevelopment",
+      "repo": "Lyzev/Lyzev",
+      "sent_date": "2026-12-19T23:55:16.372487+00:00"
+    },
+    {
+      "username": "hallyaus",
+      "email": "ai@agenticconsciousness.com.au",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "agenticconsciousness.com.au",
+      "repo": "HallyAus/Shopify-home-assistant",
+      "sent_date": "2026-12-19T23:55:35.987381+00:00"
+    },
+    {
+      "username": "omniflexfitness",
+      "email": "bertin.kenol@omniflexfitness.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "omniflexfitness",
+      "repo": "OmniFlexFitness/OmniFlex-Shopify-Theme",
+      "sent_date": "2026-12-19T23:55:49.663501+00:00"
+    },
+    {
+      "username": "senti_sentient",
+      "email": "hello@merlonwaf.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "MerlonWAF",
+      "repo": "https://merlonwaf.com/",
+      "sent_date": "2026-12-19T23:56:06.798248+00:00"
+    },
+    {
+      "username": "fursoy",
+      "email": "contact@fursoy.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Fursoy",
+      "repo": "https://fursoy.com/",
+      "sent_date": "2026-12-19T23:56:20.659486+00:00"
     }
   ]
 }
