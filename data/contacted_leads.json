@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T05:13:31.733667+00:00",
+  "updated_at": "2026-12-20T12:30:35.886302+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -663,7 +663,12 @@
     "antoine.schaller@akson.ch",
     "frameyourways@gmail.com",
     "z5code0@gmail.com",
-    "contact@colormatchinggame.app"
+    "contact@colormatchinggame.app",
+    "me@lycarus.cn",
+    "a.dostam.7@gmail.com",
+    "bitpal.pro.gateway@gmail.com",
+    "hello@wpmaven.ai",
+    "devtrollo@gmail.com"
   ],
   "contacted_users": [
     "bennyjo",
@@ -1316,7 +1321,12 @@
     "antoineschaller",
     "the-om-pawar",
     "z5code",
-    "zhifenzhu"
+    "zhifenzhu",
+    "lyy1119",
+    "dostam-07",
+    "bitpalprogateway-lab",
+    "wpmaven",
+    "devtrollo_qr"
   ],
   "history": [
     {
@@ -6695,6 +6705,51 @@
       "company": "Color Matching Game",
       "repo": "https://colormatchinggame.app/",
       "sent_date": "2026-12-20T05:13:31.733644+00:00"
+    },
+    {
+      "username": "lyy1119",
+      "email": "me@lycarus.cn",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "music.demo.lycarus.cn",
+      "repo": "lyy1119/MyMusicWebsite",
+      "sent_date": "2026-12-20T12:29:23.972532+00:00"
+    },
+    {
+      "username": "dostam-07",
+      "email": "a.dostam.7@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "To-Figma-Extension",
+      "repo": "Dostam-07/To-Figma-Extension",
+      "sent_date": "2026-12-20T12:29:34.088672+00:00"
+    },
+    {
+      "username": "bitpalprogateway-lab",
+      "email": "bitpal.pro.gateway@gmail.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "bitpal",
+      "repo": "bitpalprogateway-lab/bitpal-sdk",
+      "sent_date": "2026-12-20T12:29:57.404906+00:00"
+    },
+    {
+      "username": "wpmaven",
+      "email": "hello@wpmaven.ai",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "wpmaven.ai",
+      "repo": "wpmaven/wpmaven",
+      "sent_date": "2026-12-20T12:30:11.307444+00:00"
+    },
+    {
+      "username": "devtrollo_qr",
+      "email": "devtrollo@gmail.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "SnapVerto",
+      "repo": "https://play.google.com/store/apps/details?id=com.devtrollo.snapverto&hl=en_US",
+      "sent_date": "2026-12-20T12:30:35.886281+00:00"
     }
   ]
 }
