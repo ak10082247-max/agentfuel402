@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T23:56:20.659510+00:00",
+  "updated_at": "2026-12-20T05:13:31.733667+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -657,7 +657,13 @@
     "ai@agenticconsciousness.com.au",
     "bertin.kenol@omniflexfitness.com",
     "hello@merlonwaf.com",
-    "contact@fursoy.com"
+    "contact@fursoy.com",
+    "contact@eunus.com.bd",
+    "anton@neatsoft.dev",
+    "antoine.schaller@akson.ch",
+    "frameyourways@gmail.com",
+    "z5code0@gmail.com",
+    "contact@colormatchinggame.app"
   ],
   "contacted_users": [
     "bennyjo",
@@ -1304,7 +1310,13 @@
     "hallyaus",
     "omniflexfitness",
     "senti_sentient",
-    "fursoy"
+    "fursoy",
+    "eunusctg",
+    "spy4x",
+    "antoineschaller",
+    "the-om-pawar",
+    "z5code",
+    "zhifenzhu"
   ],
   "history": [
     {
@@ -6629,6 +6641,60 @@
       "company": "Fursoy",
       "repo": "https://fursoy.com/",
       "sent_date": "2026-12-19T23:56:20.659486+00:00"
+    },
+    {
+      "username": "eunusctg",
+      "email": "contact@eunus.com.bd",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "Techctg inc",
+      "repo": "eunusctg/pidroid",
+      "sent_date": "2026-12-20T05:12:24.535164+00:00"
+    },
+    {
+      "username": "spy4x",
+      "email": "anton@neatsoft.dev",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "Founder @ NeatSoft PTE LTD",
+      "repo": "spy4x/seed",
+      "sent_date": "2026-12-20T05:12:37.913481+00:00"
+    },
+    {
+      "username": "antoineschaller",
+      "email": "antoine.schaller@akson.ch",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "akson.ch",
+      "repo": "antoineschaller/shopify-mcp-server",
+      "sent_date": "2026-12-20T05:12:56.744978+00:00"
+    },
+    {
+      "username": "the-om-pawar",
+      "email": "frameyourways@gmail.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "Getstay.in",
+      "repo": "THE-OM-PAWAR/shopify-theme",
+      "sent_date": "2026-12-20T05:13:07.971677+00:00"
+    },
+    {
+      "username": "z5code",
+      "email": "z5code0@gmail.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Z5 CODE",
+      "repo": "https://www.z5code.com",
+      "sent_date": "2026-12-20T05:13:21.215490+00:00"
+    },
+    {
+      "username": "zhifenzhu",
+      "email": "contact@colormatchinggame.app",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Color Matching Game",
+      "repo": "https://colormatchinggame.app/",
+      "sent_date": "2026-12-20T05:13:31.733644+00:00"
     }
   ]
 }
