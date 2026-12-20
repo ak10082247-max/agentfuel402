@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T12:30:35.886302+00:00",
+  "updated_at": "2026-12-20T19:24:30.105977+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -668,7 +668,13 @@
     "a.dostam.7@gmail.com",
     "bitpal.pro.gateway@gmail.com",
     "hello@wpmaven.ai",
-    "devtrollo@gmail.com"
+    "devtrollo@gmail.com",
+    "shanirshad8@gmail.com",
+    "russell.gilmore@pm.me",
+    "info.mdbasiruddin@gmail.com",
+    "shamaliparvin.bd@gmail.com",
+    "hello@cvburst.com",
+    "mike@seedless.club"
   ],
   "contacted_users": [
     "bennyjo",
@@ -1326,7 +1332,13 @@
     "dostam-07",
     "bitpalprogateway-lab",
     "wpmaven",
-    "devtrollo_qr"
+    "devtrollo_qr",
+    "shanirsh",
+    "russellgilmore",
+    "basiruddin0",
+    "ritaakterlaboni",
+    "leartshabani77",
+    "seedlessmike"
   ],
   "history": [
     {
@@ -6750,6 +6762,60 @@
       "company": "SnapVerto",
       "repo": "https://play.google.com/store/apps/details?id=com.devtrollo.snapverto&hl=en_US",
       "sent_date": "2026-12-20T12:30:35.886281+00:00"
+    },
+    {
+      "username": "shanirsh",
+      "email": "shanirshad8@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "shanirshad.com",
+      "repo": "shanirsh/personal-",
+      "sent_date": "2026-12-20T19:23:19.223782+00:00"
+    },
+    {
+      "username": "russellgilmore",
+      "email": "russell.gilmore@pm.me",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "Experian",
+      "repo": "RussellGilmore/terraform-aws-red-bucket",
+      "sent_date": "2026-12-20T19:23:31.085820+00:00"
+    },
+    {
+      "username": "basiruddin0",
+      "email": "info.mdbasiruddin@gmail.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "expert-basir.framer.website",
+      "repo": "basiruddin0/basiruddin0",
+      "sent_date": "2026-12-20T19:23:47.148663+00:00"
+    },
+    {
+      "username": "ritaakterlaboni",
+      "email": "shamaliparvin.bd@gmail.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "shamalipervin.vercel.app",
+      "repo": "Ritaakterlaboni/ShamaliPervin",
+      "sent_date": "2026-12-20T19:24:00.219728+00:00"
+    },
+    {
+      "username": "leartshabani77",
+      "email": "hello@cvburst.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "CVBurst",
+      "repo": "https://cvburst.com/",
+      "sent_date": "2026-12-20T19:24:15.519404+00:00"
+    },
+    {
+      "username": "seedlessmike",
+      "email": "mike@seedless.club",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Pianojazz",
+      "repo": "https://pianojazz.nyc",
+      "sent_date": "2026-12-20T19:24:30.105951+00:00"
     }
   ]
 }
