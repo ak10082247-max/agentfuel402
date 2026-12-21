@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T00:29:34.338153+00:00",
+  "updated_at": "2026-12-21T10:46:53.267466+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -680,7 +680,13 @@
     "mpatricio621@gmail.com",
     "hello@eisteed.com",
     "hello@mktwsk.com",
-    "hello@skydip.app"
+    "hello@skydip.app",
+    "mail@courtvision.dev",
+    "u003ehello@cineagenda.app",
+    "olivier@mgcrea.io",
+    "code@atmospherelabs.dev",
+    "contact@booktun.ing",
+    "elharakimm@gmail.com"
   ],
   "contacted_users": [
     "bennyjo",
@@ -1350,7 +1356,13 @@
     "matheuscpatricio",
     "eisteed",
     "skytrias",
-    "skydipteam"
+    "skydipteam",
+    "court-vision",
+    "frjess",
+    "mgcrea",
+    "atmospherelabs-dev",
+    "olekss",
+    "elharakimm"
   ],
   "history": [
     {
@@ -6882,6 +6894,60 @@
       "company": "Sky Dip",
       "repo": "https://skydip.app",
       "sent_date": "2026-12-21T00:29:34.338129+00:00"
+    },
+    {
+      "username": "court-vision",
+      "email": "mail@courtvision.dev",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "courtvision.dev",
+      "repo": "court-vision/features",
+      "sent_date": "2026-12-21T10:45:38.776893+00:00"
+    },
+    {
+      "username": "frjess",
+      "email": "u003ehello@cineagenda.app",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "cineagenda.app",
+      "repo": "FRJess/cineagenda",
+      "sent_date": "2026-12-21T10:45:50.383552+00:00"
+    },
+    {
+      "username": "mgcrea",
+      "email": "olivier@mgcrea.io",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "Freelance",
+      "repo": "mgcrea/mcp-shopify",
+      "sent_date": "2026-12-21T10:46:11.829325+00:00"
+    },
+    {
+      "username": "atmospherelabs-dev",
+      "email": "code@atmospherelabs.dev",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "cipherpay-shopify.vercel.app",
+      "repo": "atmospherelabs-dev/cipherpay-shopify",
+      "sent_date": "2026-12-21T10:46:26.240114+00:00"
+    },
+    {
+      "username": "olekss",
+      "email": "contact@booktun.ing",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "BookTuning",
+      "repo": "https://booktun.ing/",
+      "sent_date": "2026-12-21T10:46:42.447060+00:00"
+    },
+    {
+      "username": "elharakimm",
+      "email": "elharakimm@gmail.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Pythongreatagain",
+      "repo": "https://pythongreatagain.com/",
+      "sent_date": "2026-12-21T10:46:53.267441+00:00"
     }
   ]
 }
