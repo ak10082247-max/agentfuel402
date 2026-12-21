@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T19:24:30.105977+00:00",
+  "updated_at": "2026-12-21T00:29:34.338153+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -674,7 +674,13 @@
     "info.mdbasiruddin@gmail.com",
     "shamaliparvin.bd@gmail.com",
     "hello@cvburst.com",
-    "mike@seedless.club"
+    "mike@seedless.club",
+    "digital@unltd.org.uk",
+    "contact@alhaq.uk",
+    "mpatricio621@gmail.com",
+    "hello@eisteed.com",
+    "hello@mktwsk.com",
+    "hello@skydip.app"
   ],
   "contacted_users": [
     "bennyjo",
@@ -1338,7 +1344,13 @@
     "basiruddin0",
     "ritaakterlaboni",
     "leartshabani77",
-    "seedlessmike"
+    "seedlessmike",
+    "unltd-uk",
+    "alhaq-studio",
+    "matheuscpatricio",
+    "eisteed",
+    "skytrias",
+    "skydipteam"
   ],
   "history": [
     {
@@ -6816,6 +6828,60 @@
       "company": "Pianojazz",
       "repo": "https://pianojazz.nyc",
       "sent_date": "2026-12-20T19:24:30.105951+00:00"
+    },
+    {
+      "username": "unltd-uk",
+      "email": "digital@unltd.org.uk",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "unltd.org.uk",
+      "repo": "UnLtd-UK/unltd",
+      "sent_date": "2026-12-21T00:27:56.690482+00:00"
+    },
+    {
+      "username": "alhaq-studio",
+      "email": "contact@alhaq.uk",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "alhaq.uk",
+      "repo": "alhaq-studio/initiative-website",
+      "sent_date": "2026-12-21T00:28:08.883132+00:00"
+    },
+    {
+      "username": "matheuscpatricio",
+      "email": "mpatricio621@gmail.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "omafit.vercel.app",
+      "repo": "matheuscpatricio/omafit",
+      "sent_date": "2026-12-21T00:28:43.835441+00:00"
+    },
+    {
+      "username": "eisteed",
+      "email": "hello@eisteed.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "Eisteed",
+      "repo": "Eisteed/eisbulma",
+      "sent_date": "2026-12-21T00:29:01.355598+00:00"
+    },
+    {
+      "username": "skytrias",
+      "email": "hello@mktwsk.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Billet",
+      "repo": "https://mktwsk.com/billet/",
+      "sent_date": "2026-12-21T00:29:20.793366+00:00"
+    },
+    {
+      "username": "skydipteam",
+      "email": "hello@skydip.app",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Sky Dip",
+      "repo": "https://skydip.app",
+      "sent_date": "2026-12-21T00:29:34.338129+00:00"
     }
   ]
 }
