@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T10:46:53.267466+00:00",
+  "updated_at": "2026-12-21T21:09:46.742801+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -686,7 +686,13 @@
     "olivier@mgcrea.io",
     "code@atmospherelabs.dev",
     "contact@booktun.ing",
-    "elharakimm@gmail.com"
+    "elharakimm@gmail.com",
+    "erkansoftwaredeveloper@gmail.com",
+    "md.arhamkhan09@gmail.com",
+    "tom@notambourine.com",
+    "hparviz@gmail.com",
+    "you@domain.com",
+    "global_secops@optiver.com"
   ],
   "contacted_users": [
     "bennyjo",
@@ -1362,7 +1368,13 @@
     "mgcrea",
     "atmospherelabs-dev",
     "olekss",
-    "elharakimm"
+    "elharakimm",
+    "erkansoftwaredeveloper",
+    "arhamkhnz",
+    "notambourine",
+    "hparviz",
+    "suryaankata",
+    "markperlman93"
   ],
   "history": [
     {
@@ -6948,6 +6960,60 @@
       "company": "Pythongreatagain",
       "repo": "https://pythongreatagain.com/",
       "sent_date": "2026-12-21T10:46:53.267441+00:00"
+    },
+    {
+      "username": "erkansoftwaredeveloper",
+      "email": "erkansoftwaredeveloper@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "erkansoftwaredeveloper.github.io",
+      "repo": "ErkanSoftwareDeveloper/Stories",
+      "sent_date": "2026-12-21T21:08:14.752807+00:00"
+    },
+    {
+      "username": "arhamkhnz",
+      "email": "md.arhamkhan09@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "arhamkhnz.com",
+      "repo": "arhamkhnz/portfolio",
+      "sent_date": "2026-12-21T21:08:25.776020+00:00"
+    },
+    {
+      "username": "notambourine",
+      "email": "tom@notambourine.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "notambourine.com",
+      "repo": "notambourine/agent-plugins",
+      "sent_date": "2026-12-21T21:08:55.014521+00:00"
+    },
+    {
+      "username": "hparviz",
+      "email": "hparviz@gmail.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "hparviz.ir",
+      "repo": "hparviz/SEOFa",
+      "sent_date": "2026-12-21T21:09:11.939425+00:00"
+    },
+    {
+      "username": "suryaankata",
+      "email": "you@domain.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Muki",
+      "repo": "https://muki.superabundancelabs.com",
+      "sent_date": "2026-12-21T21:09:35.321809+00:00"
+    },
+    {
+      "username": "markperlman93",
+      "email": "global_secops@optiver.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Optiverus",
+      "repo": "https://optiverus.app.box.com/s/crhymiycbz1xw3mv7iv3pg8iakld9iw7",
+      "sent_date": "2026-12-21T21:09:46.742777+00:00"
     }
   ]
 }
