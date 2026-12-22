@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T21:09:46.742801+00:00",
+  "updated_at": "2026-12-22T02:44:24.316418+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -692,7 +692,12 @@
     "tom@notambourine.com",
     "hparviz@gmail.com",
     "you@domain.com",
-    "global_secops@optiver.com"
+    "global_secops@optiver.com",
+    "hello@ph7builder.com",
+    "kthrnmichel@gmail.com",
+    "hello@archwayai.com",
+    "hi@herepay.org",
+    "hi@greg.technology"
   ],
   "contacted_users": [
     "bennyjo",
@@ -1374,7 +1379,12 @@
     "notambourine",
     "hparviz",
     "suryaankata",
-    "markperlman93"
+    "markperlman93",
+    "ph7software",
+    "katherinemichel",
+    "archway-ai",
+    "herepay",
+    "gregsadetsky"
   ],
   "history": [
     {
@@ -7014,6 +7024,51 @@
       "company": "Optiverus",
       "repo": "https://optiverus.app.box.com/s/crhymiycbz1xw3mv7iv3pg8iakld9iw7",
       "sent_date": "2026-12-21T21:09:46.742777+00:00"
+    },
+    {
+      "username": "ph7software",
+      "email": "hello@ph7builder.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "ph7builder.com",
+      "repo": "pH7Software/pH7-Documentation",
+      "sent_date": "2026-12-22T02:43:00.483995+00:00"
+    },
+    {
+      "username": "katherinemichel",
+      "email": "kthrnmichel@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "JPMorganChase",
+      "repo": "KatherineMichel/katherinemichel.github.io",
+      "sent_date": "2026-12-22T02:43:10.739962+00:00"
+    },
+    {
+      "username": "archway-ai",
+      "email": "hello@archwayai.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "archwayai.com",
+      "repo": "Archway-AI/archway-commerce",
+      "sent_date": "2026-12-22T02:43:41.594273+00:00"
+    },
+    {
+      "username": "herepay",
+      "email": "hi@herepay.org",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "herepay.org",
+      "repo": "Herepay/herepay-for-woocommerce",
+      "sent_date": "2026-12-22T02:43:57.372468+00:00"
+    },
+    {
+      "username": "gregsadetsky",
+      "email": "hi@greg.technology",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Nycwikipedia",
+      "repo": "https://nycwikipedia.greg.technology/",
+      "sent_date": "2026-12-22T02:44:24.316389+00:00"
     }
   ]
 }
