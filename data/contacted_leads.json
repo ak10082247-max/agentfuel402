@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T02:44:24.316418+00:00",
+  "updated_at": "2026-12-22T10:25:14.798433+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -697,7 +697,12 @@
     "kthrnmichel@gmail.com",
     "hello@archwayai.com",
     "hi@herepay.org",
-    "hi@greg.technology"
+    "hi@greg.technology",
+    "presidency@epflrocketteam.ch",
+    "konstantopoulostheodore@gmail.com",
+    "contact@openwpclub.com",
+    "hello@kyde.com",
+    "feedback@celpix.app"
   ],
   "contacted_users": [
     "bennyjo",
@@ -1384,7 +1389,12 @@
     "katherinemichel",
     "archway-ai",
     "herepay",
-    "gregsadetsky"
+    "gregsadetsky",
+    "epflrocketteam",
+    "theoko",
+    "open-wp-club",
+    "suedend",
+    "bohua"
   ],
   "history": [
     {
@@ -7069,6 +7079,51 @@
       "company": "Nycwikipedia",
       "repo": "https://nycwikipedia.greg.technology/",
       "sent_date": "2026-12-22T02:44:24.316389+00:00"
+    },
+    {
+      "username": "epflrocketteam",
+      "email": "presidency@epflrocketteam.ch",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "epflrocketteam.ch",
+      "repo": "EPFLRocketTeam/ert_website",
+      "sent_date": "2026-12-22T10:23:48.236275+00:00"
+    },
+    {
+      "username": "theoko",
+      "email": "konstantopoulostheodore@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "theoko.github.io",
+      "repo": "theoko/theoko.github.io",
+      "sent_date": "2026-12-22T10:24:00.060157+00:00"
+    },
+    {
+      "username": "open-wp-club",
+      "email": "contact@openwpclub.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "openwpclub.com",
+      "repo": "Open-WP-Club/StoreOS",
+      "sent_date": "2026-12-22T10:24:45.001857+00:00"
+    },
+    {
+      "username": "suedend",
+      "email": "hello@kyde.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Kyde",
+      "repo": "https://kyde.com/demo/",
+      "sent_date": "2026-12-22T10:25:01.962960+00:00"
+    },
+    {
+      "username": "bohua",
+      "email": "feedback@celpix.app",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Celpix",
+      "repo": "https://celpix.app/",
+      "sent_date": "2026-12-22T10:25:14.798410+00:00"
     }
   ]
 }
