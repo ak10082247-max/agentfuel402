@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T10:25:14.798433+00:00",
+  "updated_at": "2026-12-22T19:26:19.100285+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -702,7 +702,13 @@
     "konstantopoulostheodore@gmail.com",
     "contact@openwpclub.com",
     "hello@kyde.com",
-    "feedback@celpix.app"
+    "feedback@celpix.app",
+    "contact@ranetrace.com",
+    "slamshorts33@gmail.com",
+    "hello@aumlytics.com",
+    "contact@unlimitedmessaging.app",
+    "service@armorysystem.com",
+    "norasun@gmail.com"
   ],
   "contacted_users": [
     "bennyjo",
@@ -1394,7 +1400,13 @@
     "theoko",
     "open-wp-club",
     "suedend",
-    "bohua"
+    "bohua",
+    "ranetrace",
+    "arjit-2025",
+    "aumlytics",
+    "unlimitedmessaging",
+    "cmaicurious",
+    "indiedevships"
   ],
   "history": [
     {
@@ -7124,6 +7136,60 @@
       "company": "Celpix",
       "repo": "https://celpix.app/",
       "sent_date": "2026-12-22T10:25:14.798410+00:00"
+    },
+    {
+      "username": "ranetrace",
+      "email": "contact@ranetrace.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "ranetrace.com",
+      "repo": "ranetrace/ranetrace-laravel",
+      "sent_date": "2026-12-22T19:24:55.734290+00:00"
+    },
+    {
+      "username": "arjit-2025",
+      "email": "slamshorts33@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "travelsaathi.site",
+      "repo": "arjit-2025/Travel-Saathi",
+      "sent_date": "2026-12-22T19:25:07.431574+00:00"
+    },
+    {
+      "username": "aumlytics",
+      "email": "hello@aumlytics.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "Aumlytics",
+      "repo": "aumlytics/shopify-liquid-snippets",
+      "sent_date": "2026-12-22T19:25:35.953892+00:00"
+    },
+    {
+      "username": "unlimitedmessaging",
+      "email": "contact@unlimitedmessaging.app",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "docs.unlimitedmessaging.app",
+      "repo": "UnlimitedMessaging/unlimited-messaging-sdk",
+      "sent_date": "2026-12-22T19:25:50.454080+00:00"
+    },
+    {
+      "username": "cmaicurious",
+      "email": "service@armorysystem.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Armorysystem",
+      "repo": "https://armorysystem.ai",
+      "sent_date": "2026-12-22T19:26:08.010589+00:00"
+    },
+    {
+      "username": "indiedevships",
+      "email": "norasun@gmail.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Lockstead",
+      "repo": "https://apps.apple.com/us/app/lockstead-private-vault/id6833012748",
+      "sent_date": "2026-12-22T19:26:19.100265+00:00"
     }
   ]
 }
