@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T19:26:19.100285+00:00",
+  "updated_at": "2026-12-23T01:29:18.505897+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -708,7 +708,13 @@
     "hello@aumlytics.com",
     "contact@unlimitedmessaging.app",
     "service@armorysystem.com",
-    "norasun@gmail.com"
+    "norasun@gmail.com",
+    "me@alvincrespo.com",
+    "ud.wtf@proton.me",
+    "contact@piedweb.com",
+    "service@taxcloud.com",
+    "hello@gamedayscope.com",
+    "hello@onetothousand.com"
   ],
   "contacted_users": [
     "bennyjo",
@@ -1406,7 +1412,13 @@
     "aumlytics",
     "unlimitedmessaging",
     "cmaicurious",
-    "indiedevships"
+    "indiedevships",
+    "alvincrespo",
+    "nyasys",
+    "piedweb",
+    "fedtax",
+    "mroffclock",
+    "medadnewman"
   ],
   "history": [
     {
@@ -7190,6 +7202,60 @@
       "company": "Lockstead",
       "repo": "https://apps.apple.com/us/app/lockstead-private-vault/id6833012748",
       "sent_date": "2026-12-22T19:26:19.100265+00:00"
+    },
+    {
+      "username": "alvincrespo",
+      "email": "me@alvincrespo.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "iqvia",
+      "repo": "alvincrespo/glypto",
+      "sent_date": "2026-12-23T01:27:46.746086+00:00"
+    },
+    {
+      "username": "nyasys",
+      "email": "ud.wtf@proton.me",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "eaglercraft.nyasys.workers.dev",
+      "repo": "nyasys/EaglerCraft-Website",
+      "sent_date": "2026-12-23T01:28:00.396599+00:00"
+    },
+    {
+      "username": "piedweb",
+      "email": "contact@piedweb.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "wap.piedweb.com",
+      "repo": "PiedWeb/wp-ai-polyglot",
+      "sent_date": "2026-12-23T01:28:31.120781+00:00"
+    },
+    {
+      "username": "fedtax",
+      "email": "service@taxcloud.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "wordpress.org",
+      "repo": "FedTax/simplesalestax",
+      "sent_date": "2026-12-23T01:28:45.751671+00:00"
+    },
+    {
+      "username": "mroffclock",
+      "email": "hello@gamedayscope.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "GamedayScope",
+      "repo": "https://gamedayscope.com/",
+      "sent_date": "2026-12-23T01:29:06.044332+00:00"
+    },
+    {
+      "username": "medadnewman",
+      "email": "hello@onetothousand.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Truediff",
+      "repo": "https://truediff.onetothousand.com",
+      "sent_date": "2026-12-23T01:29:18.505875+00:00"
     }
   ]
 }
