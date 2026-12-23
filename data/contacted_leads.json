@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T10:18:57.189753+00:00",
+  "updated_at": "2026-12-23T19:06:25.510783+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -720,7 +720,13 @@
     "shayan.meidanshahi@gmail.com",
     "alamat@email.com",
     "master@drjoshcsimmons.com",
-    "bright@gaussianlabs.dev"
+    "bright@gaussianlabs.dev",
+    "caelean@withgauge.com",
+    "slaker@outlook.fr",
+    "hi@hosseinkarami.com",
+    "hello@robustdecoders.com",
+    "phoenixglobalstudios@gmail.com",
+    "contact@singularityrecord.com"
   ],
   "contacted_users": [
     "bennyjo",
@@ -1430,7 +1436,13 @@
     "shayanmeidanshahi",
     "arramuse-lab",
     "joshcsimmons",
-    "tony_starkling"
+    "tony_starkling",
+    "gauge-sh",
+    "clover-notebook",
+    "hosseinkarami",
+    "pradeepshekhawat",
+    "supercodeide",
+    "thallaran"
   ],
   "history": [
     {
@@ -7322,6 +7334,60 @@
       "company": "RLS-check",
       "repo": "https://www.gaussianlabs.dev/rls-check",
       "sent_date": "2026-12-23T10:18:57.189732+00:00"
+    },
+    {
+      "username": "gauge-sh",
+      "email": "caelean@withgauge.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "withgauge.com",
+      "repo": "gauge-sh/agent-readable",
+      "sent_date": "2026-12-23T19:04:55.390497+00:00"
+    },
+    {
+      "username": "clover-notebook",
+      "email": "slaker@outlook.fr",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "ide.clover-notebook.net",
+      "repo": "clover-notebook/website-ide",
+      "sent_date": "2026-12-23T19:05:09.617252+00:00"
+    },
+    {
+      "username": "hosseinkarami",
+      "email": "hi@hosseinkarami.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "wordpress.org",
+      "repo": "HosseinKarami/products-showcase",
+      "sent_date": "2026-12-23T19:05:35.872073+00:00"
+    },
+    {
+      "username": "pradeepshekhawat",
+      "email": "hello@robustdecoders.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "Robust Decoders",
+      "repo": "pradeepshekhawat/sitereins",
+      "sent_date": "2026-12-23T19:05:49.153747+00:00"
+    },
+    {
+      "username": "supercodeide",
+      "email": "phoenixglobalstudios@gmail.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Saypace",
+      "repo": "https://saypace-english.github.io/american-english-ipa-chart/",
+      "sent_date": "2026-12-23T19:06:05.808280+00:00"
+    },
+    {
+      "username": "thallaran",
+      "email": "contact@singularityrecord.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Singularityrecord",
+      "repo": "https://singularityrecord.com",
+      "sent_date": "2026-12-23T19:06:25.510760+00:00"
     }
   ]
 }
