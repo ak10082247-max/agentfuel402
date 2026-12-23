@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T01:29:18.505897+00:00",
+  "updated_at": "2026-12-23T10:18:57.189753+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -714,7 +714,13 @@
     "contact@piedweb.com",
     "service@taxcloud.com",
     "hello@gamedayscope.com",
-    "hello@onetothousand.com"
+    "hello@onetothousand.com",
+    "daniel@m-squad.com",
+    "houngjk081@gmail.com",
+    "shayan.meidanshahi@gmail.com",
+    "alamat@email.com",
+    "master@drjoshcsimmons.com",
+    "bright@gaussianlabs.dev"
   ],
   "contacted_users": [
     "bennyjo",
@@ -1418,7 +1424,13 @@
     "piedweb",
     "fedtax",
     "mroffclock",
-    "medadnewman"
+    "medadnewman",
+    "karero",
+    "laykimhoung",
+    "shayanmeidanshahi",
+    "arramuse-lab",
+    "joshcsimmons",
+    "tony_starkling"
   ],
   "history": [
     {
@@ -7256,6 +7268,60 @@
       "company": "Truediff",
       "repo": "https://truediff.onetothousand.com",
       "sent_date": "2026-12-23T01:29:18.505875+00:00"
+    },
+    {
+      "username": "karero",
+      "email": "daniel@m-squad.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "M-Squad GmbH",
+      "repo": "karero/croftweaver",
+      "sent_date": "2026-12-23T10:16:54.684396+00:00"
+    },
+    {
+      "username": "laykimhoung",
+      "email": "houngjk081@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "kimhoung-portfolio.vercel.app",
+      "repo": "Laykimhoung/portfolio-assignment",
+      "sent_date": "2026-12-23T10:17:08.905214+00:00"
+    },
+    {
+      "username": "shayanmeidanshahi",
+      "email": "shayan.meidanshahi@gmail.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "shayanmeidanshahi.ir",
+      "repo": "ShayanMeidanshahi/n8n-ai-automation-hub",
+      "sent_date": "2026-12-23T10:18:02.296681+00:00"
+    },
+    {
+      "username": "arramuse-lab",
+      "email": "alamat@email.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "arramuse-lab.github.io",
+      "repo": "arramuse-lab/SenjaStore-WordPressTheme",
+      "sent_date": "2026-12-23T10:18:22.969422+00:00"
+    },
+    {
+      "username": "joshcsimmons",
+      "email": "master@drjoshcsimmons.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Meshmog",
+      "repo": "https://meshmog.pdl.wtf/",
+      "sent_date": "2026-12-23T10:18:45.307177+00:00"
+    },
+    {
+      "username": "tony_starkling",
+      "email": "bright@gaussianlabs.dev",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "RLS-check",
+      "repo": "https://www.gaussianlabs.dev/rls-check",
+      "sent_date": "2026-12-23T10:18:57.189732+00:00"
     }
   ]
 }
