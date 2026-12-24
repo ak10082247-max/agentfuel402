@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T01:33:26.942651+00:00",
+  "updated_at": "2026-12-24T10:34:23.759223+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -730,7 +730,13 @@
     "fanigibran18@gmail.com",
     "ltpmediabiz@gmail.com",
     "contact@diansou.org",
-    "joe.sylve@gmail.com"
+    "joe.sylve@gmail.com",
+    "weedshaker@starsystems.ch",
+    "contact@foews.com",
+    "muhammed@growthhacking.studio",
+    "hello@steadydata.co",
+    "connect@kratimbudhimata.com",
+    "eric@wikimile.com"
   ],
   "contacted_users": [
     "bennyjo",
@@ -1450,7 +1456,13 @@
     "algibran18",
     "darksagan",
     "diansou_org",
-    "jtsylve"
+    "jtsylve",
+    "decentral-ninja",
+    "foewsnews",
+    "muhammedtufekyapan",
+    "siddharthkumarx",
+    "kratimbudhimata",
+    "eric_khun"
   ],
   "history": [
     {
@@ -7432,6 +7444,60 @@
       "company": "Jtsylve",
       "repo": "https://jtsylve.blog/apfs/",
       "sent_date": "2026-12-24T01:33:26.942636+00:00"
+    },
+    {
+      "username": "decentral-ninja",
+      "email": "weedshaker@starsystems.ch",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "decentral.ninja",
+      "repo": "decentral-ninja/website",
+      "sent_date": "2026-12-24T10:32:57.935654+00:00"
+    },
+    {
+      "username": "foewsnews",
+      "email": "contact@foews.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "foews.com",
+      "repo": "foewsnews/foewsnews",
+      "sent_date": "2026-12-24T10:33:11.529302+00:00"
+    },
+    {
+      "username": "muhammedtufekyapan",
+      "email": "muhammed@growthhacking.studio",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "growthsuite.net",
+      "repo": "muhammedtufekyapan/shopify-growth",
+      "sent_date": "2026-12-24T10:33:28.733410+00:00"
+    },
+    {
+      "username": "siddharthkumarx",
+      "email": "hello@steadydata.co",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "SteadyData",
+      "repo": "siddharthkumarx/ecommerce-price-monitor",
+      "sent_date": "2026-12-24T10:33:43.367377+00:00"
+    },
+    {
+      "username": "kratimbudhimata",
+      "email": "connect@kratimbudhimata.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Huggingface",
+      "repo": "https://huggingface.co/Kratim-Budhimata/LLM_is_LinearRegression",
+      "sent_date": "2026-12-24T10:34:12.882537+00:00"
+    },
+    {
+      "username": "eric_khun",
+      "email": "eric@wikimile.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Wikimile",
+      "repo": "https://wikimile.com/",
+      "sent_date": "2026-12-24T10:34:23.759203+00:00"
     }
   ]
 }
