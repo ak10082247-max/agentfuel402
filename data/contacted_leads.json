@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T19:06:25.510783+00:00",
+  "updated_at": "2026-12-24T01:33:26.942651+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -726,7 +726,11 @@
     "hi@hosseinkarami.com",
     "hello@robustdecoders.com",
     "phoenixglobalstudios@gmail.com",
-    "contact@singularityrecord.com"
+    "contact@singularityrecord.com",
+    "fanigibran18@gmail.com",
+    "ltpmediabiz@gmail.com",
+    "contact@diansou.org",
+    "joe.sylve@gmail.com"
   ],
   "contacted_users": [
     "bennyjo",
@@ -1442,7 +1446,11 @@
     "hosseinkarami",
     "pradeepshekhawat",
     "supercodeide",
-    "thallaran"
+    "thallaran",
+    "algibran18",
+    "darksagan",
+    "diansou_org",
+    "jtsylve"
   ],
   "history": [
     {
@@ -7388,6 +7396,42 @@
       "company": "Singularityrecord",
       "repo": "https://singularityrecord.com",
       "sent_date": "2026-12-23T19:06:25.510760+00:00"
+    },
+    {
+      "username": "algibran18",
+      "email": "fanigibran18@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "algibran-portfolio.vercel.app",
+      "repo": "AlGibran18/algibran-portfolio",
+      "sent_date": "2026-12-24T01:32:05.248570+00:00"
+    },
+    {
+      "username": "darksagan",
+      "email": "ltpmediabiz@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "portfolio-website-mj.vercel.app",
+      "repo": "Darksagan/Portfolio-Website-MJ-",
+      "sent_date": "2026-12-24T01:32:20.064925+00:00"
+    },
+    {
+      "username": "diansou_org",
+      "email": "contact@diansou.org",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "DianSou",
+      "repo": "https://diansou.org/en",
+      "sent_date": "2026-12-24T01:33:12.806269+00:00"
+    },
+    {
+      "username": "jtsylve",
+      "email": "joe.sylve@gmail.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Jtsylve",
+      "repo": "https://jtsylve.blog/apfs/",
+      "sent_date": "2026-12-24T01:33:26.942636+00:00"
     }
   ]
 }
