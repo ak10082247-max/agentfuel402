@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T10:34:23.759223+00:00",
+  "updated_at": "2026-12-24T18:53:08.672127+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -736,7 +736,13 @@
     "muhammed@growthhacking.studio",
     "hello@steadydata.co",
     "connect@kratimbudhimata.com",
-    "eric@wikimile.com"
+    "eric@wikimile.com",
+    "peter@havenaut.net",
+    "manalezzat590@gmail.com",
+    "jarsi@jarsi.org",
+    "hello@unbelievable.digital",
+    "eve@x.co",
+    "gyanalabs@gmail.com"
   ],
   "contacted_users": [
     "bennyjo",
@@ -1462,7 +1468,13 @@
     "muhammedtufekyapan",
     "siddharthkumarx",
     "kratimbudhimata",
-    "eric_khun"
+    "eric_khun",
+    "pigmonkey",
+    "manalezzat",
+    "jrs8205",
+    "unbelievable-digital",
+    "whoisflavia",
+    "gigacore"
   ],
   "history": [
     {
@@ -7498,6 +7510,60 @@
       "company": "Wikimile",
       "repo": "https://wikimile.com/",
       "sent_date": "2026-12-24T10:34:23.759203+00:00"
+    },
+    {
+      "username": "pigmonkey",
+      "email": "peter@havenaut.net",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "pig-monkey.com",
+      "repo": "pigmonkey/pig-monkey.com",
+      "sent_date": "2026-12-24T18:51:48.213135+00:00"
+    },
+    {
+      "username": "manalezzat",
+      "email": "manalezzat590@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "Recipe-Finder-Website",
+      "repo": "ManalEzzat/Recipe-Finder-Website",
+      "sent_date": "2026-12-24T18:52:00.744315+00:00"
+    },
+    {
+      "username": "jrs8205",
+      "email": "jarsi@jarsi.org",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "valortheme.com",
+      "repo": "jrs8205/Valor-Theme",
+      "sent_date": "2026-12-24T18:52:23.095208+00:00"
+    },
+    {
+      "username": "unbelievable-digital",
+      "email": "hello@unbelievable.digital",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "unbelievable.digital",
+      "repo": "unbelievable-digital/kargo-takip-turkiye",
+      "sent_date": "2026-12-24T18:52:40.815205+00:00"
+    },
+    {
+      "username": "whoisflavia",
+      "email": "eve@x.co",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Mnemosyneresearch",
+      "repo": "https://mnemosyneresearch.com/findings/plainsight",
+      "sent_date": "2026-12-24T18:52:57.493546+00:00"
+    },
+    {
+      "username": "gigacore",
+      "email": "gyanalabs@gmail.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Play",
+      "repo": "https://play.google.com/store/apps/details?id=com.gpusmash.game&hl=en_US",
+      "sent_date": "2026-12-24T18:53:08.672108+00:00"
     }
   ]
 }
