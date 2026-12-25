@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T18:53:08.672127+00:00",
+  "updated_at": "2026-12-25T01:26:19.425716+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -742,7 +742,13 @@
     "jarsi@jarsi.org",
     "hello@unbelievable.digital",
     "eve@x.co",
-    "gyanalabs@gmail.com"
+    "gyanalabs@gmail.com",
+    "tommyguo039@gmail.com",
+    "jaredsburrows@gmail.com",
+    "hello@dodon.one",
+    "lightboardshop@gmail.com",
+    "contact@cryptomarkets.cc",
+    "daniel@du-pless.is"
   ],
   "contacted_users": [
     "bennyjo",
@@ -1474,7 +1480,13 @@
     "jrs8205",
     "unbelievable-digital",
     "whoisflavia",
-    "gigacore"
+    "gigacore",
+    "xguot",
+    "jaredsburrows",
+    "kirilldodon2-ux",
+    "idolevari",
+    "cryptomarkets",
+    "danielduplessis"
   ],
   "history": [
     {
@@ -7564,6 +7576,60 @@
       "company": "Play",
       "repo": "https://play.google.com/store/apps/details?id=com.gpusmash.game&hl=en_US",
       "sent_date": "2026-12-24T18:53:08.672108+00:00"
+    },
+    {
+      "username": "xguot",
+      "email": "tommyguo039@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "xguo.info",
+      "repo": "xguot/site",
+      "sent_date": "2026-12-25T01:24:57.822203+00:00"
+    },
+    {
+      "username": "jaredsburrows",
+      "email": "jaredsburrows@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "jaredsburrows.com",
+      "repo": "jaredsburrows/jaredsburrows.com",
+      "sent_date": "2026-12-25T01:25:12.156699+00:00"
+    },
+    {
+      "username": "kirilldodon2-ux",
+      "email": "hello@dodon.one",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "dodon.one",
+      "repo": "kirilldodon2-ux/roast-my-business",
+      "sent_date": "2026-12-25T01:25:27.440177+00:00"
+    },
+    {
+      "username": "idolevari",
+      "email": "lightboardshop@gmail.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "lightboard.co.il",
+      "repo": "idolevari/lightboard",
+      "sent_date": "2026-12-25T01:25:39.569243+00:00"
+    },
+    {
+      "username": "cryptomarkets",
+      "email": "contact@cryptomarkets.cc",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Cryptomarkets",
+      "repo": "https://cryptomarkets.cc/developers",
+      "sent_date": "2026-12-25T01:26:06.151072+00:00"
+    },
+    {
+      "username": "danielduplessis",
+      "email": "daniel@du-pless.is",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Daniel",
+      "repo": "https://daniel.du-pless.is/how-to-fine-tune-a-model-to-d-major",
+      "sent_date": "2026-12-25T01:26:19.425693+00:00"
     }
   ]
 }
