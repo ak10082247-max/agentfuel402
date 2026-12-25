@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T01:26:19.425716+00:00",
+  "updated_at": "2026-12-25T10:44:31.890410+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -748,7 +748,13 @@
     "hello@dodon.one",
     "lightboardshop@gmail.com",
     "contact@cryptomarkets.cc",
-    "daniel@du-pless.is"
+    "daniel@du-pless.is",
+    "zyvorailabs@gmail.com",
+    "dnyaneshwarsanap293@gmail.com",
+    "team@ornitorank.me",
+    "hello@ispa.tech",
+    "minotaur@minotaurcapital.com",
+    "hey@aryansaxena.fyi"
   ],
   "contacted_users": [
     "bennyjo",
@@ -1486,7 +1492,13 @@
     "kirilldodon2-ux",
     "idolevari",
     "cryptomarkets",
-    "danielduplessis"
+    "danielduplessis",
+    "zyvorai",
+    "rutuja20sanap",
+    "emirflux",
+    "ispa-tech",
+    "damanamathos",
+    "aryan-saxena"
   ],
   "history": [
     {
@@ -7630,6 +7642,60 @@
       "company": "Daniel",
       "repo": "https://daniel.du-pless.is/how-to-fine-tune-a-model-to-d-major",
       "sent_date": "2026-12-25T01:26:19.425693+00:00"
+    },
+    {
+      "username": "zyvorai",
+      "email": "zyvorailabs@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "zyvorai.github.io",
+      "repo": "zyvorai/focus-profiles",
+      "sent_date": "2026-12-25T10:43:22.709827+00:00"
+    },
+    {
+      "username": "rutuja20sanap",
+      "email": "dnyaneshwarsanap293@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "kids-quizzland.netlify.app",
+      "repo": "Rutuja20Sanap/icp-8.0-html-css-js-group-project-3",
+      "sent_date": "2026-12-25T10:43:34.544179+00:00"
+    },
+    {
+      "username": "emirflux",
+      "email": "team@ornitorank.me",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "ornitorank",
+      "repo": "emirflux/ornitorank",
+      "sent_date": "2026-12-25T10:43:52.256770+00:00"
+    },
+    {
+      "username": "ispa-tech",
+      "email": "hello@ispa.tech",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "element.ispa.tech",
+      "repo": "iSPA-tech/ispa-element",
+      "sent_date": "2026-12-25T10:44:04.252450+00:00"
+    },
+    {
+      "username": "damanamathos",
+      "email": "minotaur@minotaurcapital.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Ravens",
+      "repo": "https://ravens.run/",
+      "sent_date": "2026-12-25T10:44:17.815700+00:00"
+    },
+    {
+      "username": "aryan-saxena",
+      "email": "hey@aryansaxena.fyi",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Aryansaxena.fyi",
+      "repo": "https://aryansaxena.fyi/",
+      "sent_date": "2026-12-25T10:44:31.890387+00:00"
     }
   ]
 }
