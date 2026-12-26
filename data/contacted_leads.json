@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T01:17:31.279202+00:00",
+  "updated_at": "2026-12-26T10:12:58.550932+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -766,7 +766,13 @@
     "asadlawliet@gmail.com",
     "github@pinkcrab.co.uk",
     "kerrick@kerrick.blog",
-    "vibecheckapp.au@gmail.com"
+    "vibecheckapp.au@gmail.com",
+    "hitenborkar1406@gmail.com",
+    "try@neode.sk",
+    "faizan.saleem.khanani@gmail.com",
+    "hello@ckgiri.com",
+    "hello@arcadebop.com",
+    "hello@opencognition.dev"
   ],
   "contacted_users": [
     "bennyjo",
@@ -1522,7 +1528,13 @@
     "asadlawliet-ops",
     "pink-crab",
     "kerrick",
-    "vibecheckaiau"
+    "vibecheckaiau",
+    "hitenborkar1406-ops",
+    "neo-stk",
+    "faizankhanani",
+    "ckgiri",
+    "ssszm",
+    "shobhit98"
   ],
   "history": [
     {
@@ -7828,6 +7840,60 @@
       "company": "VibeCheck",
       "repo": "https://vibecheckai.com.au",
       "sent_date": "2026-12-26T01:17:31.279179+00:00"
+    },
+    {
+      "username": "hitenborkar1406-ops",
+      "email": "hitenborkar1406@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "hitenborkar1406-ops.github.io",
+      "repo": "hitenborkar1406-ops/Portfolio",
+      "sent_date": "2026-12-26T10:11:43.750608+00:00"
+    },
+    {
+      "username": "neo-stk",
+      "email": "try@neode.sk",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "neode.sk",
+      "repo": "neo-stk/website",
+      "sent_date": "2026-12-26T10:11:58.549693+00:00"
+    },
+    {
+      "username": "faizankhanani",
+      "email": "faizan.saleem.khanani@gmail.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "TekShove",
+      "repo": "FaizanKhanani/website-growth-playbook",
+      "sent_date": "2026-12-26T10:12:19.946934+00:00"
+    },
+    {
+      "username": "ckgiri",
+      "email": "hello@ckgiri.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "ckgiri.com",
+      "repo": "ckgiri/shopify-comparisons",
+      "sent_date": "2026-12-26T10:12:33.634677+00:00"
+    },
+    {
+      "username": "ssszm",
+      "email": "hello@arcadebop.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Time Echo",
+      "repo": "https://arcadebop.com/game/time-echo/",
+      "sent_date": "2026-12-26T10:12:48.725788+00:00"
+    },
+    {
+      "username": "shobhit98",
+      "email": "hello@opencognition.dev",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "OpenCognition",
+      "repo": "https://opencognition.dev/",
+      "sent_date": "2026-12-26T10:12:58.550912+00:00"
     }
   ]
 }
