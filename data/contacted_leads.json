@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T10:12:58.550932+00:00",
+  "updated_at": "2026-12-26T17:44:58.419444+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -772,7 +772,13 @@
     "faizan.saleem.khanani@gmail.com",
     "hello@ckgiri.com",
     "hello@arcadebop.com",
-    "hello@opencognition.dev"
+    "hello@opencognition.dev",
+    "matejbendik.mb@gmail.com",
+    "sabirshaikh95959595@gmail.com",
+    "abdulbhatri07@gmail.com",
+    "linkupphilip@gmail.com",
+    "carlinogiovanni04@gmail.com",
+    "token-billing-team@stripe.com"
   ],
   "contacted_users": [
     "bennyjo",
@@ -1534,7 +1540,13 @@
     "faizankhanani",
     "ckgiri",
     "ssszm",
-    "shobhit98"
+    "shobhit98",
+    "matejbendik",
+    "sabirfabrication",
+    "abdulbhati07-a11y",
+    "philip-ai-automate",
+    "giovannicar04",
+    "factoriumnet"
   ],
   "history": [
     {
@@ -7894,6 +7906,60 @@
       "company": "OpenCognition",
       "repo": "https://opencognition.dev/",
       "sent_date": "2026-12-26T10:12:58.550912+00:00"
+    },
+    {
+      "username": "matejbendik",
+      "email": "matejbendik.mb@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "matejbendik.com",
+      "repo": "MatejBendik/portfolio",
+      "sent_date": "2026-12-26T17:43:25.076847+00:00"
+    },
+    {
+      "username": "sabirfabrication",
+      "email": "sabirshaikh95959595@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "Sabir fabrication work Shop",
+      "repo": "sabirfabrication/sabirfabrication.github.io",
+      "sent_date": "2026-12-26T17:43:36.296434+00:00"
+    },
+    {
+      "username": "abdulbhati07-a11y",
+      "email": "abdulbhatri07@gmail.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "revsentry.org",
+      "repo": "abdulbhati07-a11y/REVSENTRY",
+      "sent_date": "2026-12-26T17:44:17.793701+00:00"
+    },
+    {
+      "username": "philip-ai-automate",
+      "email": "linkupphilip@gmail.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "AI-Shopping-Support-Agent-",
+      "repo": "philip-ai-automate/AI-Shopping-Support-Agent-",
+      "sent_date": "2026-12-26T17:44:29.404676+00:00"
+    },
+    {
+      "username": "giovannicar04",
+      "email": "carlinogiovanni04@gmail.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Icarus-ide",
+      "repo": "https://icarus-ide.com/",
+      "sent_date": "2026-12-26T17:44:45.259668+00:00"
+    },
+    {
+      "username": "factoriumnet",
+      "email": "token-billing-team@stripe.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Factorium",
+      "repo": "https://factorium.network/mcp-check",
+      "sent_date": "2026-12-26T17:44:58.419420+00:00"
     }
   ]
 }
