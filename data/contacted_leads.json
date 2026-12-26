@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T17:44:58.419444+00:00",
+  "updated_at": "2026-12-26T21:59:25.156811+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -778,7 +778,11 @@
     "abdulbhatri07@gmail.com",
     "linkupphilip@gmail.com",
     "carlinogiovanni04@gmail.com",
-    "token-billing-team@stripe.com"
+    "token-billing-team@stripe.com",
+    "hello@anipotts.com",
+    "aaron@congistics.com",
+    "summitkabir6@gmail.com",
+    "maniac@softwaremaniacs.org"
   ],
   "contacted_users": [
     "bennyjo",
@@ -1546,7 +1550,11 @@
     "abdulbhati07-a11y",
     "philip-ai-automate",
     "giovannicar04",
-    "factoriumnet"
+    "factoriumnet",
+    "anipotts",
+    "ahaspel",
+    "summitkabir6",
+    "vha3"
   ],
   "history": [
     {
@@ -7960,6 +7968,42 @@
       "company": "Factorium",
       "repo": "https://factorium.network/mcp-check",
       "sent_date": "2026-12-26T17:44:58.419420+00:00"
+    },
+    {
+      "username": "anipotts",
+      "email": "hello@anipotts.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "anipottsbuilds",
+      "repo": "anipotts/anipotts.com",
+      "sent_date": "2026-12-26T21:57:58.437008+00:00"
+    },
+    {
+      "username": "ahaspel",
+      "email": "aaron@congistics.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "wikikit",
+      "repo": "ahaspel/wikikit",
+      "sent_date": "2026-12-26T21:58:13.787239+00:00"
+    },
+    {
+      "username": "summitkabir6",
+      "email": "summitkabir6@gmail.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "Gym Army",
+      "repo": "summitkabir6/Rev-Ops",
+      "sent_date": "2026-12-26T21:59:03.214360+00:00"
+    },
+    {
+      "username": "vha3",
+      "email": "maniac@softwaremaniacs.org",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Monitoring My Happiness",
+      "repo": "https://vanhunteradams.com/Math/Journal/Journal.html",
+      "sent_date": "2026-12-26T21:59:25.156784+00:00"
     }
   ]
 }
