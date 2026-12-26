@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T18:48:33.644339+00:00",
+  "updated_at": "2026-12-26T01:17:31.279202+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -760,7 +760,13 @@
     "lequocthai@gmail.com",
     "services@moksaweb.com",
     "founders@cleverlang.org",
-    "beau.international@gmail.com"
+    "beau.international@gmail.com",
+    "jackmarlowejm@gmail.com",
+    "boyusu18@outlook.com",
+    "asadlawliet@gmail.com",
+    "github@pinkcrab.co.uk",
+    "kerrick@kerrick.blog",
+    "vibecheckapp.au@gmail.com"
   ],
   "contacted_users": [
     "bennyjo",
@@ -1510,7 +1516,13 @@
     "tnfsmith",
     "moksa1123",
     "betterclever",
-    "beauweb"
+    "beauweb",
+    "jackmarlowejm-cloud",
+    "suboyu",
+    "asadlawliet-ops",
+    "pink-crab",
+    "kerrick",
+    "vibecheckaiau"
   ],
   "history": [
     {
@@ -7762,6 +7774,60 @@
       "company": "Draft Shield",
       "repo": "https://chromewebstore.google.com/detail/draft-shield-%E2%80%94-auto-save/nmallbjjlpgfbepbdplfjdhipepbogap",
       "sent_date": "2026-12-25T18:48:33.644312+00:00"
+    },
+    {
+      "username": "jackmarlowejm-cloud",
+      "email": "jackmarlowejm@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "gempabumi",
+      "repo": "jackmarlowejm-cloud/gempabumi",
+      "sent_date": "2026-12-26T01:16:12.167107+00:00"
+    },
+    {
+      "username": "suboyu",
+      "email": "boyusu18@outlook.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "tonysu.pages.dev",
+      "repo": "SuBoYu/moonshot-website",
+      "sent_date": "2026-12-26T01:16:25.730653+00:00"
+    },
+    {
+      "username": "asadlawliet-ops",
+      "email": "asadlawliet@gmail.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "AsadDevLabs",
+      "repo": "asadlawliet-ops/AsadDevLabs-Shopify-N8N-OS",
+      "sent_date": "2026-12-26T01:16:50.610575+00:00"
+    },
+    {
+      "username": "pink-crab",
+      "email": "github@pinkcrab.co.uk",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "Perique-Queue",
+      "repo": "Pink-Crab/Perique-Queue",
+      "sent_date": "2026-12-26T01:17:04.570196+00:00"
+    },
+    {
+      "username": "kerrick",
+      "email": "kerrick@kerrick.blog",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Outfit",
+      "repo": "https://kerrick.blog/articles/2026/outfit-portable-ruby-for-computers-smartphones/",
+      "sent_date": "2026-12-26T01:17:17.392870+00:00"
+    },
+    {
+      "username": "vibecheckaiau",
+      "email": "vibecheckapp.au@gmail.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "VibeCheck",
+      "repo": "https://vibecheckai.com.au",
+      "sent_date": "2026-12-26T01:17:31.279179+00:00"
     }
   ]
 }
