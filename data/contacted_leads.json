@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T05:55:43.799212+00:00",
+  "updated_at": "2026-12-27T13:30:40.351099+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -788,7 +788,12 @@
     "hello@sudopay.app",
     "umarjaum@gmail.com",
     "hello@reverhost.com",
-    "scriptporter@gmail.com"
+    "scriptporter@gmail.com",
+    "contact@bac-story.com",
+    "contact@axulogic.com",
+    "gaurav@gauravtiwari.org",
+    "hello@1emit.com",
+    "michael@lohr.dev"
   ],
   "contacted_users": [
     "bennyjo",
@@ -1566,7 +1571,12 @@
     "foundervoskres",
     "umarjaum",
     "afsarzahin",
-    "atkalex"
+    "atkalex",
+    "islemredouane",
+    "nomaryth",
+    "wpgaurav",
+    "pchp",
+    "michidk"
   ],
   "history": [
     {
@@ -8070,6 +8080,51 @@
       "company": "ScriptPorter Unilang",
       "repo": "https://scriptporter.com/unilang.html",
       "sent_date": "2026-12-27T05:55:43.799188+00:00"
+    },
+    {
+      "username": "islemredouane",
+      "email": "contact@bac-story.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "bac-story.com",
+      "repo": "islemredouane/Bac-Story-Website",
+      "sent_date": "2026-12-27T13:29:12.507257+00:00"
+    },
+    {
+      "username": "nomaryth",
+      "email": "contact@axulogic.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "agnesbot.xyz",
+      "repo": "Nomaryth/AgnesBot",
+      "sent_date": "2026-12-27T13:29:22.892375+00:00"
+    },
+    {
+      "username": "wpgaurav",
+      "email": "gaurav@gauravtiwari.org",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "Gatilab",
+      "repo": "wpgaurav/wp-mcp",
+      "sent_date": "2026-12-27T13:30:12.909404+00:00"
+    },
+    {
+      "username": "pchp",
+      "email": "hello@1emit.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "1emit",
+      "repo": "https://www.1emit.com/",
+      "sent_date": "2026-12-27T13:30:28.905463+00:00"
+    },
+    {
+      "username": "michidk",
+      "email": "michael@lohr.dev",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Undroid",
+      "repo": "https://michidk.github.io/undroid/",
+      "sent_date": "2026-12-27T13:30:40.351078+00:00"
     }
   ]
 }
