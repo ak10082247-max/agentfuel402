@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T21:59:25.156811+00:00",
+  "updated_at": "2026-12-27T05:55:43.799212+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -782,7 +782,13 @@
     "hello@anipotts.com",
     "aaron@congistics.com",
     "summitkabir6@gmail.com",
-    "maniac@softwaremaniacs.org"
+    "maniac@softwaremaniacs.org",
+    "spkhalad@gmail.com",
+    "ajfisher.td@gmail.com",
+    "hello@sudopay.app",
+    "umarjaum@gmail.com",
+    "hello@reverhost.com",
+    "scriptporter@gmail.com"
   ],
   "contacted_users": [
     "bennyjo",
@@ -1554,7 +1560,13 @@
     "anipotts",
     "ahaspel",
     "summitkabir6",
-    "vha3"
+    "vha3",
+    "khaled-0",
+    "ajfisher",
+    "foundervoskres",
+    "umarjaum",
+    "afsarzahin",
+    "atkalex"
   ],
   "history": [
     {
@@ -8004,6 +8016,60 @@
       "company": "Monitoring My Happiness",
       "repo": "https://vanhunteradams.com/Math/Journal/Journal.html",
       "sent_date": "2026-12-26T21:59:25.156784+00:00"
+    },
+    {
+      "username": "khaled-0",
+      "email": "spkhalad@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "GotipathTeam",
+      "repo": "khaled-0/khaled-0",
+      "sent_date": "2026-12-27T05:54:23.995117+00:00"
+    },
+    {
+      "username": "ajfisher",
+      "email": "ajfisher.td@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "Tetratherix, LoyPal, Rocket Melbourne",
+      "repo": "ajfisher/ajfisher.me",
+      "sent_date": "2026-12-27T05:54:33.667933+00:00"
+    },
+    {
+      "username": "foundervoskres",
+      "email": "hello@sudopay.app",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "sudopay.app",
+      "repo": "foundervoskres/sudopay",
+      "sent_date": "2026-12-27T05:54:54.737799+00:00"
+    },
+    {
+      "username": "umarjaum",
+      "email": "umarjaum@gmail.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "PublishRank",
+      "repo": "Umarjaum/PublishRank",
+      "sent_date": "2026-12-27T05:55:06.506433+00:00"
+    },
+    {
+      "username": "afsarzahin",
+      "email": "hello@reverhost.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Reverhost",
+      "repo": "https://reverhost.com/",
+      "sent_date": "2026-12-27T05:55:30.014494+00:00"
+    },
+    {
+      "username": "atkalex",
+      "email": "scriptporter@gmail.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "ScriptPorter Unilang",
+      "repo": "https://scriptporter.com/unilang.html",
+      "sent_date": "2026-12-27T05:55:43.799188+00:00"
     }
   ]
 }
