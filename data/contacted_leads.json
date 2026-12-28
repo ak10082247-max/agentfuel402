@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T19:52:38.598472+00:00",
+  "updated_at": "2026-12-28T01:17:48.448855+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -797,7 +797,12 @@
     "ushoaib224@gmail.com",
     "psygioxmail@gmail.com",
     "zd@zdsmith.com",
-    "hello@inkbead.app"
+    "hello@inkbead.app",
+    "contact@spheredesci.org",
+    "khushraj.rathod@gmail.com",
+    "hello@datafor.dev",
+    "hello@salarydata.info",
+    "hello@hellotxt.org"
   ],
   "contacted_users": [
     "bennyjo",
@@ -1584,7 +1589,12 @@
     "codebyshoaib",
     "psygiox",
     "crux",
-    "phantasm0009"
+    "phantasm0009",
+    "cssofny2",
+    "khrj",
+    "datafor-dev",
+    "lysanhu",
+    "barnabycarter"
   ],
   "history": [
     {
@@ -8169,6 +8179,51 @@
       "company": "Inkbead",
       "repo": "https://inkbead.app/download",
       "sent_date": "2026-12-27T19:52:38.598419+00:00"
+    },
+    {
+      "username": "cssofny2",
+      "email": "contact@spheredesci.org",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "Computer Service Specialists of New York, LLC",
+      "repo": "cssofny2/spheredesci.org",
+      "sent_date": "2026-12-28T01:16:26.365330+00:00"
+    },
+    {
+      "username": "khrj",
+      "email": "khushraj.rathod@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "BITS Pilani, Goa",
+      "repo": "khrj/www.khushrajrathod.com",
+      "sent_date": "2026-12-28T01:16:36.831783+00:00"
+    },
+    {
+      "username": "datafor-dev",
+      "email": "hello@datafor.dev",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "datafor.dev",
+      "repo": "Datafor-dev/datafor-mcp",
+      "sent_date": "2026-12-28T01:17:14.789450+00:00"
+    },
+    {
+      "username": "lysanhu",
+      "email": "hello@salarydata.info",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "SalaryData",
+      "repo": "https://salarydata.info",
+      "sent_date": "2026-12-28T01:17:34.034220+00:00"
+    },
+    {
+      "username": "barnabycarter",
+      "email": "hello@hellotxt.org",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Hellotxt",
+      "repo": "https://hellotxt.org/",
+      "sent_date": "2026-12-28T01:17:48.448832+00:00"
     }
   ]
 }
