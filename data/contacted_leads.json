@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T11:44:33.931117+00:00",
+  "updated_at": "2026-12-28T22:37:11.172729+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -807,7 +807,11 @@
     "yuvanharshaj@gmail.com",
     "sofyansitorus@gmail.com",
     "contact@sculta.net",
-    "karaa.kamaran@gmail.com"
+    "karaa.kamaran@gmail.com",
+    "team@manic.agency",
+    "hi@managed-code.com",
+    "xeroot.official@gmail.com",
+    "j@brandstetter.io"
   ],
   "contacted_users": [
     "bennyjo",
@@ -1604,7 +1608,11 @@
     "yuvanharshaj",
     "sofyansitorus",
     "fion2016nj",
-    "karaa"
+    "karaa",
+    "manicinc",
+    "managedcode",
+    "xeroot-official",
+    "brandiatmuhkuh"
   ],
   "history": [
     {
@@ -8279,6 +8287,42 @@
       "company": "Karaa",
       "repo": "https://karaa.dev/",
       "sent_date": "2026-12-28T11:44:33.931094+00:00"
+    },
+    {
+      "username": "manicinc",
+      "email": "team@manic.agency",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "manic.agency",
+      "repo": "manicinc/manicinc",
+      "sent_date": "2026-12-28T22:35:37.957936+00:00"
+    },
+    {
+      "username": "managedcode",
+      "email": "hi@managed-code.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "vizerunok.managed-code.com",
+      "repo": "managedcode/Vizerunok",
+      "sent_date": "2026-12-28T22:35:51.708149+00:00"
+    },
+    {
+      "username": "xeroot-official",
+      "email": "xeroot.official@gmail.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "Xeroot",
+      "repo": "xeroot-official/sundouq-shipping-woocommerce",
+      "sent_date": "2026-12-28T22:36:48.641603+00:00"
+    },
+    {
+      "username": "brandiatmuhkuh",
+      "email": "j@brandstetter.io",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Callgeist",
+      "repo": "https://www.callgeist.com/",
+      "sent_date": "2026-12-28T22:37:11.172707+00:00"
     }
   ]
 }
