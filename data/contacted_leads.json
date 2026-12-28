@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T01:17:48.448855+00:00",
+  "updated_at": "2026-12-28T11:44:33.931117+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -802,7 +802,12 @@
     "khushraj.rathod@gmail.com",
     "hello@datafor.dev",
     "hello@salarydata.info",
-    "hello@hellotxt.org"
+    "hello@hellotxt.org",
+    "dhruv.time@gmail.com",
+    "yuvanharshaj@gmail.com",
+    "sofyansitorus@gmail.com",
+    "contact@sculta.net",
+    "karaa.kamaran@gmail.com"
   ],
   "contacted_users": [
     "bennyjo",
@@ -1594,7 +1599,12 @@
     "khrj",
     "datafor-dev",
     "lysanhu",
-    "barnabycarter"
+    "barnabycarter",
+    "deardhruv",
+    "yuvanharshaj",
+    "sofyansitorus",
+    "fion2016nj",
+    "karaa"
   ],
   "history": [
     {
@@ -8224,6 +8234,51 @@
       "company": "Hellotxt",
       "repo": "https://hellotxt.org/",
       "sent_date": "2026-12-28T01:17:48.448832+00:00"
+    },
+    {
+      "username": "deardhruv",
+      "email": "dhruv.time@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "IMPACT",
+      "repo": "DearDhruv/deardhruv.com",
+      "sent_date": "2026-12-28T11:43:06.905064+00:00"
+    },
+    {
+      "username": "yuvanharshaj",
+      "email": "yuvanharshaj@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "internship-portal-web-lab-assignmen.vercel.app",
+      "repo": "yuvanharshaj/INTERNSHIP-PORTAL-WEB-LAB-ASSIGNMENT",
+      "sent_date": "2026-12-28T11:43:20.289880+00:00"
+    },
+    {
+      "username": "sofyansitorus",
+      "email": "sofyansitorus@gmail.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "wordpress.org",
+      "repo": "sofyansitorus/WooCommerce-Shipping-Distance-Matrix",
+      "sent_date": "2026-12-28T11:44:07.104679+00:00"
+    },
+    {
+      "username": "fion2016nj",
+      "email": "contact@sculta.net",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Sculta",
+      "repo": "https://sculta.net/",
+      "sent_date": "2026-12-28T11:44:22.245907+00:00"
+    },
+    {
+      "username": "karaa",
+      "email": "karaa.kamaran@gmail.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Karaa",
+      "repo": "https://karaa.dev/",
+      "sent_date": "2026-12-28T11:44:33.931094+00:00"
     }
   ]
 }
