@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T07:19:04.519504+00:00",
+  "updated_at": "2026-12-29T17:22:44.779640+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -817,7 +817,13 @@
     "faisalchaudhary411@gmail.com",
     "hatch@hostmy.blog",
     "shivansh@trynavix.com",
-    "contact@grabthegoose.com"
+    "contact@grabthegoose.com",
+    "ekamwadhwa2004@gmail.com",
+    "kweeziperez712@gmail.com",
+    "conrad@code550.info",
+    "curb@curbsoftware.com",
+    "stefan.klocek@gmail.com",
+    "grady@viahorizon.com"
   ],
   "contacted_users": [
     "bennyjo",
@@ -1624,7 +1630,13 @@
     "faisalchaudhary411",
     "eticastudio",
     "aastronaut",
-    "mr_windfrog"
+    "mr_windfrog",
+    "ekam-wadhwa1",
+    "perezchris99",
+    "forsaken-threads",
+    "curbsoftware",
+    "mrsierrakilo",
+    "threefold"
   ],
   "history": [
     {
@@ -8389,6 +8401,60 @@
       "company": "Grabthegoose",
       "repo": "https://grabthegoose.com/",
       "sent_date": "2026-12-29T07:19:04.519481+00:00"
+    },
+    {
+      "username": "ekam-wadhwa1",
+      "email": "ekamwadhwa2004@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "bobadrops-hackclub-heliosphere",
+      "repo": "Ekam-wadhwa1/bobadrops-hackclub-heliosphere",
+      "sent_date": "2026-12-29T17:21:25.873045+00:00"
+    },
+    {
+      "username": "perezchris99",
+      "email": "kweeziperez712@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "KC",
+      "repo": "PerezChris99/kfc-uganda-website",
+      "sent_date": "2026-12-29T17:21:37.003043+00:00"
+    },
+    {
+      "username": "forsaken-threads",
+      "email": "conrad@code550.info",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "forsaken-threads.com",
+      "repo": "forsaken-threads/shopify-orders",
+      "sent_date": "2026-12-29T17:21:59.779017+00:00"
+    },
+    {
+      "username": "curbsoftware",
+      "email": "curb@curbsoftware.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "pressedmail.com",
+      "repo": "CurbSoftware/pressedmail",
+      "sent_date": "2026-12-29T17:22:11.399536+00:00"
+    },
+    {
+      "username": "mrsierrakilo",
+      "email": "stefan.klocek@gmail.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Notations",
+      "repo": "https://notations.app",
+      "sent_date": "2026-12-29T17:22:30.548899+00:00"
+    },
+    {
+      "username": "threefold",
+      "email": "grady@viahorizon.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Viahorizon",
+      "repo": "https://viahorizon.com/?lang=en&mtm_source=hackernews&mtm_medium=showhn&mtm_campaign=launch2026",
+      "sent_date": "2026-12-29T17:22:44.779618+00:00"
     }
   ]
 }
