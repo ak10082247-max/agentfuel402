@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T22:37:11.172729+00:00",
+  "updated_at": "2026-12-29T07:19:04.519504+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -811,7 +811,13 @@
     "team@manic.agency",
     "hi@managed-code.com",
     "xeroot.official@gmail.com",
-    "j@brandstetter.io"
+    "j@brandstetter.io",
+    "lasithc117@gmail.com",
+    "nikhilmaurya.work@icloud.com",
+    "faisalchaudhary411@gmail.com",
+    "hatch@hostmy.blog",
+    "shivansh@trynavix.com",
+    "contact@grabthegoose.com"
   ],
   "contacted_users": [
     "bennyjo",
@@ -1612,7 +1618,13 @@
     "manicinc",
     "managedcode",
     "xeroot-official",
-    "brandiatmuhkuh"
+    "brandiatmuhkuh",
+    "chathuranga-l",
+    "ntggamer1",
+    "faisalchaudhary411",
+    "eticastudio",
+    "aastronaut",
+    "mr_windfrog"
   ],
   "history": [
     {
@@ -8323,6 +8335,60 @@
       "company": "Callgeist",
       "repo": "https://www.callgeist.com/",
       "sent_date": "2026-12-28T22:37:11.172707+00:00"
+    },
+    {
+      "username": "chathuranga-l",
+      "email": "lasithc117@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "appixorasl.vercel.app",
+      "repo": "Chathuranga-l/Appixora",
+      "sent_date": "2026-12-29T07:17:44.738486+00:00"
+    },
+    {
+      "username": "ntggamer1",
+      "email": "nikhilmaurya.work@icloud.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "neosis-builds-webpage.vercel.app",
+      "repo": "NTgGamer1/neosis-builds-webpage",
+      "sent_date": "2026-12-29T07:17:59.138367+00:00"
+    },
+    {
+      "username": "faisalchaudhary411",
+      "email": "faisalchaudhary411@gmail.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "faisalchaudhary411.github.io",
+      "repo": "faisalchaudhary411/billaura",
+      "sent_date": "2026-12-29T07:18:21.798435+00:00"
+    },
+    {
+      "username": "eticastudio",
+      "email": "hatch@hostmy.blog",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "hostmy.blog",
+      "repo": "eticastudio/hatch-headless-wordpress-astro",
+      "sent_date": "2026-12-29T07:18:36.071462+00:00"
+    },
+    {
+      "username": "aastronaut",
+      "email": "shivansh@trynavix.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Relay",
+      "repo": "https://trynavix.com/",
+      "sent_date": "2026-12-29T07:18:49.814657+00:00"
+    },
+    {
+      "username": "mr_windfrog",
+      "email": "contact@grabthegoose.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Grabthegoose",
+      "repo": "https://grabthegoose.com/",
+      "sent_date": "2026-12-29T07:19:04.519481+00:00"
     }
   ]
 }
