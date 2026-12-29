@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T17:22:44.779640+00:00",
+  "updated_at": "2026-12-29T23:46:03.431339+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -823,7 +823,11 @@
     "conrad@code550.info",
     "curb@curbsoftware.com",
     "stefan.klocek@gmail.com",
-    "grady@viahorizon.com"
+    "grady@viahorizon.com",
+    "platinumoptimizerhelp@gmail.com",
+    "rupeshagarwal728@gmail.com",
+    "hello@geopatternlab.com",
+    "soporte@cursormesh.app"
   ],
   "contacted_users": [
     "bennyjo",
@@ -1636,7 +1640,11 @@
     "forsaken-threads",
     "curbsoftware",
     "mrsierrakilo",
-    "threefold"
+    "threefold",
+    "beltraminoalessio",
+    "rupesh1285",
+    "paklong2556",
+    "jornkbz"
   ],
   "history": [
     {
@@ -8455,6 +8463,42 @@
       "company": "Viahorizon",
       "repo": "https://viahorizon.com/?lang=en&mtm_source=hackernews&mtm_medium=showhn&mtm_campaign=launch2026",
       "sent_date": "2026-12-29T17:22:44.779618+00:00"
+    },
+    {
+      "username": "beltraminoalessio",
+      "email": "platinumoptimizerhelp@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "platinum.optimizer.workers.dev",
+      "repo": "beltraminoalessio/platinum-website",
+      "sent_date": "2026-12-29T23:44:48.157852+00:00"
+    },
+    {
+      "username": "rupesh1285",
+      "email": "rupeshagarwal728@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "Portfolio-Exclusive",
+      "repo": "rupesh1285/Portfolio-Exclusive",
+      "sent_date": "2026-12-29T23:44:59.453859+00:00"
+    },
+    {
+      "username": "paklong2556",
+      "email": "hello@geopatternlab.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Falling Sand",
+      "repo": "https://geopatternlab.com/tools/falling-sand",
+      "sent_date": "2026-12-29T23:45:52.789761+00:00"
+    },
+    {
+      "username": "jornkbz",
+      "email": "soporte@cursormesh.app",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "CursorMesh",
+      "repo": "https://cursormesh.app/",
+      "sent_date": "2026-12-29T23:46:03.431317+00:00"
     }
   ]
 }
