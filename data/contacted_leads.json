@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T17:06:23.971758+00:00",
+  "updated_at": "2026-12-30T23:43:50.262257+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -837,7 +837,11 @@
     "contact@shellify.app",
     "issakasaad123@gmail.com",
     "roman@hasdata.com",
-    "mail@hellojomp.com"
+    "mail@hellojomp.com",
+    "arcreativelabs23@gmail.com",
+    "hello@lobbystack.com",
+    "projects-contact@hackaday.com",
+    "gitly.site@gmail.com"
   ],
   "contacted_users": [
     "bennyjo",
@@ -1664,7 +1668,11 @@
     "smellouk",
     "isaad-ui",
     "hasdata",
-    "hellojomp"
+    "hellojomp",
+    "arcreativelabs23-alt",
+    "lobbystack",
+    "nianzu",
+    "mdtharik563"
   ],
   "history": [
     {
@@ -8609,6 +8617,42 @@
       "company": "Hellojomp",
       "repo": "https://hellojomp.com/sdf/",
       "sent_date": "2026-12-30T17:06:23.971735+00:00"
+    },
+    {
+      "username": "arcreativelabs23-alt",
+      "email": "arcreativelabs23@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "savanna-bite.vercel.app",
+      "repo": "arcreativelabs23-alt/savanna-bite",
+      "sent_date": "2026-12-30T23:42:26.770656+00:00"
+    },
+    {
+      "username": "lobbystack",
+      "email": "hello@lobbystack.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "LobbyStack",
+      "repo": "lobbystack/lobbystack",
+      "sent_date": "2026-12-30T23:42:39.072353+00:00"
+    },
+    {
+      "username": "nianzu",
+      "email": "projects-contact@hackaday.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Hackaday",
+      "repo": "https://hackaday.io/project/208016-nianzu-keyboard",
+      "sent_date": "2026-12-30T23:43:37.018199+00:00"
+    },
+    {
+      "username": "mdtharik563",
+      "email": "gitly.site@gmail.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Gitly",
+      "repo": "https://www.gitly.site",
+      "sent_date": "2026-12-30T23:43:50.262234+00:00"
     }
   ]
 }
