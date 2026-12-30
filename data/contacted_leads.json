@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T23:46:03.431339+00:00",
+  "updated_at": "2026-12-30T06:42:53.176354+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -827,7 +827,12 @@
     "platinumoptimizerhelp@gmail.com",
     "rupeshagarwal728@gmail.com",
     "hello@geopatternlab.com",
-    "soporte@cursormesh.app"
+    "soporte@cursormesh.app",
+    "hey@tiim.ch",
+    "vanshkumar1818@gmail.com",
+    "contact@cwcloud.tech",
+    "hi@pulseagent.io",
+    "kuberhob@gmail.com"
   ],
   "contacted_users": [
     "bennyjo",
@@ -1644,7 +1649,12 @@
     "beltraminoalessio",
     "rupesh1285",
     "paklong2556",
-    "jornkbz"
+    "jornkbz",
+    "tiim",
+    "vanshhhongh",
+    "cwcloudtech",
+    "ipythoning",
+    "kuberwastaken"
   ],
   "history": [
     {
@@ -8499,6 +8509,51 @@
       "company": "CursorMesh",
       "repo": "https://cursormesh.app/",
       "sent_date": "2026-12-29T23:46:03.431317+00:00"
+    },
+    {
+      "username": "tiim",
+      "email": "hey@tiim.ch",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "tiim.ch",
+      "repo": "Tiim/Tiim.github.io",
+      "sent_date": "2026-12-30T06:41:12.257593+00:00"
+    },
+    {
+      "username": "vanshhhongh",
+      "email": "vanshkumar1818@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "first-frame-website.vercel.app",
+      "repo": "VanshhhOnGH/first-frame-website",
+      "sent_date": "2026-12-30T06:41:25.697387+00:00"
+    },
+    {
+      "username": "cwcloudtech",
+      "email": "contact@cwcloud.tech",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "cwcloud.tech",
+      "repo": "cwcloudtech/cwmerch",
+      "sent_date": "2026-12-30T06:42:10.786052+00:00"
+    },
+    {
+      "username": "ipythoning",
+      "email": "hi@pulseagent.io",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "PulseAgent AX Audit",
+      "repo": "https://pulseagent.io/leaderboard",
+      "sent_date": "2026-12-30T06:42:39.153476+00:00"
+    },
+    {
+      "username": "kuberwastaken",
+      "email": "kuberhob@gmail.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Kuber's Maths",
+      "repo": "https://kuber.studio/math/",
+      "sent_date": "2026-12-30T06:42:53.176326+00:00"
     }
   ]
 }
