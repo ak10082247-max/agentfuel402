@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T06:42:53.176354+00:00",
+  "updated_at": "2026-12-30T17:06:23.971758+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -832,7 +832,12 @@
     "vanshkumar1818@gmail.com",
     "contact@cwcloud.tech",
     "hi@pulseagent.io",
-    "kuberhob@gmail.com"
+    "kuberhob@gmail.com",
+    "hello@ipentra.com",
+    "contact@shellify.app",
+    "issakasaad123@gmail.com",
+    "roman@hasdata.com",
+    "mail@hellojomp.com"
   ],
   "contacted_users": [
     "bennyjo",
@@ -1654,7 +1659,12 @@
     "vanshhhongh",
     "cwcloudtech",
     "ipythoning",
-    "kuberwastaken"
+    "kuberwastaken",
+    "kayode-ik",
+    "smellouk",
+    "isaad-ui",
+    "hasdata",
+    "hellojomp"
   ],
   "history": [
     {
@@ -8554,6 +8564,51 @@
       "company": "Kuber's Maths",
       "repo": "https://kuber.studio/math/",
       "sent_date": "2026-12-30T06:42:53.176326+00:00"
+    },
+    {
+      "username": "kayode-ik",
+      "email": "hello@ipentra.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "Ipentra",
+      "repo": "kayode-ik/med-website",
+      "sent_date": "2026-12-30T17:05:21.416675+00:00"
+    },
+    {
+      "username": "smellouk",
+      "email": "contact@shellify.app",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "shellify.app",
+      "repo": "smellouk/shellify",
+      "sent_date": "2026-12-30T17:05:32.172769+00:00"
+    },
+    {
+      "username": "isaad-ui",
+      "email": "issakasaad123@gmail.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "merchant-metrics-rho.vercel.app",
+      "repo": "isaad-ui/merchant-metrics",
+      "sent_date": "2026-12-30T17:05:49.709946+00:00"
+    },
+    {
+      "username": "hasdata",
+      "email": "roman@hasdata.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "hasdata.com",
+      "repo": "HasData/auto-ecommerce-scraper",
+      "sent_date": "2026-12-30T17:06:04.019273+00:00"
+    },
+    {
+      "username": "hellojomp",
+      "email": "mail@hellojomp.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Hellojomp",
+      "repo": "https://hellojomp.com/sdf/",
+      "sent_date": "2026-12-30T17:06:23.971735+00:00"
     }
   ]
 }
