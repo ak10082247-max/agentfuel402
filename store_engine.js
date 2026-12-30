@@ -4,11 +4,6 @@
  * and live on-demand Security Audit Certificates & signed README badges.
  */
 
-import {
-  BASE_ALPHA_SNAPSHOT as baseAlphaSnapshot,
-  B2B_LEADS_SNAPSHOT as b2bLeadsSnapshot,
-} from "./data/store_snapshots.js";
-
 const enc = new TextEncoder();
 
 export const STORE_PRODUCTS = {
@@ -21,7 +16,7 @@ export const STORE_PRODUCTS = {
     amountCents: 2900,
     amountMicro: 29000000,
     priceDisplay: "$29.00 USD / USDC",
-    cadence: "Updated every 24h via automated GitHub Actions pipeline (+30d API Key)",
+    cadence: "Compiled live on-demand from GeckoTerminal & GoPlus APIs (+30d API Key)",
     formats: ["json", "csv"],
     defaultFormat: "json",
     filenameJson: "AgentFuel402_Base_Solana_Alpha_Feed.json",
@@ -39,7 +34,7 @@ export const STORE_PRODUCTS = {
     amountCents: 3900,
     amountMicro: 39000000,
     priceDisplay: "$39.00 USD / USDC",
-    cadence: "Updated every 24h via automated GitHub Actions pipeline (+30d API Key)",
+    cadence: "Compiled live on-demand from Algolia Hacker News & Remotive APIs (+30d API Key)",
     formats: ["json", "csv"],
     defaultFormat: "csv",
     filenameJson: "AgentFuel402_B2B_Startup_Leads_500.json",
@@ -116,42 +111,352 @@ function timingSafeHexEqual(a, b) {
   return diff === 0;
 }
 
-const RAW_DATASET_URLS = {
-  "base-alpha-feed": "https://raw.githubusercontent.com/ak10082247-max/agentfuel402/main/data/latest_base_alpha.json",
-  "b2b-startup-leads-500": "https://raw.githubusercontent.com/ak10082247-max/agentfuel402/main/data/latest_b2b_leads.json",
-};
+async function compileLiveBaseAlphaDataset() {
+  // Primary live source: GeckoTerminal dedicated Base + Solana trending pools (single-hop JSON per chain)
+  const [gtBaseRes, gtSolRes] = await Promise.all([
+    fetch("https://api.geckoterminal.com/api/v2/networks/base/trending_pools?include=base_token", {
+      headers: { Accept: "application/json" },
+      signal: AbortSignal.timeout(7000),
+    }).catch(() => null),
+    fetch("https://api.geckoterminal.com/api/v2/networks/solana/trending_pools?include=base_token", {
+      headers: { Accept: "application/json" },
+      signal: AbortSignal.timeout(7000),
+    }).catch(() => null),
+  ]);
 
-export async function getStoreDataset(productId, env = {}, forceRefresh = false) {
-  const fallback =
-    productId === "base-alpha-feed"
-      ? baseAlphaSnapshot
-      : productId === "b2b-startup-leads-500"
-        ? b2bLeadsSnapshot
-        : null;
-  if (!fallback) return null;
+  const rawTokens = [];
+  const seenKey = new Set();
 
-  const allowLiveRaw = forceRefresh || cleanSecret(env?.ENABLE_RAW_STORE_REFRESH) === "true";
-  const rawUrl = RAW_DATASET_URLS[productId];
-  if (!allowLiveRaw || !rawUrl) {
-    return fallback;
-  }
-
-  try {
-    const res = await fetch(rawUrl, {
-      headers: { "User-Agent": "AgentFuel402-StoreLoader/1.0", Accept: "application/json" },
-      cf: { cacheTtl: 300, cacheEverything: true },
-      signal: AbortSignal.timeout(2500),
-    });
-    if (res.ok) {
-      const liveData = await res.json();
-      if (liveData && (Array.isArray(liveData.tokens) || Array.isArray(liveData.leads))) {
-        return liveData;
-      }
+  async function ingestGecko(res, chain) {
+    if (!res || !res.ok) return;
+    const payload = await res.json().catch(() => null);
+    if (!payload || !Array.isArray(payload.data)) return;
+    const incMap = new Map();
+    for (const item of Array.isArray(payload.included) ? payload.included : []) {
+      if (item?.id) incMap.set(item.id, item.attributes || {});
     }
-  } catch {
-    // Graceful fallback to compiled bundled snapshot
+    for (const pool of payload.data) {
+      const attrs = pool?.attributes || {};
+      const baseRef = pool?.relationships?.base_token?.data?.id || "";
+      const tokAttrs = incMap.get(baseRef) || {};
+      const addr = String(tokAttrs.address || (baseRef.includes("_") ? baseRef.split("_").slice(1).join("_") : "")).trim();
+      if (!addr) continue;
+      const key = `${chain}:${chain === "base" ? addr.toLowerCase() : addr}`;
+      if (seenKey.has(key)) continue;
+      seenKey.add(key);
+
+      const reserveUsd = Number(attrs.reserve_in_usd || 0);
+      const priceUsd = Number(attrs.base_token_price_usd);
+      const fdvUsd = Number(attrs.fdv_usd);
+      const vol24 = Number(attrs.volume_usd?.h24 || 0);
+      const buys24 = Number(attrs.transactions?.h24?.buys || 0);
+      const sells24 = Number(attrs.transactions?.h24?.sells || 0);
+      const symbol = String(tokAttrs.symbol || (attrs.name || "").split("/")[0] || "UNKNOWN").trim();
+
+      rawTokens.push({
+        chain,
+        symbol,
+        token_address: addr,
+        pool_address: String(attrs.address || ""),
+        dex: String(pool?.relationships?.dex?.data?.id || ""),
+        price_usd: Number.isFinite(priceUsd) ? priceUsd : null,
+        reserve_usd: Number.isFinite(reserveUsd) ? Number(reserveUsd.toFixed(2)) : 0,
+        liquidity_over_10k: Number.isFinite(reserveUsd) && reserveUsd >= 10000,
+        fdv_usd: Number.isFinite(fdvUsd) && fdvUsd > 0 ? fdvUsd : null,
+        volume_24h_usd: Number.isFinite(vol24) ? vol24 : 0,
+        txns_24h_buys: Number.isFinite(buys24) ? buys24 : 0,
+        txns_24h_sells: Number.isFinite(sells24) ? sells24 : 0,
+        website: "",
+        social_links: [],
+        pool_created_at: attrs.pool_created_at || null,
+      });
+    }
   }
-  return fallback;
+
+  await ingestGecko(gtBaseRes, "base");
+  await ingestGecko(gtSolRes, "solana");
+
+  // Cloudflare-edge resilient live sources when GeckoTerminal/DexScreener rate-limit shared edge IPs (HTTP 429)
+  if (rawTokens.filter((t) => t.chain === "solana").length === 0) {
+    try {
+      const rayRes = await fetch("https://api-v3.raydium.io/pools/info/list?poolType=all&poolSortField=volume24h&sortType=desc&pageSize=25&page=1", {
+        headers: { Accept: "application/json" },
+        signal: AbortSignal.timeout(7000),
+      });
+      if (rayRes.ok) {
+        const rd = await rayRes.json().catch(() => ({}));
+        const WSOL = "So11111111111111111111111111111111111111112";
+        const SOL_USDC = "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v";
+        const SOL_USDT = "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB";
+        const quotes = new Set([WSOL, SOL_USDC, SOL_USDT]);
+        for (const p of Array.isArray(rd?.data?.data) ? rd.data.data : []) {
+          const base = quotes.has(p?.mintA?.address) && p?.mintB?.address ? p.mintB : p?.mintA;
+          const addr = String(base?.address || "").trim();
+          if (!addr) continue;
+          const key = `solana:${addr}`;
+          if (seenKey.has(key)) continue;
+          seenKey.add(key);
+          const tvl = Number(p?.tvl || 0);
+          const vol24 = Number(p?.day?.volume || 0);
+          rawTokens.push({
+            chain: "solana",
+            symbol: String(base?.symbol || "UNKNOWN").trim(),
+            token_address: addr,
+            pool_address: String(p?.id || ""),
+            dex: "raydium",
+            price_usd: null,
+            reserve_usd: Number.isFinite(tvl) ? Number(tvl.toFixed(2)) : 0,
+            liquidity_over_10k: Number.isFinite(tvl) && tvl >= 10000,
+            fdv_usd: null,
+            volume_24h_usd: Number.isFinite(vol24) ? Number(vol24.toFixed(2)) : 0,
+            txns_24h_buys: null,
+            txns_24h_sells: null,
+            website: "",
+            social_links: [],
+            pool_created_at: null,
+          });
+        }
+      }
+    } catch {}
+  }
+
+  if (rawTokens.filter((t) => t.chain === "base").length === 0) {
+    try {
+      const dlRes = await fetch("https://yields.llama.fi/pools", {
+        headers: { Accept: "application/json" },
+        signal: AbortSignal.timeout(8000),
+      });
+      if (dlRes.ok) {
+        const dl = await dlRes.json().catch(() => ({}));
+        const basePools = (Array.isArray(dl?.data) ? dl.data : [])
+          .filter((p) => p?.chain === "Base" && Number(p?.tvlUsd || 0) >= 10000 && Array.isArray(p?.underlyingTokens) && p.underlyingTokens.length > 0)
+          .sort((a, b) => Number(b.tvlUsd || 0) - Number(a.tvlUsd || 0));
+        for (const p of basePools) {
+          if (rawTokens.filter((t) => t.chain === "base").length >= 20) break;
+          const addr = p.underlyingTokens.find((a) => /^0x[0-9a-fA-F]{40}$/.test(String(a || "")));
+          if (!addr) continue;
+          const key = `base:${addr.toLowerCase()}`;
+          if (seenKey.has(key)) continue;
+          seenKey.add(key);
+          const tvl = Number(p.tvlUsd || 0);
+          rawTokens.push({
+            chain: "base",
+            symbol: String(p.symbol || "UNKNOWN").split("-")[0].trim(),
+            token_address: addr,
+            pool_address: String(p.pool || ""),
+            dex: String(p.project || "base-defi"),
+            price_usd: null,
+            reserve_usd: Number.isFinite(tvl) ? Number(tvl.toFixed(2)) : 0,
+            liquidity_over_10k: tvl >= 10000,
+            fdv_usd: null,
+            volume_24h_usd: Number.isFinite(Number(p.volumeUsd1d)) ? Number(p.volumeUsd1d) : null,
+            txns_24h_buys: null,
+            txns_24h_sells: null,
+            website: "",
+            social_links: [],
+            pool_created_at: null,
+          });
+        }
+      }
+    } catch {}
+  }
+
+  // Fill missing USD spot prices via DefiLlama Coins API (live on Cloudflare edge)
+  const unpricedKeys = rawTokens.filter((t) => t.price_usd === null).map((t) => `${t.chain}:${t.token_address}`).slice(0, 40);
+  if (unpricedKeys.length > 0) {
+    try {
+      const pr = await fetch(`https://coins.llama.fi/prices/current/${unpricedKeys.join(",")}`, {
+        headers: { Accept: "application/json" },
+        signal: AbortSignal.timeout(6000),
+      });
+      if (pr.ok) {
+        const pd = await pr.json().catch(() => ({}));
+        const coins = pd?.coins || {};
+        for (const t of rawTokens) {
+          if (t.price_usd !== null) continue;
+          const hit = coins[`${t.chain}:${t.token_address}`] || coins[`${t.chain}:${t.token_address.toLowerCase()}`];
+          if (hit && Number.isFinite(Number(hit.price))) {
+            t.price_usd = Number(hit.price);
+            if ((!t.symbol || t.symbol === "UNKNOWN") && hit.symbol) t.symbol = String(hit.symbol);
+          }
+        }
+      }
+    } catch {}
+  }
+
+  if (rawTokens.length === 0) return null;
+
+  // Enrich Base tokens with live GoPlus security in one batch request
+  const baseAddrs = rawTokens.filter((t) => t.chain === "base").map((t) => t.token_address.toLowerCase()).slice(0, 25);
+  let goplusBase = {};
+  if (baseAddrs.length > 0) {
+    try {
+      const gr = await fetch(`https://api.gopluslabs.io/api/v1/token_security/8453?contract_addresses=${baseAddrs.join(",")}`, {
+        headers: { Accept: "application/json" },
+        signal: AbortSignal.timeout(6000),
+      });
+      if (gr.ok) {
+        const gd = await gr.json().catch(() => ({}));
+        goplusBase = gd?.result || {};
+      }
+    } catch {}
+  }
+
+  const tokens = rawTokens.map((t) => {
+    const gp = t.chain === "base" ? goplusBase[t.token_address.toLowerCase()] || null : null;
+    const anomalyFlags = [];
+    if (gp?.is_honeypot === "1") anomalyFlags.push("GOPLUS_HONEYPOT_FLAG");
+    if (gp?.is_mintable === "1") anomalyFlags.push("MINTABLE_SUPPLY");
+    if (gp && Number(gp.sell_tax || 0) > 0.1) anomalyFlags.push(`HIGH_SELL_TAX_${(Number(gp.sell_tax) * 100).toFixed(1)}PCT`);
+    return {
+      ...t,
+      deployer_dump_risk: gp ? (gp.is_honeypot === "1" ? "HIGH" : anomalyFlags.length ? "ELEVATED" : "LOW_GOPLUS_FLAG") : "UNVERIFIED",
+      anomaly_flags: anomalyFlags,
+      security: gp
+        ? { provider: "GoPlus Security Intelligence", is_honeypot: gp.is_honeypot === "1", buy_tax: gp.buy_tax, sell_tax: gp.sell_tax }
+        : { provider: "GeckoTerminal/DexScreener pool telemetry only" },
+    };
+  });
+
+  tokens.sort((a, b) => (b.reserve_usd || 0) - (a.reserve_usd || 0));
+  return {
+    product: "base-alpha-feed",
+    title: "Base & Solana Fresh Token Launch Alpha Feed",
+    compiled_at: new Date().toISOString(),
+    compilation_mode: "live_on_demand_edge",
+    sources: ["GeckoTerminal Base & Solana Trending Pools API", "GoPlus EVM Token Security API (Chain 8453)"],
+    total_tokens: tokens.length,
+    base_count: tokens.filter((t) => t.chain === "base").length,
+    solana_count: tokens.filter((t) => t.chain === "solana").length,
+    over_10k_liquidity_count: tokens.filter((t) => t.liquidity_over_10k).length,
+    tokens,
+  };
+}
+
+async function compileLiveB2BLeadsDataset() {
+  const [hnRes, remotiveRes] = await Promise.all([
+    fetch("https://hn.algolia.com/api/v1/search_by_date?tags=show_hn&hitsPerPage=100", {
+      headers: { "User-Agent": "AgentFuel402-LiveCompiler/2.0" },
+      signal: AbortSignal.timeout(6000),
+    }).catch(() => null),
+    fetch("https://remotive.com/api/remote-jobs?limit=60", {
+      headers: { "User-Agent": "AgentFuel402-LiveCompiler/2.0" },
+      signal: AbortSignal.timeout(6000),
+    }).catch(() => null),
+  ]);
+
+  const leads = [];
+  const tagText = (txt) => {
+    const tags = [];
+    if (/\b(?:ai|llm|llms|gpt|claude|gemini|openai|anthropic|rag|mcp|machine learning)\b/i.test(txt)) tags.push("AI/LLM");
+    if (/\b(?:react|next\.?js|typescript|svelte|vue)\b/i.test(txt)) tags.push("Frontend/React");
+    if (/\b(?:python|fastapi|pytorch|django)\b/i.test(txt)) tags.push("Python");
+    if (/\b(?:rust|wasm|cargo)\b/i.test(txt)) tags.push("Rust");
+    if (/\b(?:postgres|sqlite|sql|redis|supabase|duckdb)\b/i.test(txt)) tags.push("Database");
+    if (/\b(?:cloud|kubernetes|docker|aws|gcp|cloudflare|devops)\b/i.test(txt)) tags.push("Cloud Infrastructure");
+    if (/\b(?:sdk|cli|api|mcp|github|open[- ]source)\b/i.test(txt)) tags.push("Developer Tools");
+    return tags.length ? tags : ["General Tech"];
+  };
+
+  if (hnRes && hnRes.ok) {
+    const d = await hnRes.json().catch(() => ({}));
+    for (const s of Array.isArray(d?.hits) ? d.hits : []) {
+      if (!s?.title) continue;
+      const title = s.title.replace(/^Show HN:\s*/i, "").trim();
+      let domain = "unknown";
+      if (s.url) { try { domain = new URL(s.url).hostname.replace(/^www\./, ""); } catch {} }
+      const combined = `${title} ${s.story_text || ""}`;
+      const hiring = /\b(?:hiring|we(?:'|’)?re hiring|careers|open roles|join our team)\b/i.test(combined);
+      const pts = Number(s.points || 0);
+      const cmts = Number(s.num_comments || 0);
+      leads.push({
+        company_name: title.split(/[-–—:|]/)[0].trim(),
+        launch_headline: title,
+        domain,
+        website_url: s.url || `https://news.ycombinator.com/item?id=${s.objectID}`,
+        source_type: "hacker_news_show_hn",
+        source_url: `https://news.ycombinator.com/item?id=${s.objectID}`,
+        founder_or_contact: s.author || "",
+        email: "",
+        tech_stack: tagText(combined),
+        hiring_intent: hiring,
+        intent_score: Math.min(100, Math.max(10, pts * 2 + cmts * 3 + (hiring ? 25 : 0))),
+        published_at: s.created_at || null,
+      });
+    }
+  }
+
+  if (remotiveRes && remotiveRes.ok) {
+    const d = await remotiveRes.json().catch(() => ({}));
+    for (const j of Array.isArray(d?.jobs) ? d.jobs : []) {
+      if (!j?.company_name || !j?.title) continue;
+      const combined = `${j.title} ${j.category || ""} ${(j.tags || []).join(" ")}`;
+      leads.push({
+        company_name: String(j.company_name).trim(),
+        launch_headline: `Hiring: ${j.title}`,
+        domain: "",
+        website_url: j.url || "",
+        source_type: "remotive_live_hiring",
+        source_url: j.url || "",
+        founder_or_contact: j.company_name || "",
+        email: "",
+        tech_stack: tagText(combined),
+        hiring_intent: true,
+        intent_score: 75,
+        published_at: j.publication_date || null,
+      });
+    }
+  }
+
+  if (leads.length === 0) return null;
+  return {
+    product: "b2b-startup-leads-500",
+    title: "Fresh Tech Startup & Active Hiring Intent Leads Drop",
+    compiled_at: new Date().toISOString(),
+    compilation_mode: "live_on_demand_edge",
+    sources: ["Hacker News Show HN (Live Algolia API)", "Remotive Active Tech Hiring API"],
+    total_leads: leads.length,
+    verified_email_count: leads.filter((l) => Boolean(l.email)).length,
+    hiring_count: leads.filter((l) => l.hiring_intent).length,
+    leads,
+  };
+}
+
+export async function getStoreDataset(productId, _env = {}, forceRefresh = false) {
+  if (productId !== "base-alpha-feed" && productId !== "b2b-startup-leads-500") return null;
+
+  const cacheKey = new Request(`https://agentfuel402.internal/live-store-cache/${productId}`);
+  const edgeCache = typeof caches !== "undefined" && caches.default ? caches.default : null;
+  if (edgeCache && !forceRefresh) {
+    try {
+      const hit = await edgeCache.match(cacheKey);
+      if (hit) {
+        const cached = await hit.json();
+        if (cached && cached.compiled_at) return cached;
+      }
+    } catch {}
+  }
+
+  const liveCompiled =
+    productId === "base-alpha-feed"
+      ? await compileLiveBaseAlphaDataset()
+      : await compileLiveB2BLeadsDataset();
+
+  if (liveCompiled) {
+    if (edgeCache) {
+      try {
+        await edgeCache.put(
+          cacheKey,
+          new Response(JSON.stringify(liveCompiled), {
+            headers: { "Content-Type": "application/json", "Cache-Control": "public, max-age=600" },
+          }),
+        );
+      } catch {}
+    }
+    return liveCompiled;
+  }
+
+  throw Object.assign(new Error(`Live dataset compilation for '${productId}' is temporarily unavailable from upstream APIs; no stale snapshot substituted and no payment collected.`), { httpStatus: 503 });
 }
 
 export function baseAlphaToCsv(dataset) {
@@ -247,17 +552,14 @@ export function b2bLeadsToCsv(dataset) {
 export function getStoreSnapshotStats() {
   return {
     base_alpha: {
-      compiled_at: baseAlphaSnapshot.compiled_at,
-      total_tokens: baseAlphaSnapshot.total_tokens || (baseAlphaSnapshot.tokens || []).length,
-      base_count: baseAlphaSnapshot.base_count || 0,
-      solana_count: baseAlphaSnapshot.solana_count || 0,
-      over_10k_liquidity_count: baseAlphaSnapshot.over_10k_liquidity_count || 0,
+      compilation_mode: "live_on_demand_edge",
+      cache_ttl_seconds: 600,
+      sources: ["DexScreener Live API", "GoPlus Base Token Security API"],
     },
     b2b_leads: {
-      compiled_at: b2bLeadsSnapshot.compiled_at,
-      total_leads: b2bLeadsSnapshot.total_leads || (b2bLeadsSnapshot.leads || []).length,
-      verified_email_count: b2bLeadsSnapshot.verified_email_count || 0,
-      hiring_count: b2bLeadsSnapshot.hiring_count || 0,
+      compilation_mode: "live_on_demand_edge",
+      cache_ttl_seconds: 600,
+      sources: ["Algolia Hacker News Show HN API", "Remotive Active Tech Hiring API"],
     },
   };
 }

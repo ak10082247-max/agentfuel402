@@ -64,7 +64,7 @@ const ROUTE_CONFIGS = {
     name: "B2B Buying Intent Leads",
     amountMicro: 10000, // $0.010 USDC
     priceDisplay: "$0.010 USDC",
-    description: "Aggregates live B2B intent signals: newly launched tech companies from Show HN, ProductHunt, and GitHub trending with detected tech stack tags, domain, and contact points.",
+    description: "Aggregates live B2B startup launches from Hacker News Show HN (via Algolia HN API / Firebase fallback) with word-boundary tech-stack tagging, category filtering, domain, and observed engagement metrics.",
     inputSchema: {
       type: "object",
       properties: {
@@ -624,11 +624,39 @@ class UpstreamTargetError extends Error {
 // -----------------------------------------------------------------------------
 // ENGINE 1: B2B Intent Leads
 // -----------------------------------------------------------------------------
+function classifyLeadTechStack(text) {
+  const tags = [];
+  if (/\b(?:ai|a\.i\.|llm|llms|gpt|claude|gemini|openai|anthropic|rag|mcp|agentic|ai[- ]agent|machine learning|diffusion)\b/i.test(text)) tags.push("AI/LLM");
+  if (/\b(?:react|next\.?js|typescript|svelte|vue|tailwind)\b/i.test(text)) tags.push("Frontend/React");
+  if (/\b(?:python|fastapi|pytorch|django|flask)\b/i.test(text)) tags.push("Python");
+  if (/\b(?:rust|cargo|wasm|webassembly)\b/i.test(text)) tags.push("Rust");
+  if (/\b(?:postgres|postgresql|sqlite|mysql|duckdb|clickhouse|redis|supabase|sql)\b/i.test(text)) tags.push("Database");
+  if (/\b(?:kubernetes|docker|cloudflare|aws|gcp|terraform|devops|cloud|infra)\b/i.test(text)) tags.push("Cloud Infrastructure");
+  if (/\b(?:stripe|fintech|payments|billing|crypto|defi|usdc|solana|ethereum|base)\b/i.test(text)) tags.push("Fintech/Crypto");
+  if (/\b(?:shopify|woocommerce|ecommerce|e-commerce|storefront|checkout)\b/i.test(text)) tags.push("E-Commerce");
+  if (/\b(?:sdk|cli|api|mcp|linter|compiler|ide|github|open[- ]source|devtools)\b/i.test(text)) tags.push("Developer Tools");
+  if (tags.length === 0) tags.push("General Tech");
+  return tags;
+}
+
+function matchesLeadCategory(category, tags, lowerText) {
+  const cat = String(category || "all").trim().toLowerCase();
+  if (!cat || cat === "all") return true;
+  if (cat === "ai" || cat === "llm") return tags.includes("AI/LLM");
+  if (cat === "devtools" || cat === "dev") return tags.includes("Developer Tools") || tags.includes("Python") || tags.includes("Rust") || tags.includes("Database");
+  if (cat === "saas") return /\b(?:saas|b2b|crm|analytics|dashboard|workflow|platform|billing)\b/i.test(lowerText) || tags.includes("Cloud Infrastructure");
+  if (cat === "fin" || cat === "fintech" || cat === "crypto") return tags.includes("Fintech/Crypto");
+  if (cat === "ecommerce" || cat === "ecom") return tags.includes("E-Commerce");
+  return tags.some((t) => t.toLowerCase().includes(cat)) || lowerText.includes(cat);
+}
+
 async function fetchB2BLeads(limit = 10, category = "all") {
   const leads = [];
+  const normCategory = String(category || "all").trim().toLowerCase() || "all";
   try {
     // 1. Primary: High-speed HackerNews Algolia JSON API (0ms rate limit, instant JSON)
-    const algoliaUrl = `https://hn.algolia.com/api/v1/search_by_date?tags=show_hn&hitsPerPage=${Math.min(limit * 2, 30)}`;
+    const fetchSize = normCategory === "all" ? Math.min(limit * 2, 40) : 60;
+    const algoliaUrl = `https://hn.algolia.com/api/v1/search_by_date?tags=show_hn&hitsPerPage=${fetchSize}`;
     const algoliaRes = await fetch(algoliaUrl, {
       headers: { "User-Agent": "AgentFuel402-B2BEngine/1.0" },
       signal: AbortSignal.timeout(5000)
@@ -645,20 +673,20 @@ async function fetchB2BLeads(limit = 10, category = "all") {
           try { domain = new URL(story.url).hostname.replace(/^www\./, ""); } catch {}
         }
 
-        const lowerText = `${story.title} ${story.story_text || ""}`.toLowerCase();
-        const techTags = [];
-        if (lowerText.includes("ai") || lowerText.includes("llm") || lowerText.includes("agent")) techTags.push("AI/LLM");
-        if (lowerText.includes("react") || lowerText.includes("next")) techTags.push("Next.js/React");
-        if (lowerText.includes("python") || lowerText.includes("fastapi")) techTags.push("Python");
-        if (lowerText.includes("rust")) techTags.push("Rust");
-        if (lowerText.includes("postgres") || lowerText.includes("sql")) techTags.push("Database");
-        if (lowerText.includes("cloud") || lowerText.includes("infra")) techTags.push("Cloud Infrastructure");
-        if (techTags.length === 0) techTags.push("SaaS", "Developer Tools");
+        const combinedText = `${title} ${story.story_text || ""}`;
+        const lowerText = combinedText.toLowerCase();
+        const techTags = classifyLeadTechStack(combinedText);
+        if (!matchesLeadCategory(normCategory, techTags, lowerText)) continue;
 
-        const hiringSignals = lowerText.includes("hiring") || lowerText.includes("job") || lowerText.includes("careers") || (story.points || 0) > 25;
-        const score = story.points || 1;
-        const comments = story.num_comments || 0;
-        const intentScore = Math.min(100, Math.max(30, score * 2 + comments * 3 + (hiringSignals ? 20 : 0)));
+        const hiringSignals = /\b(?:hiring|we(?:'|’)?re hiring|join our team|careers|open roles|looking for engineers)\b/i.test(combinedText);
+        const score = Number.isFinite(Number(story.points)) ? Number(story.points) : 0;
+        const comments = Number.isFinite(Number(story.num_comments)) ? Number(story.num_comments) : 0;
+        const intentScore = Math.min(100, Math.max(10, score * 2 + comments * 3 + (hiringSignals ? 25 : 0)));
+        const signals = [
+          "Live Show HN launch verified via Algolia HN API",
+          `Observed HN engagement: ${score} points, ${comments} comments`,
+        ];
+        if (hiringSignals) signals.push("Explicit hiring keywords detected in launch post");
 
         leads.push({
           company_name: title.split(/[-–—:|]/)[0].trim(),
@@ -667,17 +695,13 @@ async function fetchB2BLeads(limit = 10, category = "all") {
           source_url: story.url || `https://news.ycombinator.com/item?id=${story.objectID}`,
           discussion_url: `https://news.ycombinator.com/item?id=${story.objectID}`,
           author: story.author,
+          published_at: story.created_at || null,
           score,
           comments_count: comments,
           detected_tech_stack: techTags,
           hiring_intent: hiringSignals,
           intent_score: intentScore,
-          estimated_stage: score > 80 ? "Seed/Series A" : "Early Stage / Pre-Seed",
-          signals: [
-            "Recent public product launch verified via Algolia HN API",
-            hiringSignals ? "Active talent acquisition / hiring footprint detected" : "Community engagement spike",
-            `Intent Score: ${intentScore}/100 based on founder momentum and response velocity`
-          ]
+          signals,
         });
         if (leads.length >= limit) break;
       }
@@ -694,7 +718,7 @@ async function fetchB2BLeads(limit = 10, category = "all") {
         signal: AbortSignal.timeout(4000)
       });
       if (hnRes.ok) {
-        const storyIds = (await hnRes.json()).slice(0, limit);
+        const storyIds = (await hnRes.json()).slice(0, Math.min(limit * 3, 30));
         for (const id of storyIds) {
           try {
             const itemRes = await fetch(`https://hacker-news.firebaseio.com/v0/item/${id}.json`, { signal: AbortSignal.timeout(3000) });
@@ -702,10 +726,22 @@ async function fetchB2BLeads(limit = 10, category = "all") {
               const story = await itemRes.json();
               if (story && story.title) {
                 const title = story.title.replace(/^Show HN:\s*/i, "").trim();
+                const combinedText = `${title} ${story.text || ""}`;
+                const techTags = classifyLeadTechStack(combinedText);
+                if (!matchesLeadCategory(normCategory, techTags, combinedText.toLowerCase())) continue;
                 let domain = "unknown";
                 if (story.url) {
                   try { domain = new URL(story.url).hostname.replace(/^www\./, ""); } catch {}
                 }
+                const score = Number.isFinite(Number(story.score)) ? Number(story.score) : 0;
+                const comments = Number.isFinite(Number(story.descendants)) ? Number(story.descendants) : 0;
+                const hiringSignals = /\b(?:hiring|we(?:'|’)?re hiring|join our team|careers|open roles)\b/i.test(combinedText);
+                const intentScore = Math.min(100, Math.max(10, score * 2 + comments * 3 + (hiringSignals ? 25 : 0)));
+                const signals = [
+                  "Live Show HN launch verified via Firebase HN API",
+                  `Observed HN engagement: ${score} points, ${comments} comments`,
+                ];
+                if (hiringSignals) signals.push("Explicit hiring keywords detected in launch post");
                 leads.push({
                   company_name: title.split(/[-–—:|]/)[0].trim(),
                   launch_headline: title,
@@ -713,14 +749,15 @@ async function fetchB2BLeads(limit = 10, category = "all") {
                   source_url: story.url || `https://news.ycombinator.com/item?id=${story.id}`,
                   discussion_url: `https://news.ycombinator.com/item?id=${story.id}`,
                   author: story.by,
-                  score: story.score || 1,
-                  comments_count: story.descendants || 0,
-                  detected_tech_stack: ["AI/LLM", "SaaS", "Developer Tools"],
-                  hiring_intent: (story.score || 0) > 20,
-                  intent_score: Math.min(100, 35 + (story.score || 1) * 2),
-                  estimated_stage: "Early Stage / Pre-Seed",
-                  signals: ["Recent product launch via Firebase fallback"]
+                  published_at: story.time ? new Date(story.time * 1000).toISOString() : null,
+                  score,
+                  comments_count: comments,
+                  detected_tech_stack: techTags,
+                  hiring_intent: hiringSignals,
+                  intent_score: intentScore,
+                  signals,
                 });
+                if (leads.length >= limit) break;
               }
             }
           } catch {}
@@ -731,12 +768,14 @@ async function fetchB2BLeads(limit = 10, category = "all") {
 
   // Fail closed when live upstream lead sources return zero matching items (never invent synthetic leads or charge buyer)
   if (leads.length === 0) {
-    throw new UpstreamTargetError("Upstream B2B lead sources (Algolia HN / Firebase HN) returned no matching live launches.", 502);
+    throw new UpstreamTargetError(`Upstream B2B lead sources (Algolia HN / Firebase HN) returned no matching live launches for category='${normCategory}'.`, 502);
   }
 
   return {
     status: "success",
     feed: "/v1/fuel/b2b-intent-leads",
+    source: "Hacker News Show HN (Algolia / Firebase Live API)",
+    category: normCategory,
     timestamp_ms: Date.now(),
     count: leads.length,
     leads
@@ -986,12 +1025,23 @@ async function getEcomPriceStock(productUrl) {
     if (handle) {
       try {
         const jsonUrl = `${parsedUrl.origin}/products/${handle}.json`;
-        const shopifyRes = await fetch(jsonUrl, {
-          headers: { "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 AgentFuel402" },
-          signal: AbortSignal.timeout(5000)
-        });
+        const cartUrl = `${parsedUrl.origin}/cart.js`;
+        const [shopifyRes, cartRes] = await Promise.all([
+          fetch(jsonUrl, {
+            headers: { "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 AgentFuel402" },
+            signal: AbortSignal.timeout(5000)
+          }),
+          fetch(cartUrl, {
+            headers: { "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 AgentFuel402" },
+            signal: AbortSignal.timeout(3500)
+          }).catch(() => null),
+        ]);
         if (shopifyRes.ok) {
           const shopifyData = await shopifyRes.json();
+          const cartData = cartRes && cartRes.ok ? await cartRes.json().catch(() => null) : null;
+          const detectedCurrency = typeof cartData?.currency === "string" && /^[A-Z]{3}$/.test(cartData.currency.trim())
+            ? cartData.currency.trim()
+            : null;
           const p = shopifyData.product;
           if (p && p.variants && p.variants.length > 0) {
             const v = p.variants[0];
@@ -1011,7 +1061,7 @@ async function getEcomPriceStock(productUrl) {
               price: currentPrice,
               compare_at_price: comparePrice,
               discount_delta: discountDelta,
-              currency: "USD",
+              currency: detectedCurrency,
               in_stock: inStock,
               sku: v.sku || "N/A",
               variants_count: p.variants.length,
@@ -2186,7 +2236,20 @@ Endpoints:
           headers: { ...cors, "Content-Type": "application/json" }
         });
       }
-      const dataset = await getStoreDataset(product.id, env);
+      let dataset;
+      try {
+        dataset = await getStoreDataset(product.id, env);
+      } catch (dsErr) {
+        return new Response(JSON.stringify({
+          error: "dataset_temporarily_unavailable",
+          product: product.id,
+          message: dsErr?.message || "Upstream data source unavailable.",
+          payment_collected: false,
+        }), {
+          status: dsErr?.httpStatus || 503,
+          headers: { ...cors, "Content-Type": "application/json" }
+        });
+      }
       const sample = product.id === "base-alpha-feed" ? (dataset?.tokens || []).slice(0, 2) : (dataset?.leads || []).slice(0, 2);
       return new Response(JSON.stringify({
         product: product.id,
@@ -2556,7 +2619,15 @@ Endpoints:
         }
       }
 
-      const dataset = await getStoreDataset(product.id, env, url.searchParams.get("refresh") === "live");
+      let dataset;
+      try {
+        dataset = await getStoreDataset(product.id, env, url.searchParams.get("refresh") === "live");
+      } catch (dsErr) {
+        return new Response(JSON.stringify({ error: "dataset_unavailable", message: dsErr?.message || "Upstream dataset compilation unavailable." }), {
+          status: dsErr?.httpStatus || 503,
+          headers: { ...cors, "Content-Type": "application/json" }
+        });
+      }
       if (!dataset) {
         return new Response(JSON.stringify({ error: "dataset_unavailable" }), {
           status: 502,
