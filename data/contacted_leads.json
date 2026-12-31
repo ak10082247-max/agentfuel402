@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T17:18:16.957542+00:00",
+  "updated_at": "2026-12-31T23:42:41.670735+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -852,7 +852,13 @@
     "hello@arroyocollaborative.com",
     "oseghaleleonard39@gmail.com",
     "imfarhanaslam@gmail.com",
-    "you@gmail.com"
+    "you@gmail.com",
+    "za5599940@gmail.com",
+    "hello@ftooling.dev",
+    "shojaei.dev@gmail.com",
+    "contact@librecode.coop",
+    "contact@newyearcard.app",
+    "hello@novag3.com"
   ],
   "contacted_users": [
     "bennyjo",
@@ -1694,7 +1700,13 @@
     "arroyo-collaborative",
     "relayyl6",
     "ryomasakamoto",
-    "ekimerton"
+    "ekimerton",
+    "ahmed-za55",
+    "ftooling",
+    "mshojaei77",
+    "libresign",
+    "guanngxu",
+    "janmo"
   ],
   "history": [
     {
@@ -8774,6 +8786,60 @@
       "company": "Inboxed",
       "repo": "https://inboxed.fun",
       "sent_date": "2026-12-31T17:18:16.957522+00:00"
+    },
+    {
+      "username": "ahmed-za55",
+      "email": "za5599940@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "ahmed-za55.github.io",
+      "repo": "Ahmed-za55/agentguard",
+      "sent_date": "2026-12-31T23:41:09.111283+00:00"
+    },
+    {
+      "username": "ftooling",
+      "email": "hello@ftooling.dev",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "ftooling.dev",
+      "repo": "ftooling/ftooling.github.io",
+      "sent_date": "2026-12-31T23:41:19.915563+00:00"
+    },
+    {
+      "username": "mshojaei77",
+      "email": "shojaei.dev@gmail.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "mshojaei77.github.io",
+      "repo": "mshojaei77/SupportQuest",
+      "sent_date": "2026-12-31T23:41:50.234103+00:00"
+    },
+    {
+      "username": "libresign",
+      "email": "contact@librecode.coop",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "libresign.coop",
+      "repo": "LibreSign/woocommerce-nextcloud-admin-group-manager",
+      "sent_date": "2026-12-31T23:42:03.987030+00:00"
+    },
+    {
+      "username": "guanngxu",
+      "email": "contact@newyearcard.app",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Newyearcard",
+      "repo": "https://newyearcard.app/",
+      "sent_date": "2026-12-31T23:42:29.500191+00:00"
+    },
+    {
+      "username": "janmo",
+      "email": "hello@novag3.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Novag3",
+      "repo": "https://novag3.com/",
+      "sent_date": "2026-12-31T23:42:41.670715+00:00"
     }
   ]
 }
