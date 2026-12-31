@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T23:43:50.262257+00:00",
+  "updated_at": "2026-12-31T06:38:55.090541+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -841,7 +841,12 @@
     "arcreativelabs23@gmail.com",
     "hello@lobbystack.com",
     "projects-contact@hackaday.com",
-    "gitly.site@gmail.com"
+    "gitly.site@gmail.com",
+    "conanlong911@gmail.com",
+    "levonyanfahrad20@gmail.com",
+    "harshprajapati34@gmail.com",
+    "care@doku.com",
+    "j@sgyal.com"
   ],
   "contacted_users": [
     "bennyjo",
@@ -1672,7 +1677,12 @@
     "arcreativelabs23-alt",
     "lobbystack",
     "nianzu",
-    "mdtharik563"
+    "mdtharik563",
+    "tinggeorge",
+    "fahrad20",
+    "xaviermsd",
+    "ptnusasatuintiartha-doku",
+    "jgrant27"
   ],
   "history": [
     {
@@ -8653,6 +8663,51 @@
       "company": "Gitly",
       "repo": "https://www.gitly.site",
       "sent_date": "2026-12-30T23:43:50.262234+00:00"
+    },
+    {
+      "username": "tinggeorge",
+      "email": "conanlong911@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "tinggeorge.github.io",
+      "repo": "TingGeorge/UI-library",
+      "sent_date": "2026-12-31T06:37:31.146330+00:00"
+    },
+    {
+      "username": "fahrad20",
+      "email": "levonyanfahrad20@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "fahrad20.github.io",
+      "repo": "Fahrad20/Mithridate",
+      "sent_date": "2026-12-31T06:37:42.994739+00:00"
+    },
+    {
+      "username": "xaviermsd",
+      "email": "harshprajapati34@gmail.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "Worklancio",
+      "repo": "xaviermsd/menunest-smart-menu-manager",
+      "sent_date": "2026-12-31T06:38:20.997746+00:00"
+    },
+    {
+      "username": "ptnusasatuintiartha-doku",
+      "email": "care@doku.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "doku.com",
+      "repo": "PTNUSASATUINTIARTHA-DOKU/doku-woocommerce-plugin",
+      "sent_date": "2026-12-31T06:38:36.481966+00:00"
+    },
+    {
+      "username": "jgrant27",
+      "email": "j@sgyal.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Sgyal",
+      "repo": "https://sgyal.ai/",
+      "sent_date": "2026-12-31T06:38:55.090513+00:00"
     }
   ]
 }
