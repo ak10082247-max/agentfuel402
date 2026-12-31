@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T06:38:55.090541+00:00",
+  "updated_at": "2026-12-31T17:18:16.957542+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -846,7 +846,13 @@
     "levonyanfahrad20@gmail.com",
     "harshprajapati34@gmail.com",
     "care@doku.com",
-    "j@sgyal.com"
+    "j@sgyal.com",
+    "hello@tomfox.tech",
+    "hello@microlink.io",
+    "hello@arroyocollaborative.com",
+    "oseghaleleonard39@gmail.com",
+    "imfarhanaslam@gmail.com",
+    "you@gmail.com"
   ],
   "contacted_users": [
     "bennyjo",
@@ -1682,7 +1688,13 @@
     "fahrad20",
     "xaviermsd",
     "ptnusasatuintiartha-doku",
-    "jgrant27"
+    "jgrant27",
+    "coookei",
+    "microlinkhq",
+    "arroyo-collaborative",
+    "relayyl6",
+    "ryomasakamoto",
+    "ekimerton"
   ],
   "history": [
     {
@@ -8708,6 +8720,60 @@
       "company": "Sgyal",
       "repo": "https://sgyal.ai/",
       "sent_date": "2026-12-31T06:38:55.090513+00:00"
+    },
+    {
+      "username": "coookei",
+      "email": "hello@tomfox.tech",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "tomfox.tech",
+      "repo": "Coookei/Semantic-Search-Platform",
+      "sent_date": "2026-12-31T17:17:10.213462+00:00"
+    },
+    {
+      "username": "microlinkhq",
+      "email": "hello@microlink.io",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "nicedoc.com",
+      "repo": "microlinkhq/html-get",
+      "sent_date": "2026-12-31T17:17:20.579778+00:00"
+    },
+    {
+      "username": "arroyo-collaborative",
+      "email": "hello@arroyocollaborative.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "shopify-resources",
+      "repo": "arroyo-collaborative/shopify-resources",
+      "sent_date": "2026-12-31T17:17:34.846934+00:00"
+    },
+    {
+      "username": "relayyl6",
+      "email": "oseghaleleonard39@gmail.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "b2b-SaaS-application",
+      "repo": "Relayyl6/b2b-SaaS-application",
+      "sent_date": "2026-12-31T17:17:48.224654+00:00"
+    },
+    {
+      "username": "ryomasakamoto",
+      "email": "imfarhanaslam@gmail.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "MCP Bridge",
+      "repo": "https://chromewebstore.google.com/detail/mcp-bridge/mmhhdedpidhgodkfncdndbibkgakeain",
+      "sent_date": "2026-12-31T17:18:03.765319+00:00"
+    },
+    {
+      "username": "ekimerton",
+      "email": "you@gmail.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Inboxed",
+      "repo": "https://inboxed.fun",
+      "sent_date": "2026-12-31T17:18:16.957522+00:00"
     }
   ]
 }
