@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T07:06:46.859489+00:00",
+  "updated_at": "2027-01-01T17:34:02.372185+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -862,7 +862,12 @@
     "verchas@outlook.com",
     "encyflu753@gmail.com",
     "zhoujianaaa123@gmail.com",
-    "hi@byok.pro"
+    "hi@byok.pro",
+    "mrithula.vj@gmail.com",
+    "aacsmi06@gmail.com",
+    "anishdagdu@gmail.com",
+    "contact@plumamap.com",
+    "brian@pricebilt.info"
   ],
   "contacted_users": [
     "bennyjo",
@@ -1714,7 +1719,12 @@
     "verchasacademy",
     "fluency753",
     "zjgulai",
-    "bybydev"
+    "bybydev",
+    "mrithulavj",
+    "markalexi",
+    "anishdagdu",
+    "lordmoma",
+    "pricebilt5150"
   ],
   "history": [
     {
@@ -8884,6 +8894,51 @@
       "company": "BYOK Chat",
       "repo": "https://byok.pro/",
       "sent_date": "2027-01-01T07:06:46.859466+00:00"
+    },
+    {
+      "username": "mrithulavj",
+      "email": "mrithula.vj@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "Easwari Engineering College | IIM Bangalore",
+      "repo": "mrithulavj/paper-and-pulse",
+      "sent_date": "2027-01-01T17:32:31.218757+00:00"
+    },
+    {
+      "username": "markalexi",
+      "email": "aacsmi06@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "blockdistraction.com",
+      "repo": "MarkAlexI/blockSiteExtension",
+      "sent_date": "2027-01-01T17:32:42.149322+00:00"
+    },
+    {
+      "username": "anishdagdu",
+      "email": "anishdagdu@gmail.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "ai-marketing-agents",
+      "repo": "anishdagdu/ai-marketing-agents",
+      "sent_date": "2027-01-01T17:33:34.644282+00:00"
+    },
+    {
+      "username": "lordmoma",
+      "email": "contact@plumamap.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "PlumaMap",
+      "repo": "https://plumamap.com/",
+      "sent_date": "2027-01-01T17:33:49.922206+00:00"
+    },
+    {
+      "username": "pricebilt5150",
+      "email": "brian@pricebilt.info",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Pricebilt Proxy",
+      "repo": "https://ac32c3d90dddc99b1cd44dd87cd6141e.conew.app/proxy",
+      "sent_date": "2027-01-01T17:34:02.372154+00:00"
     }
   ]
 }
