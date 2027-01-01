@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T23:42:41.670735+00:00",
+  "updated_at": "2027-01-01T07:06:46.859489+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -858,7 +858,11 @@
     "shojaei.dev@gmail.com",
     "contact@librecode.coop",
     "contact@newyearcard.app",
-    "hello@novag3.com"
+    "hello@novag3.com",
+    "verchas@outlook.com",
+    "encyflu753@gmail.com",
+    "zhoujianaaa123@gmail.com",
+    "hi@byok.pro"
   ],
   "contacted_users": [
     "bennyjo",
@@ -1706,7 +1710,11 @@
     "mshojaei77",
     "libresign",
     "guanngxu",
-    "janmo"
+    "janmo",
+    "verchasacademy",
+    "fluency753",
+    "zjgulai",
+    "bybydev"
   ],
   "history": [
     {
@@ -8840,6 +8848,42 @@
       "company": "Novag3",
       "repo": "https://novag3.com/",
       "sent_date": "2026-12-31T23:42:41.670715+00:00"
+    },
+    {
+      "username": "verchasacademy",
+      "email": "verchas@outlook.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "Verchas Academy",
+      "repo": "verchasacademy/verchasacademy.github.io",
+      "sent_date": "2027-01-01T07:05:34.386730+00:00"
+    },
+    {
+      "username": "fluency753",
+      "email": "encyflu753@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "New York University",
+      "repo": "fluency753/Celeste-Fastest-TAS",
+      "sent_date": "2027-01-01T07:05:45.119843+00:00"
+    },
+    {
+      "username": "zjgulai",
+      "email": "zhoujianaaa123@gmail.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "ABI-Shopify",
+      "repo": "zjgulai/ABI-Shopify",
+      "sent_date": "2027-01-01T07:06:21.765315+00:00"
+    },
+    {
+      "username": "bybydev",
+      "email": "hi@byok.pro",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "BYOK Chat",
+      "repo": "https://byok.pro/",
+      "sent_date": "2027-01-01T07:06:46.859466+00:00"
     }
   ]
 }
