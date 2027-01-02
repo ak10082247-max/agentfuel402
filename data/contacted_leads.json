@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T23:49:23.270725+00:00",
+  "updated_at": "2027-01-02T06:37:16.110937+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -872,7 +872,13 @@
     "thomas@wittek.me",
     "contact@averseparis.com",
     "hello@hellomargin.app",
-    "readforever@sdan.cc"
+    "readforever@sdan.cc",
+    "nick@nickgregory.me",
+    "team@digitalhabits.org",
+    "work@withrana.com",
+    "matt@matthummel.com",
+    "orangestudiogo@gmail.com",
+    "sanger@nytimes.com"
   ],
   "contacted_users": [
     "bennyjo",
@@ -1734,7 +1740,13 @@
     "thowi",
     "averse-lab",
     "nicokupfer",
-    "sdan"
+    "sdan",
+    "kallsyms",
+    "digitalhabits",
+    "ranajahanzaib",
+    "matthummel-pa",
+    "cheyuan1115",
+    "abelsonlive"
   ],
   "history": [
     {
@@ -8994,6 +9006,60 @@
       "company": "Readforever",
       "repo": "https://readforever.sdan.io/",
       "sent_date": "2027-01-01T23:49:23.270703+00:00"
+    },
+    {
+      "username": "kallsyms",
+      "email": "nick@nickgregory.me",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "vortexweather.io",
+      "repo": "kallsyms/wx_explore",
+      "sent_date": "2027-01-02T06:36:01.198147+00:00"
+    },
+    {
+      "username": "digitalhabits",
+      "email": "team@digitalhabits.org",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "digitalhabits.org",
+      "repo": "digitalhabits/dh-blocker",
+      "sent_date": "2027-01-02T06:36:12.253250+00:00"
+    },
+    {
+      "username": "ranajahanzaib",
+      "email": "work@withrana.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "workwithrana.com",
+      "repo": "ranajahanzaib/shopify-wholesale-gate",
+      "sent_date": "2027-01-02T06:36:32.551688+00:00"
+    },
+    {
+      "username": "matthummel-pa",
+      "email": "matt@matthummel.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "walkridge.matthummel.com",
+      "repo": "matthummel-pa/wp-walkridge",
+      "sent_date": "2027-01-02T06:36:46.734704+00:00"
+    },
+    {
+      "username": "cheyuan1115",
+      "email": "orangestudiogo@gmail.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "PetCall",
+      "repo": "https://orangestudiogo.pages.dev/petcall",
+      "sent_date": "2027-01-02T06:37:04.326635+00:00"
+    },
+    {
+      "username": "abelsonlive",
+      "email": "sanger@nytimes.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Nytimes.dog",
+      "repo": "https://nytimes.dog",
+      "sent_date": "2027-01-02T06:37:16.110915+00:00"
     }
   ]
 }
