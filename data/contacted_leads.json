@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T06:37:16.110937+00:00",
+  "updated_at": "2027-01-02T16:23:46.215740+00:00",
   "suppressed_emails": [
     "paulalexeev10@gmail.com",
     "serge.lopes.94@free.fr",
@@ -878,7 +878,13 @@
     "work@withrana.com",
     "matt@matthummel.com",
     "orangestudiogo@gmail.com",
-    "sanger@nytimes.com"
+    "sanger@nytimes.com",
+    "tumenas@gmail.com",
+    "reaparr@protonmail.com",
+    "uiuxlab@gmail.com",
+    "contact@aliyanfaisal.com",
+    "carl.bled.2201@gmail.com",
+    "hello@entitybeacon.com"
   ],
   "contacted_users": [
     "bennyjo",
@@ -1746,7 +1752,13 @@
     "ranajahanzaib",
     "matthummel-pa",
     "cheyuan1115",
-    "abelsonlive"
+    "abelsonlive",
+    "tumenas",
+    "reaparr",
+    "xizon",
+    "aliyanfaisal",
+    "aliredounce",
+    "buildingbuildin"
   ],
   "history": [
     {
@@ -9060,6 +9072,60 @@
       "company": "Nytimes.dog",
       "repo": "https://nytimes.dog",
       "sent_date": "2027-01-02T06:37:16.110915+00:00"
+    },
+    {
+      "username": "tumenas",
+      "email": "tumenas@gmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "academicpages.github.io",
+      "repo": "tumenas/tumenas.github.io",
+      "sent_date": "2027-01-02T16:22:15.667705+00:00"
+    },
+    {
+      "username": "reaparr",
+      "email": "reaparr@protonmail.com",
+      "track": "segment_agency",
+      "lead_source": "agency_org_search",
+      "company": "reaparr.rocks",
+      "repo": "Reaparr/Docs",
+      "sent_date": "2027-01-02T16:22:27.548865+00:00"
+    },
+    {
+      "username": "xizon",
+      "email": "uiuxlab@gmail.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "makelier.com",
+      "repo": "xizon/Makelier",
+      "sent_date": "2027-01-02T16:22:55.562262+00:00"
+    },
+    {
+      "username": "aliyanfaisal",
+      "email": "contact@aliyanfaisal.com",
+      "track": "segment_ecom",
+      "lead_source": "ecom_brand_search",
+      "company": "aliyanfaisal.com",
+      "repo": "aliyanfaisal/ALIYANFAISAL-PORTFOLIO",
+      "sent_date": "2027-01-02T16:23:08.589705+00:00"
+    },
+    {
+      "username": "aliredounce",
+      "email": "carl.bled.2201@gmail.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "Beyond the Portal",
+      "repo": "https://ubbcc.github.io/beyond-the-portal/",
+      "sent_date": "2027-01-02T16:23:32.518148+00:00"
+    },
+    {
+      "username": "buildingbuildin",
+      "email": "hello@entitybeacon.com",
+      "track": "segment_ai_saas",
+      "lead_source": "show_hn_launch",
+      "company": "EntityBeacon",
+      "repo": "https://entitybeacon.com/",
+      "sent_date": "2027-01-02T16:23:46.215719+00:00"
     }
   ]
 }
